@@ -1,6 +1,190 @@
 {
   "articles": [
     {
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "source": "SANS Internet Storm Center",
+      "date": "2026-12-04T17:26:31.000Z",
+      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happe",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-114938"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "source": "Dark Reading",
+      "date": "2026-12-04T16:25:19.000Z",
+      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "source": "The Hacker News",
+      "date": "2026-12-04T16:16:11.000Z",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown.\n\nEAGERBEE (",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "source": "Dark Reading",
+      "date": "2026-12-04T15:00:00.000Z",
+      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "source": "Dark Reading",
+      "date": "2026-12-04T14:14:58.000Z",
+      "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "source": "The Hacker News",
+      "date": "2026-12-04T12:02:04.000Z",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.\n\nOperation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls",
+      "source": "CSO Online",
+      "date": "2026-12-04T12:01:33.000Z",
+      "summary": "A flaw sitting for over 20 years in the Linux kernel’s Netfilter connection-tracking (Conntrack) subsystem could let remote, unauthenticated attackers bypass firewall rules and reach otherwise inaccessible services.\nThe vulnerability, tracked as CVE-2026-139281, stems from an integer truncation error in the handling of fragmented IPv6 packets, causing the kernel’s Conntrack workflow to misidentify the destination of network traffic.\nRed Hat has classified the vulnerability as Critical, assigning",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html",
+      "impactScore": 1,
+      "cveMatches": [
+        "CVE-2026-139281"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "source": "The Hacker News",
+      "date": "2026-12-04T11:36:14.000Z",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.\n\nThe company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse.\n\nIts",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "source": "The Hacker News",
+      "date": "2026-12-04T11:01:47.000Z",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.\n\nThe opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "How CSOs can outrun the vulnerability tsunami",
+      "source": "CSO Online",
+      "date": "2026-12-04T10:03:03.000Z",
+      "summary": "The patching backlog is not a new problem for security teams, but it is growing faster than ever. Microsoft’s 2026 Digital Defense Report found nearly 40,000 vulnerabilities were published in the first half of 2026, putting this year on track to roughly double 2025’s total. AI is a major driver behind this, and the same report found it is also compressing parts of the attack chain.\nMore flaws and less time to act put a fully patched environment even further out of reach. I’d argue it was never t",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://www.csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "source": "The Hacker News",
+      "date": "2026-12-04T09:56:39.000Z",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "What one political campaign’s inbox says about email security",
+      "source": "CSO Online",
+      "date": "2026-12-04T09:00:00.000Z",
+      "summary": "Cybersecurity threats grow during election season. Political campaigns are particularly vulnerable. One of the main vectors of attack and biggest dangers has been email, because it’s a primary outreach channel that is essentially free to use and read by nearly everyone daily. With the quick pace of campaign messaging and immense output volume, people can be tricked into believing that a campaign email is legitimate.\nTo show the extent of this threat, our analysis looked at one campaign for a sta",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "SOAPA modernizes the SOC for the agentic era",
       "source": "CSO Online",
       "date": "2026-12-04T08:27:42.000Z",
@@ -143,6 +327,21 @@
       "recentlyAddedToKev": []
     },
     {
+      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+      "source": "Dark Reading",
+      "date": "2026-12-03T21:47:22.000Z",
+      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
       "source": "Dark Reading",
       "date": "2026-12-03T21:23:04.000Z",
@@ -235,51 +434,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "source": "The Hacker News",
-      "date": "2026-12-03T17:04:49.000Z",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\n\nThe servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "source": "The Hacker News",
-      "date": "2026-12-03T14:13:09.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\n\"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "source": "The Hacker News",
-      "date": "2026-12-03T12:34:55.000Z",
-      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale.\n\nEven organizations using phishing-resistant MFA can",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "Attackers hijack SoftwareOK downloads to spread a Python RAT and a native backdoor",
       "source": "CSO Online",
       "date": "2026-12-03T12:09:42.000Z",
@@ -291,21 +445,6 @@
       ],
       "url": "https://www.csoonline.com/article/4256263/attackers-hijack-softwareok-downloads-to-spread-a-python-rat-and-a-native-backdoor.html",
       "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "source": "The Hacker News",
-      "date": "2026-12-03T12:03:32.000Z",
-      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
-      "severity": "Medium",
-      "tags": [
-        "Data Breach"
-      ],
-      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "impactScore": 1,
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -373,23 +512,6 @@
       "url": "https://www.csoonline.com/article/4256164/perplexity-caught-an-ai-attacker-casing-its-cloud.html",
       "impactScore": 0,
       "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "source": "The Hacker News",
-      "date": "2026-12-03T09:33:45.000Z",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
-      "severity": "Medium",
-      "tags": [
-        "Remote Code Execution"
-      ],
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-137330"
-      ],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
     },
@@ -595,21 +717,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-      "source": "Dark Reading",
-      "date": "2026-12-02T07:00:00.000Z",
-      "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
       "source": "SANS Internet Storm Center",
       "date": "2026-12-02T02:00:02.000Z",
@@ -619,66 +726,6 @@
         "General"
       ],
       "url": "https://isc.sans.edu/diary/rss/33566",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Google Authenticator outage is a stark reminder of the hazards of dependence on a single source",
-      "source": "CSO Online",
-      "date": "2026-12-02T01:37:09.000Z",
-      "summary": "The Google Authenticator app went dark on Monday for some iOS users, a segment of whom were then unable to access critical applications. \nThe Google statement on X merely said, “there was a bug in the latest update to the Google Authenticator app, v5.2.2, which affected a small set of iOS users, limited to iOS 27. We halted the rollout of the update for a few hours to fix the code and a fix is now rolling out in the App Store. Your Google Authenticator codes will be intact once you update to the",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://www.csoonline.com/article/4255423/google-authenticator-outage-is-a-stark-reminder-of-the-hazards-of-dependence-on-a-single-source.html",
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Canada Spots AI Threats to Government Networks",
-      "source": "Dark Reading",
-      "date": "2026-12-01T21:33:10.000Z",
-      "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "source": "Dark Reading",
-      "date": "2026-12-01T21:09:18.000Z",
-      "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
-      "source": "Dark Reading",
-      "date": "2026-12-01T15:42:30.000Z",
-      "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -697,26 +744,6 @@
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "React2Keys makes forgotten React2Shell exposure an expensive mistake",
-      "source": "CSO Online",
-      "date": "2026-12-01T12:38:10.000Z",
-      "summary": "Nearly a year after the disclosure of the critical React2Shell vulnerability, attackers are still abusing exposed Next.js servers in large-scale credential harvesting operations. \nA campaign dubbed React2Keys has stolen more than 50,000 credentials spanning AI services, cloud infrastructure, databases, payment platforms and cryptocurrency services, according to CloudSEK.\nThe campaign exploits CVE-2025-55182, a critical unauthenticated remote code execution vulnerability affecting React Server Co",
-      "severity": "Critical",
-      "tags": [
-        "Remote Code Execution",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://www.csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html",
-      "impactScore": 5,
-      "cveMatches": [
-        "CVE-2025-55182"
-      ],
-      "knownExploitedCves": [
-        "CVE-2025-55182"
-      ],
       "recentlyAddedToKev": []
     },
     {
@@ -775,21 +802,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test",
-      "source": "CSO Online",
-      "date": "2026-12-01T11:38:08.000Z",
-      "summary": "Anthropic has disclosed a quantum algorithm that challenges theoretical security assumptions behind two US post-quantum cryptography standards, though a newly formed group of cryptographers said the findings do not compromise either standard.\nBefore Anthropic released its research, speculation had centered on whether AI had found a way to defeat RSA-2048, which is widely used to secure digital communications and authenticate systems.\nThe speculation prompted cryptocurrency exchange Coinbase to i",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
       "source": "SANS Internet Storm Center",
       "date": "2026-12-01T02:00:02.000Z",
@@ -799,21 +811,6 @@
         "General"
       ],
       "url": "https://isc.sans.edu/diary/rss/33560",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-      "source": "SANS Internet Storm Center",
-      "date": "2026-11-30T16:34:34.000Z",
-      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://isc.sans.edu/diary/rss/33556",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -1116,6 +1113,238 @@
   ],
   "clusters": [
     {
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of course, love to use BASE64, and are often exposed. One application specifically identified as vulnerable and exploitable was Keycloak. So I decided to expose a vulnerable Keycloak instance to the internet to see what happe",
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "date": "2026-12-04T17:26:31.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "SANS Internet Storm Center"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-114938"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 30
+    },
+    {
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "date": "2026-12-04T16:25:19.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 39
+    },
+    {
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.\n\nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown.\n\nEAGERBEE (",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "date": "2026-12-04T16:16:11.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 29
+    },
+    {
+      "title": "Who's Responsible for the AI Agents Running in Your Network?",
+      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+      "date": "2026-12-04T15:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 28
+    },
+    {
+      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+      "summary": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+      "date": "2026-12-04T14:14:58.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 28
+    },
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.\n\nOperation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "date": "2026-12-04T12:02:04.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 26
+    },
+    {
+      "title": "Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls",
+      "summary": "A flaw sitting for over 20 years in the Linux kernel’s Netfilter connection-tracking (Conntrack) subsystem could let remote, unauthenticated attackers bypass firewall rules and reach otherwise inaccessible services.\nThe vulnerability, tracked as CVE-2026-139281, stems from an integer truncation error in the handling of fragmented IPv6 packets, causing the kernel’s Conntrack workflow to misidentify the destination of network traffic.\nRed Hat has classified the vulnerability as Critical, assigning",
+      "url": "https://www.csoonline.com/article/4256844/linuxs-nearly-21-year-old-netfilter-bug-lets-ipv6-traffic-sneak-past-firewalls.html",
+      "date": "2026-12-04T12:01:33.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [
+        "CVE-2026-139281"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 37
+    },
+    {
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.\n\nThe company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse.\n\nIts",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "date": "2026-12-04T11:36:14.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 26
+    },
+    {
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.\n\nThe opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "date": "2026-12-04T11:01:47.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 26
+    },
+    {
+      "title": "How CSOs can outrun the vulnerability tsunami",
+      "summary": "The patching backlog is not a new problem for security teams, but it is growing faster than ever. Microsoft’s 2026 Digital Defense Report found nearly 40,000 vulnerabilities were published in the first half of 2026, putting this year on track to roughly double 2025’s total. AI is a major driver behind this, and the same report found it is also compressing parts of the attack chain.\nMore flaws and less time to act put a fully patched environment even further out of reach. I’d argue it was never t",
+      "url": "https://www.csoonline.com/article/4256343/how-csos-can-outrun-the-vulnerability-tsunami.html",
+      "date": "2026-12-04T10:03:03.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 36
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "date": "2026-12-04T09:56:39.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 35
+    },
+    {
+      "title": "What one political campaign’s inbox says about email security",
+      "summary": "Cybersecurity threats grow during election season. Political campaigns are particularly vulnerable. One of the main vectors of attack and biggest dangers has been email, because it’s a primary outreach channel that is essentially free to use and read by nearly everyone daily. With the quick pace of campaign messaging and immense output volume, people can be tricked into believing that a campaign email is legitimate.\nTo show the extent of this threat, our analysis looked at one campaign for a sta",
+      "url": "https://www.csoonline.com/article/4256331/what-one-political-campaigns-inbox-says-about-email-security.html",
+      "date": "2026-12-04T09:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 25
+    },
+    {
       "title": "SOAPA modernizes the SOC for the agentic era",
       "summary": "Back in 2016, as a principal analyst at the Enterprise Strategy Group, I conducted several qualitative and quantitative research projects on security operations and found some disturbing issues. Chronically short-staffed and burdened by a plethora of dull manual processes, security operations center (SOC) teams had to contend with multiple point tools and a disconnected technology stack glued together through API spaghetti. Security data volume was exploding, leading to tremendous engineering ef",
       "url": "https://www.csoonline.com/article/4256534/soapa-modernizes-the-soc-for-the-agentic-era.html",
@@ -1132,7 +1361,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 30
+      "score": 24
     },
     {
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
@@ -1151,7 +1380,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
+      "score": 24
     },
     {
       "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
@@ -1171,7 +1400,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 55
+      "score": 50
     },
     {
       "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
@@ -1194,7 +1423,7 @@
         "CVE-2026-87887"
       ],
       "articleCount": 1,
-      "score": 71
+      "score": 67
     },
     {
       "title": "Microsoft 365 attackers are bypassing password resets by registering their own rogue devices",
@@ -1213,7 +1442,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 32
     },
     {
       "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
@@ -1232,7 +1461,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 26
+      "score": 22
     },
     {
       "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
@@ -1251,7 +1480,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 20
     },
     {
       "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
@@ -1270,7 +1499,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 20
     },
     {
       "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
@@ -1289,7 +1518,26 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 20
+    },
+    {
+      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+      "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+      "date": "2026-12-03T21:47:22.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 20
     },
     {
       "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
@@ -1308,7 +1556,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 20
     },
     {
       "title": "What We Missed: 1Password Breached Via GitHub Account",
@@ -1327,7 +1575,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 20
     },
     {
       "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
@@ -1348,7 +1596,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 32
+      "score": 29
     },
     {
       "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
@@ -1367,7 +1615,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 19
     },
     {
       "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
@@ -1386,7 +1634,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 19
     },
     {
       "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
@@ -1405,64 +1653,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
-    },
-    {
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\n\nThe servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
-      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "date": "2026-12-03T17:04:49.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 32
-    },
-    {
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\n\"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "date": "2026-12-03T14:13:09.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 21
-    },
-    {
-      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-      "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale.\n\nEven organizations using phishing-resistant MFA can",
-      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-      "date": "2026-12-03T12:34:55.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 20
+      "score": 19
     },
     {
       "title": "Attackers hijack SoftwareOK downloads to spread a Python RAT and a native backdoor",
@@ -1482,26 +1673,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 44
-    },
-    {
-      "title": "Patches Take Weeks, Here's What to Do Until Then",
-      "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
-      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-      "date": "2026-12-03T12:03:32.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Data Breach"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 30
+      "score": 42
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -1524,7 +1696,7 @@
         "CVE-2026-87887"
       ],
       "articleCount": 1,
-      "score": 64
+      "score": 61
     },
     {
       "title": "Django urges immediate upgrades after discovery of high-severity RCE flaw",
@@ -1543,7 +1715,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 32
+      "score": 30
     },
     {
       "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
@@ -1562,7 +1734,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 17
     },
     {
       "title": "Perplexity caught an AI attacker casing its cloud",
@@ -1581,28 +1753,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
-    },
-    {
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
-      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "date": "2026-12-03T09:33:45.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Remote Code Execution"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-137330"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 31
+      "score": 17
     },
     {
       "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
@@ -1621,7 +1772,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 17
     },
     {
       "title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
@@ -1640,7 +1791,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 15
     },
     {
       "title": "HPE patches multiple critical severity network security vulnerabilities",
@@ -1663,7 +1814,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 15
     },
     {
       "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
@@ -1682,7 +1833,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 14
     },
     {
       "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
@@ -1701,7 +1852,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 14
     },
     {
       "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
@@ -1720,7 +1871,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 14
     },
     {
       "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
@@ -1739,7 +1890,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 24
     },
     {
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -1758,7 +1909,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 24
     },
     {
       "title": "Artex Flaw Turns Websites Into Platforms for Attacker Commands",
@@ -1777,7 +1928,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "Defense Critical Infrastructure Community Coordination Guide",
@@ -1796,7 +1947,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 26
     },
     {
       "title": "Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",
@@ -1817,7 +1968,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "How to charm your CFO on cybersecurity ROI",
@@ -1836,26 +1987,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
-    },
-    {
-      "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-      "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-      "date": "2026-12-02T07:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
@@ -1874,82 +2006,6 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 13
-    },
-    {
-      "title": "Google Authenticator outage is a stark reminder of the hazards of dependence on a single source",
-      "summary": "The Google Authenticator app went dark on Monday for some iOS users, a segment of whom were then unable to access critical applications. \nThe Google statement on X merely said, “there was a bug in the latest update to the Google Authenticator app, v5.2.2, which affected a small set of iOS users, limited to iOS 27. We halted the rollout of the update for a few hours to fix the code and a fix is now rolling out in the App Store. Your Google Authenticator codes will be intact once you update to the",
-      "url": "https://www.csoonline.com/article/4255423/google-authenticator-outage-is-a-stark-reminder-of-the-hazards-of-dependence-on-a-single-source.html",
-      "date": "2026-12-02T01:37:09.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 23
-    },
-    {
-      "title": "Canada Spots AI Threats to Government Networks",
-      "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-      "date": "2026-12-01T21:33:10.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 13
-    },
-    {
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
-      "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-      "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-      "date": "2026-12-01T21:09:18.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 13
-    },
-    {
-      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
-      "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
-      "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
-      "date": "2026-12-01T15:42:30.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
       "score": 12
     },
     {
@@ -1969,31 +2025,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
-    },
-    {
-      "title": "React2Keys makes forgotten React2Shell exposure an expensive mistake",
-      "summary": "Nearly a year after the disclosure of the critical React2Shell vulnerability, attackers are still abusing exposed Next.js servers in large-scale credential harvesting operations. \nA campaign dubbed React2Keys has stolen more than 50,000 credentials spanning AI services, cloud infrastructure, databases, payment platforms and cryptocurrency services, according to CloudSEK.\nThe campaign exploits CVE-2025-55182, a critical unauthenticated remote code execution vulnerability affecting React Server Co",
-      "url": "https://www.csoonline.com/article/4255116/react2keys-makes-forgotten-react2shell-exposure-an-expensive-mistake.html",
-      "date": "2026-12-01T12:38:10.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Remote Code Execution",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 5,
-      "cveMatches": [
-        "CVE-2025-55182"
-      ],
-      "knownExploitedCves": [
-        "CVE-2025-55182"
-      ],
-      "articleCount": 1,
-      "score": 60
+      "score": 11
     },
     {
       "title": "OFFIS DCMTK (DICOM Toolkit)",
@@ -2038,7 +2070,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "WAGO OS Linux",
@@ -2058,44 +2090,6 @@
         "CVE-2026-80466",
         "CVE-2026-88850"
       ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 12
-    },
-    {
-      "title": "Anthropic’s AI-driven cryptography breakthrough puts enterprise crypto-agility to the test",
-      "summary": "Anthropic has disclosed a quantum algorithm that challenges theoretical security assumptions behind two US post-quantum cryptography standards, though a newly formed group of cryptographers said the findings do not compromise either standard.\nBefore Anthropic released its research, speculation had centered on whether AI had found a way to defeat RSA-2048, which is widely used to secure digital communications and authenticate systems.\nThe speculation prompted cryptocurrency exchange Coinbase to i",
-      "url": "https://www.csoonline.com/article/4255093/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test.html",
-      "date": "2026-12-01T11:38:08.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 12
-    },
-    {
-      "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-      "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit more than simply obfuscate code: obfuscator[.]tools.",
-      "url": "https://isc.sans.edu/diary/rss/33556",
-      "date": "2026-11-30T16:34:34.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "SANS Internet Storm Center"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
       "score": 11
@@ -2123,7 +2117,7 @@
         "CVE-2026-125160"
       ],
       "articleCount": 1,
-      "score": 55
+      "score": 54
     },
     {
       "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
@@ -2142,7 +2136,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 11
+      "score": 10
     },
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -2444,7 +2438,7 @@
         "CVE-2026-87887"
       ],
       "articleCount": 1,
-      "score": 71
+      "score": 67
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -2467,7 +2461,7 @@
         "CVE-2026-87887"
       ],
       "articleCount": 1,
-      "score": 64
+      "score": 61
     },
     {
       "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
@@ -2487,7 +2481,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 55
+      "score": 50
     }
   ],
   "sourcesUsed": [
@@ -2500,5 +2494,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-04T08:54:48.055Z"
+  "lastUpdated": "2026-12-04T17:46:44.163Z"
 }
