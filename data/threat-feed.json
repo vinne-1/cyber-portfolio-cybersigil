@@ -1147,7 +1147,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 19
     },
     {
       "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -1166,7 +1166,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 35
+      "score": 32
     },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -1185,7 +1185,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 31
+      "score": 28
     },
     {
       "title": "The State of Cybersecurity in the Age of AI",
@@ -1204,7 +1204,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 17
     },
     {
       "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
@@ -1225,7 +1225,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 17
     },
     {
       "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -1244,7 +1244,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 16
     },
     {
       "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
@@ -1268,7 +1268,7 @@
         "CVE-2026-80325"
       ],
       "articleCount": 1,
-      "score": 65
+      "score": 62
     },
     {
       "title": "Attackers exploiting an Acronis backup flaw that allows unauthenticated access",
@@ -1291,7 +1291,7 @@
         "CVE-2026-87887"
       ],
       "articleCount": 1,
-      "score": 61
+      "score": 59
     },
     {
       "title": "JetBrains TeamCity flaw exploited in the wild to steal dev credentials",
@@ -1313,7 +1313,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 53
+      "score": 51
     },
     {
       "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
@@ -1332,7 +1332,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
@@ -1351,7 +1351,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 14
     },
     {
       "title": "A Security Skeptic's Guide to Frontier Model Speculation",
@@ -1370,7 +1370,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 14
     },
     {
       "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
@@ -1391,7 +1391,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 14
     },
     {
       "title": "November's Outages Are a Resilience Wake-up Call",
@@ -1410,7 +1410,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 24
     },
     {
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -1429,7 +1429,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Who's Responsible for the AI Agents Running in Your Network?",
@@ -1448,7 +1448,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
@@ -1467,7 +1467,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
@@ -1486,7 +1486,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls",
@@ -1507,7 +1507,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 24
     },
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -1537,7 +1537,7 @@
         "CVE-2026-87887"
       ],
       "articleCount": 2,
-      "score": 61
+      "score": 60
     },
     {
       "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
@@ -1556,7 +1556,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
@@ -1575,7 +1575,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "How CSOs can outrun the vulnerability tsunami",
@@ -1594,7 +1594,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "What one political campaign’s inbox says about email security",
@@ -1613,7 +1613,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "SOAPA modernizes the SOC for the agentic era",
@@ -1632,7 +1632,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
@@ -1651,7 +1651,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Microsoft 365 attackers are bypassing password resets by registering their own rogue devices",
@@ -1670,7 +1670,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 23
     },
     {
       "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
@@ -1689,7 +1689,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 13
+      "score": 12
     },
     {
       "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
@@ -1708,7 +1708,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
@@ -1727,7 +1727,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
@@ -1746,7 +1746,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
@@ -1765,7 +1765,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
@@ -1784,7 +1784,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "What We Missed: 1Password Breached Via GitHub Account",
@@ -1803,7 +1803,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "Attackers hijack SoftwareOK downloads to spread a Python RAT and a native backdoor",
@@ -1861,7 +1861,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "Perplexity caught an AI attacker casing its cloud",
@@ -1880,7 +1880,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
@@ -1899,7 +1899,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
@@ -2036,7 +2036,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 11
+      "score": 10
     },
     {
       "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
@@ -2448,52 +2448,45 @@
         "CVE-2026-80325"
       ],
       "articleCount": 1,
-      "score": 65
+      "score": 62
     },
     {
-      "title": "Attackers exploiting an Acronis backup flaw that allows unauthenticated access",
-      "summary": "A new Acronis flaw signals that the backup system intended to save an organization could also hand attackers a roadmap to its entire infrastructure.\nThe cybersecurity company has disclosed an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extensions. Tracked as CVE-2026-87887, the 7.5-rated high-severity flaw is the result of an incorrect authorization weakness that gives unprivileged remote actors access to sensitive information, with no authentication o",
-      "url": "https://www.csoonline.com/article/4257005/attackers-exploiting-an-acronis-backup-flaw-that-allows-unauthenticated-access.html",
-      "date": "2026-12-05T01:25:06.000Z",
-      "severity": "Critical",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "date": "2026-12-05T17:28:53.000Z",
+      "severity": "Medium",
       "tags": [
-        "Actively Exploited"
+        "Critical Infrastructure"
       ],
       "sources": [
-        "CSO Online"
+        "The Hacker News"
       ],
       "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-87887"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-87887"
-      ],
+      "impactScore": 2,
+      "cveMatches": [],
+      "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 61
+      "score": 32
     },
     {
-      "title": "JetBrains TeamCity flaw exploited in the wild to steal dev credentials",
-      "summary": "A critical authentication bypass in the popular JetBrains TeamCity CI/CD server is being exploited in the wild, with attackers able to intercept development credentials and access tokens passed to build agents during workflows. The flaw started being exploited within a day of public disclosure, highlighting the shrinking patch windows enterprises face in the age of AI-assisted patch analysis and exploit development.\nThe flaw, tracked as CVE-2026-136858, allows an unauthenticated attacker who can",
-      "url": "https://www.csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html",
-      "date": "2026-12-04T21:38:13.000Z",
-      "severity": "Critical",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.\n\nFrom that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "date": "2026-12-05T11:17:01.000Z",
+      "severity": "Medium",
       "tags": [
-        "Actively Exploited",
         "Widely-Used Software"
       ],
       "sources": [
-        "CSO Online"
+        "The Hacker News"
       ],
       "sourceCount": 1,
-      "impactScore": 4,
-      "cveMatches": [
-        "CVE-2026-136858"
-      ],
+      "impactScore": 1,
+      "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 53
+      "score": 28
     }
   ],
   "sourcesUsed": [
@@ -2506,5 +2499,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-06T06:27:44.514Z"
+  "lastUpdated": "2026-12-06T15:57:09.164Z"
 }
