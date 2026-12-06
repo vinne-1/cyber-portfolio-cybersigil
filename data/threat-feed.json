@@ -1147,7 +1147,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 23
     },
     {
       "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -1166,7 +1166,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 38
+      "score": 35
     },
     {
       "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -1185,7 +1185,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 33
+      "score": 31
     },
     {
       "title": "The State of Cybersecurity in the Age of AI",
@@ -1204,7 +1204,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 20
     },
     {
       "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
@@ -1225,7 +1225,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 20
     },
     {
       "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
@@ -1244,7 +1244,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 21
+      "score": 19
     },
     {
       "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
@@ -1268,7 +1268,7 @@
         "CVE-2026-80325"
       ],
       "articleCount": 1,
-      "score": 67
+      "score": 65
     },
     {
       "title": "Attackers exploiting an Acronis backup flaw that allows unauthenticated access",
@@ -1291,7 +1291,7 @@
         "CVE-2026-87887"
       ],
       "articleCount": 1,
-      "score": 63
+      "score": 61
     },
     {
       "title": "JetBrains TeamCity flaw exploited in the wild to steal dev credentials",
@@ -1313,7 +1313,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 54
+      "score": 53
     },
     {
       "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
@@ -1332,7 +1332,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 16
     },
     {
       "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
@@ -1351,7 +1351,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "A Security Skeptic's Guide to Frontier Model Speculation",
@@ -1370,7 +1370,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
@@ -1391,7 +1391,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "November's Outages Are a Resilience Wake-up Call",
@@ -1410,7 +1410,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 26
     },
     {
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -1429,7 +1429,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 15
     },
     {
       "title": "Who's Responsible for the AI Agents Running in Your Network?",
@@ -1448,7 +1448,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
@@ -1467,7 +1467,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
@@ -1486,7 +1486,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "Linux’s nearly 21-year-old Netfilter bug lets IPv6 traffic sneak past firewalls",
@@ -1507,7 +1507,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 25
     },
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -1537,7 +1537,7 @@
         "CVE-2026-87887"
       ],
       "articleCount": 2,
-      "score": 62
+      "score": 61
     },
     {
       "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
@@ -1556,7 +1556,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
@@ -1575,7 +1575,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "How CSOs can outrun the vulnerability tsunami",
@@ -1594,7 +1594,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 25
     },
     {
       "title": "What one political campaign’s inbox says about email security",
@@ -1613,7 +1613,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "SOAPA modernizes the SOC for the agentic era",
@@ -1632,7 +1632,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
@@ -1651,7 +1651,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Microsoft 365 attackers are bypassing password resets by registering their own rogue devices",
@@ -1670,7 +1670,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 24
     },
     {
       "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
@@ -1689,7 +1689,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 14
+      "score": 13
     },
     {
       "title": "'Yes&#x21;': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
@@ -1708,7 +1708,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
@@ -1727,7 +1727,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
@@ -1746,7 +1746,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
@@ -1765,7 +1765,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
@@ -1784,7 +1784,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "What We Missed: 1Password Breached Via GitHub Account",
@@ -1823,7 +1823,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 36
     },
     {
       "title": "Django urges immediate upgrades after discovery of high-severity RCE flaw",
@@ -1842,7 +1842,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 24
     },
     {
       "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
@@ -1918,7 +1918,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "HPE patches multiple critical severity network security vulnerabilities",
@@ -1941,7 +1941,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
@@ -1979,7 +1979,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 21
     },
     {
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -2017,7 +2017,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 23
     },
     {
       "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
@@ -2448,7 +2448,7 @@
         "CVE-2026-80325"
       ],
       "articleCount": 1,
-      "score": 67
+      "score": 65
     },
     {
       "title": "Attackers exploiting an Acronis backup flaw that allows unauthenticated access",
@@ -2471,37 +2471,29 @@
         "CVE-2026-87887"
       ],
       "articleCount": 1,
-      "score": 63
+      "score": 61
     },
     {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability\nCVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability\nCVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actor",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-04T12:00:00.000Z",
+      "title": "JetBrains TeamCity flaw exploited in the wild to steal dev credentials",
+      "summary": "A critical authentication bypass in the popular JetBrains TeamCity CI/CD server is being exploited in the wild, with attackers able to intercept development credentials and access tokens passed to build agents during workflows. The flaw started being exploited within a day of public disclosure, highlighting the shrinking patch windows enterprises face in the age of AI-assisted patch analysis and exploit development.\nThe flaw, tracked as CVE-2026-136858, allows an unauthenticated attacker who can",
+      "url": "https://www.csoonline.com/article/4256998/jetbrains-teamcity-flaw-exploited-in-the-wild-to-steal-dev-credentials.html",
+      "date": "2026-12-04T21:38:13.000Z",
       "severity": "Critical",
       "tags": [
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
+        "Actively Exploited",
+        "Widely-Used Software"
       ],
       "sources": [
-        "CISA Advisories"
+        "CSO Online"
       ],
       "sourceCount": 1,
       "impactScore": 4,
       "cveMatches": [
-        "CVE-2026-80325",
-        "CVE-2026-80326",
-        "CVE-2026-139934",
-        "CVE-2026-87887"
+        "CVE-2026-136858"
       ],
-      "knownExploitedCves": [
-        "CVE-2026-80325",
-        "CVE-2026-80326",
-        "CVE-2026-139934",
-        "CVE-2026-87887"
-      ],
-      "articleCount": 2,
-      "score": 62
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 53
     }
   ],
   "sourcesUsed": [
@@ -2514,5 +2506,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-05T23:54:33.200Z"
+  "lastUpdated": "2026-12-06T06:27:44.514Z"
 }
