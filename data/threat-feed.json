@@ -1,6 +1,112 @@
 {
   "articles": [
     {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "source": "Krebs on Security",
+      "date": "2026-12-09T00:42:14.000Z",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+      "severity": "Critical",
+      "tags": [
+        "Zero-Day",
+        "Widely-Used Software"
+      ],
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "impactScore": 4,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "source": "Dark Reading",
+      "date": "2026-12-08T22:35:06.000Z",
+      "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+      "source": "SANS Internet Storm Center",
+      "date": "2026-12-08T22:19:54.000Z",
+      "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://isc.sans.edu/diary/rss/33588",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+      "source": "Dark Reading",
+      "date": "2026-12-08T21:38:32.000Z",
+      "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+      "source": "Dark Reading",
+      "date": "2026-12-08T21:19:05.000Z",
+      "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
+      "source": "Dark Reading",
+      "date": "2026-12-08T18:37:33.000Z",
+      "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "source": "The Hacker News",
+      "date": "2026-12-08T16:41:03.000Z",
+      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
       "source": "Dark Reading",
       "date": "2026-12-08T15:35:21.000Z",
@@ -10,6 +116,36 @@
         "General"
       ],
       "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "source": "The Hacker News",
+      "date": "2026-12-08T13:31:48.000Z",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.\n\nLast week, Fortra said it took immediate precautionary measures,",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "source": "The Hacker News",
+      "date": "2026-12-08T12:50:20.000Z",
+      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.\n\nIts Australian parent company, Megaport, halted trading in its",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -28,6 +164,166 @@
       "impactScore": 0,
       "cveMatches": [
         "CVE-2026-144337"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Siemens Mendix OIDC Provider",
+      "source": "CISA Advisories",
+      "date": "2026-12-08T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nMendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions.\nThe following versions of Siemens Mendix OIDC Provider are affected:\nMendix OIDC Provider (Mendix 10 compatible) vers:intdot/<6.0.0 (CVE-2026-124981)\nMendix OIDC Provider (Mendix 11 compatible) vers:intdot/<6.0.0 (CVE-2026-124981)\nMendix OIDC Provider ",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-124981"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "CISA Malcolm",
+      "source": "CISA Advisories",
+      "date": "2026-12-08T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts.\nThe following versions of CISA Malcolm are affected:\nMalcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908, CVE-2026-133559, CVE-2026-133567, CVE-2026-134586, CVE-2026-134901, CVE-2026-140180, CVE-2026-140264)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.3\nCISA\nMalcolm",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-117672",
+        "CVE-2026-129519",
+        "CVE-2026-130431",
+        "CVE-2026-131908",
+        "CVE-2026-133559",
+        "CVE-2026-133567",
+        "CVE-2026-134586",
+        "CVE-2026-134901",
+        "CVE-2026-140180",
+        "CVE-2026-140264"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Hitachi Energy RTU500 series CMU",
+      "source": "CISA Advisories",
+      "date": "2026-12-08T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nHitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation.\nThe following versions of Hitachi Energy RTU500 series CMU are affected:\nRTU500 series CMU Firmware vers:RTU500_series_CMU_Firmware/>=13.5.1|<=13.5.4, vers:RTU500_s",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "source": "CISA Advisories",
+      "date": "2026-12-08T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. For your system to be exposed to this vulnerability, all of the fol",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-114938"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "CEFALY Connected",
+      "source": "CISA Advisories",
+      "date": "2026-12-08T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device.\nThe following versions of CEFALY Connected are affected:\nConnected vers:all/* (CVE-2026-3414)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 8.1\nCEFALY\nConnected\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nUse of Hard-coded Credentials\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Healthcare and Public Health\nCountries/Areas Deployed: North America, Europe, Au",
+      "severity": "Medium",
+      "tags": [
+        "Critical Infrastructure"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "impactScore": 2,
+      "cveMatches": [
+        "CVE-2026-3414"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "source": "CISA Advisories",
+      "date": "2026-12-08T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSiemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products. - Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI - Untrusted Base64 reaching Base64.g",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-114938"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "source": "CISA Advisories",
+      "date": "2026-12-08T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerabilities on Schneider Electric products and will regularly update this document as information becomes a",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Siemens Mendix Runtime",
+      "source": "CISA Advisories",
+      "date": "2026-12-08T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nThe products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available.\nThe following versions of Siemens Mend",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Siemens Industrial Edge",
+      "source": "CISA Advisories",
+      "date": "2026-12-08T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSiemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available.\nThe following versions of Siemens Industrial Edge are affected:\nIndustrial Edge Cloud Device (IECD) vers:all/* (CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634)\nIndus",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-123634",
+        "CVE-2026-121810",
+        "CVE-2026-113425"
       ],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -398,23 +694,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "source": "The Hacker News",
-      "date": "2026-12-07T12:56:26.000Z",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.\n\n\"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-      "severity": "Medium",
-      "tags": [
-        "Remote Code Execution"
-      ],
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-125690"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "A new cryptography clock starts ticking as AI labs accelerate post-quantum shift",
       "source": "CSO Online",
       "date": "2026-12-07T12:08:05.000Z",
@@ -462,36 +741,6 @@
       ],
       "url": "https://www.csoonline.com/article/4257305/cisa-sounds-the-alarm-on-exploited-azure-and-pingidm-flaws.html",
       "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "source": "The Hacker News",
-      "date": "2026-12-07T11:39:40.000Z",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.\n\n\"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "source": "The Hacker News",
-      "date": "2026-12-07T08:28:10.000Z",
-      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.\n\nTargets of the spear-phishing attacks primarily include government entities, telecommunications",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -625,51 +874,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "November's Outages Are a Resilience Wake-up Call",
-      "source": "Dark Reading",
-      "date": "2026-12-04T16:25:19.000Z",
-      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Who's Responsible for the AI Agents Running in Your Network?",
-      "source": "Dark Reading",
-      "date": "2026-12-04T15:00:00.000Z",
-      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-      "source": "Dark Reading",
-      "date": "2026-12-04T14:14:58.000Z",
-      "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "source": "CISA Advisories",
       "date": "2026-12-04T12:00:00.000Z",
@@ -728,21 +932,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-      "source": "Dark Reading",
-      "date": "2026-12-03T22:51:31.000Z",
-      "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
       "source": "CISA Advisories",
       "date": "2026-12-03T12:00:00.000Z",
@@ -779,21 +968,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-      "source": "SANS Internet Storm Center",
-      "date": "2026-12-03T02:00:03.000Z",
-      "summary": "",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://isc.sans.edu/diary/rss/33572",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
       "source": "Krebs on Security",
       "date": "2026-12-02T15:17:48.000Z",
@@ -806,196 +980,6 @@
       "impactScore": 1,
       "cveMatches": [],
       "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Defense Critical Infrastructure Community Coordination Guide",
-      "source": "CISA Advisories",
-      "date": "2026-12-02T12:00:00.000Z",
-      "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. \nThis guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emerg",
-      "severity": "Medium",
-      "tags": [
-        "Critical Infrastructure"
-      ],
-      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-      "impactScore": 2,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Nextgen Healthcare Mirth Connect",
-      "source": "CISA Advisories",
-      "date": "2026-12-01T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack.\nThe following versions of Nextgen Healthcare Mirth Connect are affected:\nBridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.8\nInnovar Healthcare\nBridgeLink\n\n\n\n\n\n\n3 Vulnerabilities\n\n\n\n\nUse of Default Credentials, Insufficiently Prote",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-128050",
-        "CVE-2026-128061",
-        "CVE-2026-128062"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "OFFIS DCMTK (DICOM Toolkit)",
-      "source": "CISA Advisories",
-      "date": "2026-12-01T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product.\nThe following versions of OFFIS DCMTK (DICOM Toolkit) are affected:\nToolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.1\nOFFIS DCMTK\nToolkit\n\n\n\n\n\n\n2 Vulnerabilities\n\n\n\n\nMissing Authorization, Partial String Comparison\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Healthca",
-      "severity": "Medium",
-      "tags": [
-        "Critical Infrastructure"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-125130",
-        "CVE-2026-126500"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "WAGO OS Linux",
-      "source": "CISA Advisories",
-      "date": "2026-12-01T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings.\nThe following versions of WAGO OS Linux are affected:\ncustom wago_os_linux <4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850)\ncustom wago_os_linux <4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-80466",
-        "CVE-2026-88850"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Advisories",
-      "date": "2026-11-30T12:00:00.000Z",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability\nCVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\nBinding Operational Directive (BO",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-61500",
-        "CVE-2026-125160"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-61500",
-        "CVE-2026-125160"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2026-61500",
-        "CVE-2026-125160"
-      ]
-    },
-    {
-      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-      "source": "CISA Advisories",
-      "date": "2026-11-30T12:00:00.000Z",
-      "summary": "Purpose\nCISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities.\nAs of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the ",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Advisories",
-      "date": "2026-11-27T12:00:00.000Z",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability\nCVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability \nCVE-2026-136716 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability \nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterpr",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-120705",
-        "CVE-2026-129243",
-        "CVE-2026-136716"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-120705",
-        "CVE-2026-129243",
-        "CVE-2026-136716"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2026-120705",
-        "CVE-2026-129243",
-        "CVE-2026-136716"
-      ]
-    },
-    {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Advisories",
-      "date": "2026-11-25T12:00:00.000Z",
-      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability\nCVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validation Vulnerability \nCVE-2025-41450 Danfoss AK-SM 800A Series Improper Authentication Vulnerability \nCVE-2026-103406 Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnera",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2023-25914",
-        "CVE-2023-25915",
-        "CVE-2025-41450",
-        "CVE-2026-103406"
-      ],
-      "knownExploitedCves": [
-        "CVE-2023-25914",
-        "CVE-2023-25915",
-        "CVE-2025-41450",
-        "CVE-2026-103406"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2023-25914",
-        "CVE-2023-25915",
-        "CVE-2025-41450",
-        "CVE-2026-103406"
-      ]
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Advisories",
-      "date": "2026-11-24T12:00:00.000Z",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-131914 Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability \nCVE-2026-132165 Drupal Core Remote Code Execution Vulnerability \nCVE-2026-132224 Optimizely Web Experimentation External Control of Critical State Data Vulnerability \nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks t",
-      "severity": "Critical",
-      "tags": [
-        "Remote Code Execution",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "impactScore": 5,
-      "cveMatches": [
-        "CVE-2026-131914",
-        "CVE-2026-132165",
-        "CVE-2026-132224"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-131914",
-        "CVE-2026-132165",
-        "CVE-2026-132224"
-      ],
       "recentlyAddedToKev": []
     },
     {
@@ -1118,24 +1102,143 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
-    },
-    {
-      "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
-      "source": "Krebs on Security",
-      "date": "2026-10-14T14:22:49.000Z",
-      "summary": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.",
-      "severity": "Medium",
-      "tags": [
-        "Ransomware"
-      ],
-      "url": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
-      "impactScore": 2,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
     }
   ],
   "clusters": [
+    {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "date": "2026-12-09T00:42:14.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Zero-Day",
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "Krebs on Security"
+      ],
+      "sourceCount": 1,
+      "impactScore": 4,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 65
+    },
+    {
+      "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "date": "2026-12-08T22:35:06.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 38
+    },
+    {
+      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+      "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vulnerabilities.",
+      "url": "https://isc.sans.edu/diary/rss/33588",
+      "date": "2026-12-08T22:19:54.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "SANS Internet Storm Center"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 38
+    },
+    {
+      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+      "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+      "date": "2026-12-08T21:38:32.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 27
+    },
+    {
+      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+      "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+      "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+      "date": "2026-12-08T21:19:05.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 27
+    },
+    {
+      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
+      "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+      "date": "2026-12-08T18:37:33.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 25
+    },
+    {
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+      "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "date": "2026-12-08T16:41:03.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 24
+    },
     {
       "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
       "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
@@ -1153,7 +1256,45 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
+      "score": 24
+    },
+    {
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.\n\nLast week, Fortra said it took immediate precautionary measures,",
+      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "date": "2026-12-08T13:31:48.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 23
+    },
+    {
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.\n\nIts Australian parent company, Megaport, halted trading in its",
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "date": "2026-12-08T12:50:20.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 23
     },
     {
       "title": "One email could plant a rogue osTicket admin, and the patch won’t evict it",
@@ -1174,7 +1315,183 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 23
+    },
+    {
+      "title": "CEFALY Connected",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device.\nThe following versions of CEFALY Connected are affected:\nConnected vers:all/* (CVE-2026-3414)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 8.1\nCEFALY\nConnected\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nUse of Hard-coded Credentials\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Healthcare and Public Health\nCountries/Areas Deployed: North America, Europe, Au",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "date": "2026-12-08T12:00:00.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Critical Infrastructure"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 2,
+      "cveMatches": [
+        "CVE-2026-3414"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 35
+    },
+    {
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "summary": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating systems and environments. Our cybersecurity team is actively investigating the impact of the vulnerabilities on Schneider Electric products and will regularly update this document as information becomes a",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "date": "2026-12-08T12:00:00.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 33
+    },
+    {
+      "title": "Siemens Mendix OIDC Provider",
+      "summary": "View CSAF\nSummary\nMendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions.\nThe following versions of Siemens Mendix OIDC Provider are affected:\nMendix OIDC Provider (Mendix 10 compatible) vers:intdot/<6.0.0 (CVE-2026-124981)\nMendix OIDC Provider (Mendix 11 compatible) vers:intdot/<6.0.0 (CVE-2026-124981)\nMendix OIDC Provider ",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "date": "2026-12-08T12:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-124981"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 22
+    },
+    {
+      "title": "CISA Malcolm",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts.\nThe following versions of CISA Malcolm are affected:\nMalcolm <=v26.10.0 (CVE-2026-117672, CVE-2026-129519, CVE-2026-130431, CVE-2026-131908, CVE-2026-133559, CVE-2026-133567, CVE-2026-134586, CVE-2026-134901, CVE-2026-140180, CVE-2026-140264)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.3\nCISA\nMalcolm",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+      "date": "2026-12-08T12:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-117672",
+        "CVE-2026-129519",
+        "CVE-2026-130431",
+        "CVE-2026-131908",
+        "CVE-2026-133559",
+        "CVE-2026-133567",
+        "CVE-2026-134586",
+        "CVE-2026-134901",
+        "CVE-2026-140180",
+        "CVE-2026-140264"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 22
+    },
+    {
+      "title": "Hitachi Energy RTU500 series CMU",
+      "summary": "View CSAF\nSummary\nHitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for information about the mitigation/remediation.\nThe following versions of Hitachi Energy RTU500 series CMU are affected:\nRTU500 series CMU Firmware vers:RTU500_series_CMU_Firmware/>=13.5.1|<=13.5.4, vers:RTU500_s",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "date": "2026-12-08T12:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 22
+    },
+    {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "summary": "View CSAF\nSummary\nOn November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code. For your system to be exposed to this vulnerability, all of the fol",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "date": "2026-12-08T12:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-114938"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 22
+    },
+    {
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "summary": "View CSAF\nSummary\nSiemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditions must be met: - An affected JVM. Including Java runtimes bundled inside products. - Intel and AMD chips are affected in case they support a x86-64 CPU architecture with AVX-512 VBMI - Untrusted Base64 reaching Base64.g",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "date": "2026-12-08T12:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-114938",
+        "CVE-2026-123007",
+        "CVE-2026-123633",
+        "CVE-2026-123634",
+        "CVE-2026-121810",
+        "CVE-2026-113425"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 2,
+      "score": 22
+    },
+    {
+      "title": "Siemens Mendix Runtime",
+      "summary": "View CSAF\nSummary\nThe products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends mitigations for products where fixes are not or not yet available.\nThe following versions of Siemens Mend",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "date": "2026-12-08T12:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 22
     },
     {
       "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
@@ -1193,7 +1510,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 22
     },
     {
       "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
@@ -1214,7 +1531,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 32
     },
     {
       "title": "Why the HashiCorp breach is more dangerous than a source-code compromise",
@@ -1233,7 +1550,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 22
     },
     {
       "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
@@ -1252,7 +1569,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 32
     },
     {
       "title": "Your AI assistant can respect permissions — and still reveal too much",
@@ -1271,7 +1588,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 36
+      "score": 31
     },
     {
       "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
@@ -1290,7 +1607,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 21
     },
     {
       "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
@@ -1309,7 +1626,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 21
     },
     {
       "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
@@ -1333,7 +1650,7 @@
         "CVE-2026-145693"
       ],
       "articleCount": 1,
-      "score": 70
+      "score": 66
     },
     {
       "title": "CSO Awards 2027 winners: Celebrating world-class security strategies",
@@ -1352,7 +1669,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 20
     },
     {
       "title": "Announcing the 2027 CSO Hall of Fame honorees",
@@ -1371,7 +1688,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 20
     },
     {
       "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
@@ -1390,7 +1707,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 22
+      "score": 19
     },
     {
       "title": "TeamViewer’s critical RCE flaw could give attackers the keys to the enterprise",
@@ -1411,7 +1728,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 34
+      "score": 31
     },
     {
       "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
@@ -1430,7 +1747,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 31
+      "score": 28
     },
     {
       "title": "Microsoft warns of actively exploited Exchange Server OWA vulnerability",
@@ -1455,7 +1772,7 @@
         "CVE-2026-145693"
       ],
       "articleCount": 1,
-      "score": 74
+      "score": 71
     },
     {
       "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
@@ -1474,7 +1791,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 21
+      "score": 18
     },
     {
       "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
@@ -1493,7 +1810,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 21
+      "score": 18
     },
     {
       "title": "FBI: Automate response to AI attacks first, review actions later",
@@ -1512,7 +1829,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 17
     },
     {
       "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
@@ -1531,7 +1848,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 17
     },
     {
       "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
@@ -1550,7 +1867,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 17
     },
     {
       "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
@@ -1569,7 +1886,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 17
     },
     {
       "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
@@ -1588,7 +1905,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 53
+      "score": 50
     },
     {
       "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
@@ -1608,7 +1925,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 55
+      "score": 52
     },
     {
       "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
@@ -1627,28 +1944,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
-    },
-    {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.\n\n\"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "date": "2026-12-07T12:56:26.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Remote Code Execution"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-125690"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 30
+      "score": 16
     },
     {
       "title": "A new cryptography clock starts ticking as AI labs accelerate post-quantum shift",
@@ -1667,7 +1963,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 26
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -1691,7 +1987,7 @@
         "CVE-2026-145693"
       ],
       "articleCount": 1,
-      "score": 64
+      "score": 62
     },
     {
       "title": "CISA sounds the alarm on exploited Azure and PingIDM flaws",
@@ -1710,45 +2006,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
-    },
-    {
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.\n\n\"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "date": "2026-12-07T11:39:40.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 17
-    },
-    {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.\n\nTargets of the spear-phishing attacks primarily include government entities, telecommunications",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "date": "2026-12-07T08:28:10.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 17
+      "score": 26
     },
     {
       "title": "How CISOs can close the AI skills gap",
@@ -1767,7 +2025,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 15
     },
     {
       "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
@@ -1786,7 +2044,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "Attackers exploiting an Acronis backup flaw that allows unauthenticated access",
@@ -1828,7 +2086,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 11
+      "score": 10
     },
     {
       "title": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
@@ -1847,7 +2105,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 11
+      "score": 10
     },
     {
       "title": "A Security Skeptic's Guide to Frontier Model Speculation",
@@ -1866,7 +2124,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 11
+      "score": 10
     },
     {
       "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
@@ -1887,64 +2145,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 11
-    },
-    {
-      "title": "November's Outages Are a Resilience Wake-up Call",
-      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
-      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-      "date": "2026-12-04T16:25:19.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 21
-    },
-    {
-      "title": "Who's Responsible for the AI Agents Running in Your Network?",
-      "summary": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-      "date": "2026-12-04T15:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 11
-    },
-    {
-      "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-      "summary": "US government agencies and tech companies urge organizations to accelerate adoption of post-quantum cryptography (PQC) as frontier models reveal new weaknesses in current standards.",
-      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-      "date": "2026-12-04T14:14:58.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 11
+      "score": 10
     },
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -1992,7 +2193,7 @@
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
-      "articleCount": 2,
+      "articleCount": 1,
       "score": 10
     },
     {
@@ -2006,25 +2207,6 @@
       ],
       "sources": [
         "SANS Internet Storm Center"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 10
-    },
-    {
-      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-      "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-      "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-      "date": "2026-12-03T22:51:31.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
       ],
       "sourceCount": 1,
       "impactScore": 0,
@@ -2070,199 +2252,6 @@
       "knownExploitedCves": [],
       "articleCount": 1,
       "score": 20
-    },
-    {
-      "title": "Defense Critical Infrastructure Community Coordination Guide",
-      "summary": "Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government. \nThis guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emerg",
-      "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
-      "date": "2026-12-02T12:00:00.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Critical Infrastructure"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 2,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 22
-    },
-    {
-      "title": "OFFIS DCMTK (DICOM Toolkit)",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product.\nThe following versions of OFFIS DCMTK (DICOM Toolkit) are affected:\nToolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.1\nOFFIS DCMTK\nToolkit\n\n\n\n\n\n\n2 Vulnerabilities\n\n\n\n\nMissing Authorization, Partial String Comparison\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Healthca",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-      "date": "2026-12-01T12:00:00.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Critical Infrastructure"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-125130",
-        "CVE-2026-126500"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 22
-    },
-    {
-      "title": "Nextgen Healthcare Mirth Connect",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack.\nThe following versions of Nextgen Healthcare Mirth Connect are affected:\nBridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.8\nInnovar Healthcare\nBridgeLink\n\n\n\n\n\n\n3 Vulnerabilities\n\n\n\n\nUse of Default Credentials, Insufficiently Prote",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "date": "2026-12-01T12:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-128050",
-        "CVE-2026-128061",
-        "CVE-2026-128062"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 10
-    },
-    {
-      "title": "WAGO OS Linux",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings.\nThe following versions of WAGO OS Linux are affected:\ncustom wago_os_linux <4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850)\ncustom wago_os_linux <4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-      "date": "2026-12-01T12:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-80466",
-        "CVE-2026-88850"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 10
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability\nCVE-2026-125160 TYPO3 CMS Information Disclosure Vulnerability\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\nBinding Operational Directive (BO",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-30T12:00:00.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-61500",
-        "CVE-2026-125160"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-61500",
-        "CVE-2026-125160"
-      ],
-      "articleCount": 1,
-      "score": 54
-    },
-    {
-      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-      "summary": "Purpose\nCISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model (LLM)-driven offensive frameworks that use super intelligence (SI) agents to automate stages of offensive cyber activities.\nAs of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the ",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "date": "2026-11-30T12:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 10
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-120705 OSGeo GeoServer XML Injection Vulnerability\nCVE-2026-129243 OSGeo GeoServer Incorrect Authorization Vulnerability \nCVE-2026-136716 Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability \nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterpr",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-27T12:00:00.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-120705",
-        "CVE-2026-129243",
-        "CVE-2026-136716",
-        "CVE-2023-25914",
-        "CVE-2023-25915",
-        "CVE-2025-41450",
-        "CVE-2026-103406"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-120705",
-        "CVE-2026-129243",
-        "CVE-2026-136716",
-        "CVE-2023-25914",
-        "CVE-2023-25915",
-        "CVE-2025-41450",
-        "CVE-2026-103406"
-      ],
-      "articleCount": 2,
-      "score": 54
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-131914 Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability \nCVE-2026-132165 Drupal Core Remote Code Execution Vulnerability \nCVE-2026-132224 Optimizely Web Experimentation External Control of Critical State Data Vulnerability \nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks t",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-11-24T12:00:00.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Remote Code Execution",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 5,
-      "cveMatches": [
-        "CVE-2026-131914",
-        "CVE-2026-132165",
-        "CVE-2026-132224"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-131914",
-        "CVE-2026-132165",
-        "CVE-2026-132224"
-      ],
-      "articleCount": 1,
-      "score": 58
     },
     {
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
@@ -2416,25 +2405,6 @@
       "knownExploitedCves": [],
       "articleCount": 1,
       "score": 22
-    },
-    {
-      "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
-      "summary": "The United Kingdom has issued economic sanctions against Cryptomus, a chameleonic cryptocurrency platform that experts say serves as a major conduit for payments related to ransomware, narcotics, darknet markets, fraud and cybercrime services that are helping Russia circumvent existing financial restrictions.",
-      "url": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
-      "date": "2026-10-14T14:22:49.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Ransomware"
-      ],
-      "sources": [
-        "Krebs on Security"
-      ],
-      "sourceCount": 1,
-      "impactScore": 2,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 22
     }
   ],
   "top3": [
@@ -2461,7 +2431,7 @@
         "CVE-2026-145693"
       ],
       "articleCount": 1,
-      "score": 74
+      "score": 71
     },
     {
       "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
@@ -2485,31 +2455,27 @@
         "CVE-2026-145693"
       ],
       "articleCount": 1,
-      "score": 70
+      "score": 66
     },
     {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability\nThis type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk esta",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "date": "2026-12-07T12:00:00.000Z",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "date": "2026-12-09T00:42:14.000Z",
       "severity": "Critical",
       "tags": [
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
+        "Zero-Day",
+        "Widely-Used Software"
       ],
       "sources": [
-        "CISA Advisories"
+        "Krebs on Security"
       ],
       "sourceCount": 1,
       "impactScore": 4,
-      "cveMatches": [
-        "CVE-2026-145693"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-145693"
-      ],
+      "cveMatches": [],
+      "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 64
+      "score": 65
     }
   ],
   "sourcesUsed": [
@@ -2522,5 +2488,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-08T16:20:02.348Z"
+  "lastUpdated": "2026-12-09T01:58:05.232Z"
 }
