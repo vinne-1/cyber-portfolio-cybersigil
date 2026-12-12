@@ -1,6 +1,66 @@
 {
   "articles": [
     {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "source": "The Hacker News",
+      "date": "2026-12-12T11:48:35.000Z",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "source": "The Hacker News",
+      "date": "2026-12-12T10:53:27.000Z",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "source": "The Hacker News",
+      "date": "2026-12-12T10:10:06.000Z",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "source": "The Hacker News",
+      "date": "2026-12-12T09:44:28.000Z",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
       "source": "Dark Reading",
       "date": "2026-12-11T21:13:30.000Z",
@@ -349,44 +409,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "source": "The Hacker News",
-      "date": "2026-12-11T06:35:13.000Z",
-      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.\n\nThe kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves.\n\nIt is also",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "source": "The Hacker News",
-      "date": "2026-12-11T05:03:54.000Z",
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.\n\n\"Successful exploitation requires an affected application to use ASP.NET Forms",
-      "severity": "Critical",
-      "tags": [
-        "Actively Exploited",
-        "Remote Code Execution",
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "impactScore": 6,
-      "cveMatches": [
-        "CVE-2026-105519"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-105519"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2026-105519"
-      ]
-    },
-    {
       "title": "Cisco’s ‘medium severity’ email gateway flaws combine into a critical root access threat",
       "source": "CSO Online",
       "date": "2026-12-11T02:05:23.000Z",
@@ -557,49 +579,6 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
-    },
-    {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "source": "The Hacker News",
-      "date": "2026-12-10T18:44:25.000Z",
-      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\n\nTracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.\n\n\"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
-      "severity": "Critical",
-      "tags": [
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "impactScore": 4,
-      "cveMatches": [
-        "CVE-2026-147577"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-147577"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2026-147577"
-      ]
-    },
-    {
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "source": "The Hacker News",
-      "date": "2026-12-10T18:18:28.000Z",
-      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.\n\n\"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-0342"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-0342"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2026-0342"
-      ]
     },
     {
       "title": "Emperador Ransomware Attack Spills From One Company to Another",
@@ -1189,6 +1168,82 @@
   ],
   "clusters": [
     {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "date": "2026-12-12T11:48:35.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 25
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "date": "2026-12-12T10:53:27.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 25
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "date": "2026-12-12T10:10:06.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 35
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "date": "2026-12-12T09:44:28.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 34
+    },
+    {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
       "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
       "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
@@ -1205,7 +1260,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 38
+      "score": 32
     },
     {
       "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
@@ -1224,7 +1279,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 19
     },
     {
       "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
@@ -1243,7 +1298,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 35
+      "score": 29
     },
     {
       "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
@@ -1262,7 +1317,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 18
     },
     {
       "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
@@ -1285,7 +1340,7 @@
         "CVE-2026-140097"
       ],
       "articleCount": 1,
-      "score": 67
+      "score": 62
     },
     {
       "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
@@ -1306,7 +1361,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 32
+      "score": 27
     },
     {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -1325,7 +1380,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 17
     },
     {
       "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
@@ -1344,7 +1399,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 17
     },
     {
       "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
@@ -1365,7 +1420,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 56
+      "score": 51
     },
     {
       "title": "Microsoft rushes out-of-band fix for another IIS flaw, just days after NemesIIS",
@@ -1389,7 +1444,7 @@
         "CVE-2026-105519"
       ],
       "articleCount": 1,
-      "score": 68
+      "score": 63
     },
     {
       "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
@@ -1408,7 +1463,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 17
     },
     {
       "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
@@ -1428,7 +1483,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 46
+      "score": 41
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -1470,7 +1525,7 @@
         "CVE-2026-144435"
       ],
       "articleCount": 3,
-      "score": 68
+      "score": 63
     },
     {
       "title": "The cyber disclosure dilemma: Enterprises want researchers, but laws may deter them",
@@ -1489,7 +1544,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 21
+      "score": 17
     },
     {
       "title": "Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls",
@@ -1499,14 +1554,12 @@
       "severity": "Critical",
       "tags": [
         "Actively Exploited",
-        "DDoS",
-        "Confirmed in CISA KEV Catalog"
+        "DDoS"
       ],
       "sources": [
-        "CSO Online",
-        "The Hacker News"
+        "CSO Online"
       ],
-      "sourceCount": 2,
+      "sourceCount": 1,
       "impactScore": 4,
       "cveMatches": [
         "CVE-2026-0342"
@@ -1514,8 +1567,8 @@
       "knownExploitedCves": [
         "CVE-2026-0342"
       ],
-      "articleCount": 2,
-      "score": 72
+      "articleCount": 1,
+      "score": 63
     },
     {
       "title": "Unpatched orjson flaws expose Python apps to code execution and forged tokens",
@@ -1534,7 +1587,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 21
+      "score": 16
     },
     {
       "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
@@ -1554,7 +1607,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 57
+      "score": 52
     },
     {
       "title": "Embedding MCP into identity and access management",
@@ -1573,7 +1626,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 16
     },
     {
       "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
@@ -1592,7 +1645,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 16
     },
     {
       "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
@@ -1611,7 +1664,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 30
+      "score": 26
     },
     {
       "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
@@ -1631,51 +1684,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 44
-    },
-    {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.\n\nThe kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves.\n\nIt is also",
-      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "date": "2026-12-11T06:35:13.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 30
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.\n\n\"Successful exploitation requires an affected application to use ASP.NET Forms",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "date": "2026-12-11T05:03:54.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Actively Exploited",
-        "Remote Code Execution",
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 6,
-      "cveMatches": [
-        "CVE-2026-105519"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-105519"
-      ],
-      "articleCount": 1,
-      "score": 70
+      "score": 40
     },
     {
       "title": "Cisco’s ‘medium severity’ email gateway flaws combine into a critical root access threat",
@@ -1699,7 +1708,7 @@
         "CVE-2026-131530"
       ],
       "articleCount": 1,
-      "score": 64
+      "score": 61
     },
     {
       "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
@@ -1718,7 +1727,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 18
+      "score": 15
     },
     {
       "title": "A report from security firm Zenity demonstrates that locking autonomous agents in a sandbox isn’t likely to work",
@@ -1737,7 +1746,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 15
     },
     {
       "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
@@ -1756,7 +1765,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 25
     },
     {
       "title": "GitHub single git push RCE flaw offers lessons for software development",
@@ -1777,7 +1786,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 30
+      "score": 27
     },
     {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
@@ -1796,7 +1805,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 14
     },
     {
       "title": "Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack",
@@ -1820,7 +1829,7 @@
         "CVE-2026-147577"
       ],
       "articleCount": 1,
-      "score": 63
+      "score": 60
     },
     {
       "title": "Who Knew DNA Could Secure Data Storage?",
@@ -1839,7 +1848,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 14
     },
     {
       "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
@@ -1862,7 +1871,7 @@
         "CVE-2026-142748"
       ],
       "articleCount": 1,
-      "score": 61
+      "score": 58
     },
     {
       "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
@@ -1881,31 +1890,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
-    },
-    {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\n\nTracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.\n\n\"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
-      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "date": "2026-12-10T18:44:25.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 4,
-      "cveMatches": [
-        "CVE-2026-147577"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-147577"
-      ],
-      "articleCount": 1,
-      "score": 63
+      "score": 14
     },
     {
       "title": "Emperador Ransomware Attack Spills From One Company to Another",
@@ -1924,7 +1909,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 26
     },
     {
       "title": "F5 warns of actively exploited bugs in its BIG-IP and AI security products",
@@ -1949,7 +1934,7 @@
         "CVE-2026-144435"
       ],
       "articleCount": 1,
-      "score": 59
+      "score": 57
     },
     {
       "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
@@ -1976,7 +1961,7 @@
         "CVE-2026-142748"
       ],
       "articleCount": 1,
-      "score": 66
+      "score": 64
     },
     {
       "title": "Systerel S2OPC",
@@ -1997,7 +1982,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 25
     },
     {
       "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
@@ -2019,7 +2004,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "Sunhillo Sureline",
@@ -2045,7 +2030,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "Dynon SkyView HDX EFIS",
@@ -2069,7 +2054,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "Sungrow Logger1000A",
@@ -2088,7 +2073,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
@@ -2110,7 +2095,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
@@ -2133,7 +2118,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "AI coding agents undo post-quantum protections while trying to improve security",
@@ -2152,7 +2137,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
@@ -2171,7 +2156,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "CISOs can’t afford to wait for AI to become risk-free",
@@ -2190,7 +2175,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 13
     },
     {
       "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
@@ -2215,7 +2200,7 @@
         "CVE-2026-142748"
       ],
       "articleCount": 1,
-      "score": 64
+      "score": 63
     },
     {
       "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
@@ -2234,7 +2219,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
@@ -2254,7 +2239,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 36
     },
     {
       "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
@@ -2273,7 +2258,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
@@ -2292,7 +2277,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 11
     },
     {
       "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
@@ -2311,7 +2296,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
@@ -2350,7 +2335,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 48
+      "score": 47
     },
     {
       "title": "Schneider Electric Oracle Java SE and OpenJDK",
@@ -2527,57 +2512,6 @@
   ],
   "top3": [
     {
-      "title": "Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls",
-      "summary": "Palo Alto Networks is warning customers of a high-severity flaw in its PAN-OS software that attackers have already exploited to cause denial-of-service conditions on its firewall services.\nTracked as CVE-2026-0342, the vulnerability carries a CVSS score of 8.3 and stems from improper validation of cryptographic signatures in the software’s Security Assertion Markup Language (SAML) authentication failure.\nThe flaw allows unauthenticated attackers to send specially crafted SAML responses to vulner",
-      "url": "https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html",
-      "date": "2026-12-11T11:21:09.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Actively Exploited",
-        "DDoS",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "CSO Online",
-        "The Hacker News"
-      ],
-      "sourceCount": 2,
-      "impactScore": 4,
-      "cveMatches": [
-        "CVE-2026-0342"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-0342"
-      ],
-      "articleCount": 2,
-      "score": 72
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.\n\n\"Successful exploitation requires an affected application to use ASP.NET Forms",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "date": "2026-12-11T05:03:54.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Actively Exploited",
-        "Remote Code Execution",
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 6,
-      "cveMatches": [
-        "CVE-2026-105519"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-105519"
-      ],
-      "articleCount": 1,
-      "score": 70
-    },
-    {
       "title": "Microsoft rushes out-of-band fix for another IIS flaw, just days after NemesIIS",
       "summary": "Microsoft has released an out-of-band security update to address a remotely exploitable vulnerability in Internet Information Services (IIS), warning that attackers are already exploiting the flaw to execute code on vulnerable servers.\n“Because this vulnerability has been publicly disclosed and is being actively exploited, we’re releasing this update outside our regular monthly schedule so customers can protect affected systems sooner,” Microsoft said in an advisory.\nTracked as CVE-2026-105519, ",
       "url": "https://www.csoonline.com/article/4259799/microsoft-rushes-out-of-bound-fix-for-another-iis-flaw-just-days-after-nemesiis.html",
@@ -2599,7 +2533,73 @@
         "CVE-2026-105519"
       ],
       "articleCount": 1,
-      "score": 68
+      "score": 63
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability\nThis type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civili",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "date": "2026-12-11T12:00:00.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog",
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-140097",
+        "CVE-2026-0342",
+        "CVE-2026-105519",
+        "CVE-2026-136858",
+        "CVE-2026-147577",
+        "CVE-2026-23871",
+        "CVE-2026-52910",
+        "CVE-2026-131530",
+        "CVE-2026-142748",
+        "CVE-2026-144435"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-140097",
+        "CVE-2026-0342",
+        "CVE-2026-105519",
+        "CVE-2026-136858",
+        "CVE-2026-147577",
+        "CVE-2026-23871",
+        "CVE-2026-52910",
+        "CVE-2026-131530",
+        "CVE-2026-142748",
+        "CVE-2026-144435"
+      ],
+      "articleCount": 3,
+      "score": 63
+    },
+    {
+      "title": "Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls",
+      "summary": "Palo Alto Networks is warning customers of a high-severity flaw in its PAN-OS software that attackers have already exploited to cause denial-of-service conditions on its firewall services.\nTracked as CVE-2026-0342, the vulnerability carries a CVSS score of 8.3 and stems from improper validation of cryptographic signatures in the software’s Security Assertion Markup Language (SAML) authentication failure.\nThe flaw allows unauthenticated attackers to send specially crafted SAML responses to vulner",
+      "url": "https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html",
+      "date": "2026-12-11T11:21:09.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Actively Exploited",
+        "DDoS"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-0342"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-0342"
+      ],
+      "articleCount": 1,
+      "score": 63
     }
   ],
   "sourcesUsed": [
@@ -2612,5 +2612,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-12T04:02:35.777Z"
+  "lastUpdated": "2026-12-12T19:50:02.543Z"
 }
