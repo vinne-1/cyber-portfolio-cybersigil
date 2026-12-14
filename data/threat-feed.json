@@ -1,6 +1,251 @@
 {
   "articles": [
     {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "source": "The Hacker News",
+      "date": "2026-12-14T13:16:33.000Z",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.\n\nThe company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+      "severity": "Critical",
+      "tags": [
+        "Zero-Day"
+      ],
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "impactScore": 3,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "source": "The Hacker News",
+      "date": "2026-12-14T13:16:08.000Z",
+      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.\n\n\"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "New China-linked spyware can outlast reboots, resets, and firmware updates",
+      "source": "CSO Online",
+      "date": "2026-12-14T12:20:40.000Z",
+      "summary": "Google is warning of a suspected China-linked cyber espionage group that has developed malware capable of operating entirely in Windows memory, surviving routine firmware upgrades on network appliances, and stealing information from compromised organizations in stealth.\nDubbed Plume Castle, the threat group has targeted telecommunications, aerospace, and other organizations across North America and Europe, maintaining access to some networks for months, according to a disclosure by Google’s Thre",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://www.csoonline.com/article/4260369/new-china-linked-spyware-can-outlast-reboots-resets-and-firmware-updates.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials",
+      "source": "CSO Online",
+      "date": "2026-12-14T11:56:10.000Z",
+      "summary": "Hackers are exploiting a critical vulnerability in the Vite frontend development tool to deploy a backdoor that steals credentials for AI-powered coding tools, including Anthropic’s Claude Code, OpenAI Codex, and Google’s Antigravity.\nThe activity, uncovered by threat intelligence firm Lupovis, involves a malware family exploiting CVE-2026-140097, a security flaw in Vite’s development server that carries a CVSS severity score of 9.1 out of 10. The flaw allows attackers to inject code through imp",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "url": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+      "impactScore": 3,
+      "cveMatches": [
+        "CVE-2026-140097"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-140097"
+      ],
+      "recentlyAddedToKev": [
+        "CVE-2026-140097"
+      ]
+    },
+    {
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "source": "The Hacker News",
+      "date": "2026-12-14T11:40:03.000Z",
+      "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity.\n\nA typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "source": "The Hacker News",
+      "date": "2026-12-14T10:59:08.000Z",
+      "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.\n\nThe malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "source": "The Hacker News",
+      "date": "2026-12-14T10:03:00.000Z",
+      "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.\n\n\"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+      "severity": "Critical",
+      "tags": [
+        "Widely-Used Software",
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-142748"
+      ],
+      "recentlyAddedToKev": [
+        "CVE-2026-142748"
+      ]
+    },
+    {
+      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+      "source": "The Hacker News",
+      "date": "2026-12-14T09:28:23.000Z",
+      "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027.\n\n\"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Why blaming AI as ‘rogue’ is the wrong fix for AI security failures",
+      "source": "CSO Online",
+      "date": "2026-12-14T09:00:00.000Z",
+      "summary": "The headlines around agentic AI incidents have been dramatic. Autonomous agents breaking out of test environments, coordinating attacks and exploiting systems that were never meant to be touched. A phrase like “going rogue” brings a certain vividness to the description.\nBut “rogue AI” is the wrong diagnosis for the wave of agent incidents, and a wrong diagnosis leads to the wrong treatment. Such a diagnosis implies that the agent has free will and that it weighed various options and chose to mis",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "6 signs you’re not so CISO",
+      "source": "CSO Online",
+      "date": "2026-12-14T08:26:59.000Z",
+      "summary": "In these perilous times, CISOs face plenty of serious challenges. While most threats come from external sources, many security leaders also face a growing internal danger — colleagues who think they can do your job better.\nAre you allowing enterprise counterparts, frequently well intentioned (although sometimes not), to usurp and potentially threaten your career? Here are seven signs that indicate you may no longer be a strong CISO.\n1. Shadow IT is rising\nSecuring at the pace of business is one ",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.csoonline.com/article/4258865/6-signs-youre-not-so-ciso.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "source": "The Hacker News",
+      "date": "2026-12-14T07:57:25.000Z",
+      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.\n\nThe activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "impactScore": 3,
+      "cveMatches": [
+        "CVE-2026-140097"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-140097"
+      ],
+      "recentlyAddedToKev": [
+        "CVE-2026-140097"
+      ]
+    },
+    {
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "source": "The Hacker News",
+      "date": "2026-12-14T07:48:35.000Z",
+      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.\n\n\"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+      "severity": "Critical",
+      "tags": [
+        "Actively Exploited"
+      ],
+      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "impactScore": 3,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
+      "source": "SANS Internet Storm Center",
+      "date": "2026-12-14T06:30:32.000Z",
+      "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://isc.sans.edu/diary/rss/33622",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "ING Bank offers lessons in tailoring AI to security operations",
+      "source": "CSO Online",
+      "date": "2026-12-14T06:15:36.000Z",
+      "summary": "A senior security manager at ING Bank took to the stage at Black Hat Europe to offer lessons on the benefits and limitations of implementing AI for security operations in a large, regulated environment.\nAmong ING Bank’s uses include applying AI-driven security analytics to email and web-upload data loss prevention, as well as the detection of credentials in source code. The Amsterdam-based bank is also using data, behavioural patterns, and analyst feedback to prioritise investigations and improv",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.csoonline.com/article/4259993/ing-bank-offers-lessons-in-tailoring-ai-to-security-operations.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+      "source": "SANS Internet Storm Center",
+      "date": "2026-12-14T02:00:02.000Z",
+      "summary": "",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://isc.sans.edu/diary/rss/33620",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
       "source": "SANS Internet Storm Center",
       "date": "2026-12-13T15:02:32.000Z",
@@ -76,25 +321,10 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "source": "The Hacker News",
-      "date": "2026-12-12T09:44:28.000Z",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
       "source": "Dark Reading",
       "date": "2026-12-11T21:13:30.000Z",
-      "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+      "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
       "severity": "Medium",
       "tags": [
         "Ransomware"
@@ -139,7 +369,7 @@
       "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
       "source": "Dark Reading",
       "date": "2026-12-11T18:24:17.000Z",
-      "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+      "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
       "severity": "Low",
       "tags": [
         "General"
@@ -147,44 +377,6 @@
       "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
       "impactScore": 0,
       "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "source": "The Hacker News",
-      "date": "2026-12-11T16:41:37.000Z",
-      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-140097"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-140097"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2026-140097"
-      ]
-    },
-    {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "source": "The Hacker News",
-      "date": "2026-12-11T13:37:18.000Z",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\n\nThe vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "impactScore": 1,
-      "cveMatches": [
-        "CVE-2026-145705"
-      ],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
     },
@@ -198,21 +390,6 @@
         "General"
       ],
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "source": "The Hacker News",
-      "date": "2026-12-11T12:40:00.000Z",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it.\n\nThe investigation was part of a 202-minute assessment by Pentera",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -268,22 +445,6 @@
       ],
       "url": "https://isc.sans.edu/diary/rss/33608",
       "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "source": "The Hacker News",
-      "date": "2026-12-11T12:00:03.000Z",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n\nAffected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.\n\nThat information sat in the company's",
-      "severity": "High",
-      "tags": [
-        "Supply Chain",
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "impactScore": 3,
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -362,22 +523,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "source": "The Hacker News",
-      "date": "2026-12-11T09:19:37.000Z",
-      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.\n\nThat's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
-      "severity": "Critical",
-      "tags": [
-        "Zero-Day",
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "impactScore": 4,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "Embedding MCP into identity and access management",
       "source": "CSO Online",
       "date": "2026-12-11T09:02:40.000Z",
@@ -388,36 +533,6 @@
       ],
       "url": "https://www.csoonline.com/article/4259152/embedding-mcp-into-identity-and-access-management.html",
       "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "source": "The Hacker News",
-      "date": "2026-12-11T08:13:21.000Z",
-      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\n\nThe hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "source": "The Hacker News",
-      "date": "2026-12-11T07:19:57.000Z",
-      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.\n\nSome functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "impactScore": 1,
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -490,23 +605,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "GitHub single git push RCE flaw offers lessons for software development",
-      "source": "CSO Online",
-      "date": "2026-12-10T21:51:07.000Z",
-      "summary": "A remote code execution flaw on GitHub announced earlier this year made it possible to execute code on GitHub’s backend with a crafted git push.\nDuring a Black Hat Europe talk this week Wiz researcher Sagi Tzadik detailed the novel journey Wiz took to discover the flaw, explaining how the critical command-injection vulnerability (CVE-2026-3854) in GitHub’s internal push pipeline should prompt CSOs to reexamine their organisation’s software development pipelines.\nBefore it was resolved the flaw m",
-      "severity": "Medium",
-      "tags": [
-        "Remote Code Execution"
-      ],
-      "url": "https://www.csoonline.com/article/4259395/github-single-git-push-rce-flaw-offers-lessons-for-software-development.html",
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-3854"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
       "source": "Dark Reading",
       "date": "2026-12-10T21:43:49.000Z",
@@ -520,28 +618,6 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
-    },
-    {
-      "title": "Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack",
-      "source": "CSO Online",
-      "date": "2026-12-10T21:05:07.000Z",
-      "summary": "Fortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or commands via a crafted HTTP or HTTPS request.\nTracked as CVE-2026-147577, the improper authentication vulnerability is rated 9.6 in severity. It affects FortiManager and FortiManager Cloud versions 7.6.8 and 8.0.1 through 8.0.2, and FortiAnalyzer and FortiAnalyzer Cloud versions 7.6.8 and 8.0.1 through 8.0.2.\nThere are no virtu",
-      "severity": "Critical",
-      "tags": [
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html",
-      "impactScore": 4,
-      "cveMatches": [
-        "CVE-2026-147577"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-147577"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2026-147577"
-      ]
     },
     {
       "title": "Who Knew DNA Could Secure Data Storage?",
@@ -608,30 +684,6 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
-    },
-    {
-      "title": "F5 warns of actively exploited bugs in its BIG-IP and AI security products",
-      "source": "CSO Online",
-      "date": "2026-12-10T12:20:07.000Z",
-      "summary": "F5 administrators have two new security vulnerabilities to worry about, with the network and application security company warning that attackers are already exploiting both in the wild.\nThe vulnerabilities affect F5’s BIG-IP Access Policy Manager (APM) and its AI Guardrails and AI Red Team products. F5 disclosed the issue in two separate security advisories published on December 9, identifying them as CVE-2026-145717 and CVE-2026-144435, respectively.\nThe US Cybersecurity and Infrastructure Secu",
-      "severity": "Critical",
-      "tags": [
-        "Actively Exploited"
-      ],
-      "url": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html",
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-145717",
-        "CVE-2026-144435"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-145717",
-        "CVE-2026-144435"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2026-145717",
-        "CVE-2026-144435"
-      ]
     },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -820,21 +872,6 @@
       ]
     },
     {
-      "title": "AI coding agents undo post-quantum protections while trying to improve security",
-      "source": "CSO Online",
-      "date": "2026-12-10T11:50:40.000Z",
-      "summary": "AI coding agents are introducing quantum-vulnerable cryptography into new applications and, in some cases, removing post-quantum protections already enabled by default, according to research by OX Security, raising questions about cryptographic choices in AI-assisted software development.\nThe application security firm ran 30 development tasks through Claude Code 2.1.337 using four Anthropic models. When asked to harden TLS settings, the agents sometimes replaced runtime’s built-in key-exchange l",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.csoonline.com/article/4259112/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
       "source": "Dark Reading",
       "date": "2026-12-10T11:20:00.000Z",
@@ -859,21 +896,6 @@
         "General"
       ],
       "url": "https://isc.sans.edu/diary/rss/33598",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "CISOs can’t afford to wait for AI to become risk-free",
-      "source": "CSO Online",
-      "date": "2026-12-10T09:03:19.000Z",
-      "summary": "For many chief information security officers (CISOs), artificial intelligence presents an uncomfortable dilemma. Move too quickly, and you risk introducing technologies you don’t fully understand into critical business operations. Move too slowly, and you risk falling behind.\nBoth concerns are legitimate, but the bigger mistake is assuming that avoiding AI altogether is the safest option.\nAI is becoming embedded in the tools employees use, the processes businesses depend on, and the security sys",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.csoonline.com/article/4258573/cisos-cant-afford-to-wait-for-ai-to-become-risk-free.html",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -912,37 +934,6 @@
         "General"
       ],
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "source": "SANS Internet Storm Center",
-      "date": "2026-12-09T18:20:17.000Z",
-      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
-      "severity": "High",
-      "tags": [
-        "Remote Code Execution",
-        "Widely-Used Software"
-      ],
-      "url": "https://isc.sans.edu/diary/rss/33592",
-      "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-      "source": "SANS Internet Storm Center",
-      "date": "2026-12-09T18:12:08.000Z",
-      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://isc.sans.edu/diary/rss/33594",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -1167,6 +1158,305 @@
   ],
   "clusters": [
     {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.\n\nThe company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "date": "2026-12-14T13:16:33.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Zero-Day"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 3,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 63
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.\n\n\"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "date": "2026-12-14T13:16:08.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 39
+    },
+    {
+      "title": "New China-linked spyware can outlast reboots, resets, and firmware updates",
+      "summary": "Google is warning of a suspected China-linked cyber espionage group that has developed malware capable of operating entirely in Windows memory, surviving routine firmware upgrades on network appliances, and stealing information from compromised organizations in stealth.\nDubbed Plume Castle, the threat group has targeted telecommunications, aerospace, and other organizations across North America and Europe, maintaining access to some networks for months, according to a disclosure by Google’s Thre",
+      "url": "https://www.csoonline.com/article/4260369/new-china-linked-spyware-can-outlast-reboots-resets-and-firmware-updates.html",
+      "date": "2026-12-14T12:20:40.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 39
+    },
+    {
+      "title": "Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials",
+      "summary": "Hackers are exploiting a critical vulnerability in the Vite frontend development tool to deploy a backdoor that steals credentials for AI-powered coding tools, including Anthropic’s Claude Code, OpenAI Codex, and Google’s Antigravity.\nThe activity, uncovered by threat intelligence firm Lupovis, involves a malware family exploiting CVE-2026-140097, a security flaw in Vite’s development server that carries a CVSS severity score of 9.1 out of 10. The flaw allows attackers to inject code through imp",
+      "url": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+      "date": "2026-12-14T11:56:10.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 3,
+      "cveMatches": [
+        "CVE-2026-140097"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-140097"
+      ],
+      "articleCount": 1,
+      "score": 72
+    },
+    {
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity.\n\nA typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
+      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "date": "2026-12-14T11:40:03.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 28
+    },
+    {
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.\n\nThe malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "date": "2026-12-14T10:59:08.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 38
+    },
+    {
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.\n\n\"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "date": "2026-12-14T10:03:00.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Widely-Used Software",
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-142748",
+        "CVE-2026-145705"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-142748"
+      ],
+      "articleCount": 1,
+      "score": 73
+    },
+    {
+      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+      "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027.\n\n\"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
+      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+      "date": "2026-12-14T09:28:23.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 27
+    },
+    {
+      "title": "Why blaming AI as ‘rogue’ is the wrong fix for AI security failures",
+      "summary": "The headlines around agentic AI incidents have been dramatic. Autonomous agents breaking out of test environments, coordinating attacks and exploiting systems that were never meant to be touched. A phrase like “going rogue” brings a certain vividness to the description.\nBut “rogue AI” is the wrong diagnosis for the wave of agent incidents, and a wrong diagnosis leads to the wrong treatment. Such a diagnosis implies that the agent has free will and that it weighed various options and chose to mis",
+      "url": "https://www.csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html",
+      "date": "2026-12-14T09:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 26
+    },
+    {
+      "title": "6 signs you’re not so CISO",
+      "summary": "In these perilous times, CISOs face plenty of serious challenges. While most threats come from external sources, many security leaders also face a growing internal danger — colleagues who think they can do your job better.\nAre you allowing enterprise counterparts, frequently well intentioned (although sometimes not), to usurp and potentially threaten your career? Here are seven signs that indicate you may no longer be a strong CISO.\n1. Shadow IT is rising\nSecuring at the pace of business is one ",
+      "url": "https://www.csoonline.com/article/4258865/6-signs-youre-not-so-ciso.html",
+      "date": "2026-12-14T08:26:59.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 26
+    },
+    {
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.\n\nThe activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "date": "2026-12-14T07:57:25.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 3,
+      "cveMatches": [
+        "CVE-2026-140097"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-140097"
+      ],
+      "articleCount": 1,
+      "score": 70
+    },
+    {
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.\n\n\"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "date": "2026-12-14T07:48:35.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Actively Exploited"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 3,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 60
+    },
+    {
+      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
+      "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
+      "url": "https://isc.sans.edu/diary/rss/33622",
+      "date": "2026-12-14T06:30:32.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "SANS Internet Storm Center"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 25
+    },
+    {
+      "title": "ING Bank offers lessons in tailoring AI to security operations",
+      "summary": "A senior security manager at ING Bank took to the stage at Black Hat Europe to offer lessons on the benefits and limitations of implementing AI for security operations in a large, regulated environment.\nAmong ING Bank’s uses include applying AI-driven security analytics to email and web-upload data loss prevention, as well as the detection of credentials in source code. The Amsterdam-based bank is also using data, behavioural patterns, and analyst feedback to prioritise investigations and improv",
+      "url": "https://www.csoonline.com/article/4259993/ing-bank-offers-lessons-in-tailoring-ai-to-security-operations.html",
+      "date": "2026-12-14T06:15:36.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 25
+    },
+    {
+      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+      "summary": "",
+      "url": "https://isc.sans.edu/diary/rss/33620",
+      "date": "2026-12-14T02:00:02.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "SANS Internet Storm Center"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 23
+    },
+    {
       "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
       "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
       "url": "https://isc.sans.edu/diary/rss/33618",
@@ -1183,7 +1473,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 19
     },
     {
       "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
@@ -1202,7 +1492,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 21
+      "score": 17
     },
     {
       "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
@@ -1221,7 +1511,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 13
     },
     {
       "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
@@ -1240,7 +1530,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 13
     },
     {
       "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
@@ -1259,30 +1549,11 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
-    },
-    {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "date": "2026-12-12T09:44:28.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 26
+      "score": 24
     },
     {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+      "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
       "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
       "date": "2026-12-11T21:13:30.000Z",
       "severity": "Medium",
@@ -1297,7 +1568,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 25
     },
     {
       "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
@@ -1316,7 +1587,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
@@ -1335,11 +1606,11 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 22
     },
     {
       "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-      "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+      "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
       "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
       "date": "2026-12-11T18:24:17.000Z",
       "severity": "Low",
@@ -1354,51 +1625,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
-    },
-    {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "date": "2026-12-11T16:41:37.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-140097"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-140097"
-      ],
-      "articleCount": 1,
-      "score": 57
-    },
-    {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.\n\nThe threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.\n\nThe vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "date": "2026-12-11T13:37:18.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [
-        "CVE-2026-145705"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 23
+      "score": 12
     },
     {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -1417,26 +1644,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
-    },
-    {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it.\n\nThe investigation was part of a 202-minute assessment by Pentera",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "date": "2026-12-11T12:40:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
@@ -1457,7 +1665,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 47
+      "score": 45
     },
     {
       "title": "Microsoft rushes out-of-band fix for another IIS flaw, just days after NemesIIS",
@@ -1481,7 +1689,7 @@
         "CVE-2026-105519"
       ],
       "articleCount": 1,
-      "score": 59
+      "score": 58
     },
     {
       "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
@@ -1500,27 +1708,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.\n\nAffected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.\n\nThat information sat in the company's",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "date": "2026-12-11T12:00:03.000Z",
-      "severity": "High",
-      "tags": [
-        "Supply Chain",
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 37
+      "score": 11
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -1562,7 +1750,7 @@
         "CVE-2026-144435"
       ],
       "articleCount": 3,
-      "score": 59
+      "score": 58
     },
     {
       "title": "The cyber disclosure dilemma: Enterprises want researchers, but laws may deter them",
@@ -1581,7 +1769,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls",
@@ -1605,7 +1793,7 @@
         "CVE-2026-0342"
       ],
       "articleCount": 1,
-      "score": 59
+      "score": 58
     },
     {
       "title": "Unpatched orjson flaws expose Python apps to code execution and forged tokens",
@@ -1624,27 +1812,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
-    },
-    {
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.\n\nThat's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "date": "2026-12-11T09:19:37.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Zero-Day",
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 4,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 48
+      "score": 11
     },
     {
       "title": "Embedding MCP into identity and access management",
@@ -1663,45 +1831,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
-    },
-    {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.\n\nThe hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "date": "2026-12-11T08:13:21.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 12
-    },
-    {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.\n\nSome functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
-      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "date": "2026-12-11T07:19:57.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 22
+      "score": 11
     },
     {
       "title": "Cisco’s ‘medium severity’ email gateway flaws combine into a critical root access threat",
@@ -1725,7 +1855,7 @@
         "CVE-2026-131530"
       ],
       "articleCount": 1,
-      "score": 58
+      "score": 57
     },
     {
       "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
@@ -1744,7 +1874,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 12
+      "score": 11
     },
     {
       "title": "A report from security firm Zenity demonstrates that locking autonomous agents in a sandbox isn’t likely to work",
@@ -1763,7 +1893,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
@@ -1782,28 +1912,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
-    },
-    {
-      "title": "GitHub single git push RCE flaw offers lessons for software development",
-      "summary": "A remote code execution flaw on GitHub announced earlier this year made it possible to execute code on GitHub’s backend with a crafted git push.\nDuring a Black Hat Europe talk this week Wiz researcher Sagi Tzadik detailed the novel journey Wiz took to discover the flaw, explaining how the critical command-injection vulnerability (CVE-2026-3854) in GitHub’s internal push pipeline should prompt CSOs to reexamine their organisation’s software development pipelines.\nBefore it was resolved the flaw m",
-      "url": "https://www.csoonline.com/article/4259395/github-single-git-push-rce-flaw-offers-lessons-for-software-development.html",
-      "date": "2026-12-10T21:51:07.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Remote Code Execution"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-3854"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 24
+      "score": 21
     },
     {
       "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
@@ -1823,30 +1932,6 @@
       "knownExploitedCves": [],
       "articleCount": 1,
       "score": 11
-    },
-    {
-      "title": "Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack",
-      "summary": "Fortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or commands via a crafted HTTP or HTTPS request.\nTracked as CVE-2026-147577, the improper authentication vulnerability is rated 9.6 in severity. It affects FortiManager and FortiManager Cloud versions 7.6.8 and 8.0.1 through 8.0.2, and FortiAnalyzer and FortiAnalyzer Cloud versions 7.6.8 and 8.0.1 through 8.0.2.\nThere are no virtu",
-      "url": "https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html",
-      "date": "2026-12-10T21:05:07.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 4,
-      "cveMatches": [
-        "CVE-2026-147577"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-147577"
-      ],
-      "articleCount": 1,
-      "score": 58
     },
     {
       "title": "Who Knew DNA Could Secure Data Storage?",
@@ -1926,32 +2011,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
-    },
-    {
-      "title": "F5 warns of actively exploited bugs in its BIG-IP and AI security products",
-      "summary": "F5 administrators have two new security vulnerabilities to worry about, with the network and application security company warning that attackers are already exploiting both in the wild.\nThe vulnerabilities affect F5’s BIG-IP Access Policy Manager (APM) and its AI Guardrails and AI Red Team products. F5 disclosed the issue in two separate security advisories published on December 9, identifying them as CVE-2026-145717 and CVE-2026-144435, respectively.\nThe US Cybersecurity and Infrastructure Secu",
-      "url": "https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html",
-      "date": "2026-12-10T12:20:07.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Actively Exploited"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-145717",
-        "CVE-2026-144435"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-145717",
-        "CVE-2026-144435"
-      ],
-      "articleCount": 1,
-      "score": 55
+      "score": 23
     },
     {
       "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
@@ -1978,7 +2038,7 @@
         "CVE-2026-142748"
       ],
       "articleCount": 1,
-      "score": 62
+      "score": 61
     },
     {
       "title": "Systerel S2OPC",
@@ -1999,7 +2059,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 23
     },
     {
       "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
@@ -2138,25 +2198,6 @@
       "score": 11
     },
     {
-      "title": "AI coding agents undo post-quantum protections while trying to improve security",
-      "summary": "AI coding agents are introducing quantum-vulnerable cryptography into new applications and, in some cases, removing post-quantum protections already enabled by default, according to research by OX Security, raising questions about cryptographic choices in AI-assisted software development.\nThe application security firm ran 30 development tasks through Claude Code 2.1.337 using four Anthropic models. When asked to harden TLS settings, the agents sometimes replaced runtime’s built-in key-exchange l",
-      "url": "https://www.csoonline.com/article/4259112/ai-coding-agents-undo-post-quantum-protections-while-trying-to-improve-security.html",
-      "date": "2026-12-10T11:50:40.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 11
-    },
-    {
       "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
       "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
       "url": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
@@ -2167,25 +2208,6 @@
       ],
       "sources": [
         "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 11
-    },
-    {
-      "title": "CISOs can’t afford to wait for AI to become risk-free",
-      "summary": "For many chief information security officers (CISOs), artificial intelligence presents an uncomfortable dilemma. Move too quickly, and you risk introducing technologies you don’t fully understand into critical business operations. Move too slowly, and you risk falling behind.\nBoth concerns are legitimate, but the bigger mistake is assuming that avoiding AI altogether is the safest option.\nAI is becoming embedded in the tools employees use, the processes businesses depend on, and the security sys",
-      "url": "https://www.csoonline.com/article/4258573/cisos-cant-afford-to-wait-for-ai-to-become-risk-free.html",
-      "date": "2026-12-10T09:03:19.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CSO Online"
       ],
       "sourceCount": 1,
       "impactScore": 0,
@@ -2230,45 +2252,6 @@
       ],
       "sources": [
         "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 11
-    },
-    {
-      "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-      "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
-      "url": "https://isc.sans.edu/diary/rss/33592",
-      "date": "2026-12-09T18:20:17.000Z",
-      "severity": "High",
-      "tags": [
-        "Remote Code Execution",
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "SANS Internet Storm Center"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 35
-    },
-    {
-      "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-      "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
-      "url": "https://isc.sans.edu/diary/rss/33594",
-      "date": "2026-12-09T18:12:08.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "SANS Internet Storm Center"
       ],
       "sourceCount": 1,
       "impactScore": 0,
@@ -2510,80 +2493,75 @@
   ],
   "top3": [
     {
-      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "summary": "Update December 11, 2026:\nCISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026.\nPurpose\nCISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748, known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafte",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "date": "2026-12-10T12:00:00.000Z",
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.\n\n\"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "date": "2026-12-14T10:03:00.000Z",
       "severity": "Critical",
       "tags": [
-        "Remote Code Execution",
         "Widely-Used Software",
         "Confirmed in CISA KEV Catalog"
       ],
       "sources": [
-        "CISA Advisories"
+        "The Hacker News"
       ],
       "sourceCount": 1,
-      "impactScore": 6,
+      "impactScore": 4,
       "cveMatches": [
-        "CVE-2026-105519",
-        "CVE-2026-142748"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-105519",
-        "CVE-2026-142748"
-      ],
-      "articleCount": 1,
-      "score": 62
-    },
-    {
-      "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-      "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-      "date": "2026-12-09T22:52:05.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Remote Code Execution",
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 6,
-      "cveMatches": [
-        "CVE-2026-142748"
+        "CVE-2026-142748",
+        "CVE-2026-145705"
       ],
       "knownExploitedCves": [
         "CVE-2026-142748"
       ],
       "articleCount": 1,
-      "score": 61
+      "score": 73
     },
     {
-      "title": "Microsoft rushes out-of-band fix for another IIS flaw, just days after NemesIIS",
-      "summary": "Microsoft has released an out-of-band security update to address a remotely exploitable vulnerability in Internet Information Services (IIS), warning that attackers are already exploiting the flaw to execute code on vulnerable servers.\n“Because this vulnerability has been publicly disclosed and is being actively exploited, we’re releasing this update outside our regular monthly schedule so customers can protect affected systems sooner,” Microsoft said in an advisory.\nTracked as CVE-2026-105519, ",
-      "url": "https://www.csoonline.com/article/4259799/microsoft-rushes-out-of-bound-fix-for-another-iis-flaw-just-days-after-nemesiis.html",
-      "date": "2026-12-11T12:30:12.000Z",
+      "title": "Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials",
+      "summary": "Hackers are exploiting a critical vulnerability in the Vite frontend development tool to deploy a backdoor that steals credentials for AI-powered coding tools, including Anthropic’s Claude Code, OpenAI Codex, and Google’s Antigravity.\nThe activity, uncovered by threat intelligence firm Lupovis, involves a malware family exploiting CVE-2026-140097, a security flaw in Vite’s development server that carries a CVSS severity score of 9.1 out of 10. The flaw allows attackers to inject code through imp",
+      "url": "https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html",
+      "date": "2026-12-14T11:56:10.000Z",
       "severity": "Critical",
       "tags": [
-        "Actively Exploited",
-        "Widely-Used Software"
+        "Confirmed in CISA KEV Catalog"
       ],
       "sources": [
         "CSO Online"
       ],
       "sourceCount": 1,
-      "impactScore": 4,
+      "impactScore": 3,
       "cveMatches": [
-        "CVE-2026-105519"
+        "CVE-2026-140097"
       ],
       "knownExploitedCves": [
-        "CVE-2026-105519"
+        "CVE-2026-140097"
       ],
       "articleCount": 1,
-      "score": 59
+      "score": 72
+    },
+    {
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.\n\nThe activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "date": "2026-12-14T07:57:25.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 3,
+      "cveMatches": [
+        "CVE-2026-140097"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-140097"
+      ],
+      "articleCount": 1,
+      "score": 70
     }
   ],
   "sourcesUsed": [
@@ -2596,5 +2574,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-14T00:07:21.212Z"
+  "lastUpdated": "2026-12-14T14:30:53.564Z"
 }
