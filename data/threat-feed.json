@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "source": "The Hacker News",
+      "date": "2026-12-17T19:48:21.000Z",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.\n\nThe project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+      "severity": "Medium",
+      "tags": [
+        "Remote Code Execution"
+      ],
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "impactScore": 2,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "source": "The Hacker News",
+      "date": "2026-12-17T18:55:47.000Z",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "source": "The Hacker News",
       "date": "2026-12-17T14:55:00.000Z",
@@ -158,6 +188,71 @@
       "recentlyAddedToKev": []
     },
     {
+      "title": "Inductive Automation Ignition",
+      "source": "CISA Advisories",
+      "date": "2026-12-17T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions.\nThe following versions of Inductive Automation Ignition are affected:\nIgnition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 6.5\nInductive Automation\nIgnition Gateway\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nIncorrect Authorization\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technolo",
+      "severity": "Medium",
+      "tags": [
+        "Critical Infrastructure"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "impactScore": 2,
+      "cveMatches": [
+        "CVE-2026-146833"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Lantronix Inc. EDS5000",
+      "source": "CISA Advisories",
+      "date": "2026-12-17T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content.\nThe following versions of Lantronix Inc. EDS5000 are affected:\nEDS5000 Device Server Firmware <2.3.0.1R1 (CVE-2026-147700)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 7.4\nLantronix Inc.\nEDS5000 Device Server Firmware\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nImproper Link Resolution Before File Access ('Link Following'",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-147700"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "DPS Telecom NetGuardian832-G5",
+      "source": "CISA Advisories",
+      "date": "2026-12-17T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to take full control of the device.\nThe following versions of DPS Telecom NetGuardian832-G5 are affected:\nNetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-134590",
+        "CVE-2026-134906",
+        "CVE-2026-134911",
+        "CVE-2026-140328",
+        "CVE-2026-140438",
+        "CVE-2026-140439",
+        "CVE-2026-141678",
+        "CVE-2026-144494",
+        "CVE-2026-144495",
+        "CVE-2026-146742",
+        "CVE-2026-146745",
+        "CVE-2026-146852",
+        "CVE-2026-147462",
+        "CVE-2026-147468",
+        "CVE-2026-147469"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "Crebri Technologies ERP",
       "source": "CISA Advisories",
       "date": "2026-12-17T12:00:00.000Z",
@@ -171,6 +266,56 @@
       "cveMatches": [
         "CVE-2026-147536"
       ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Tenda Technology Co. HG15",
+      "source": "CISA Advisories",
+      "date": "2026-12-17T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service.\nThe following versions of Tenda Technology Co. HG15 are affected:\nTenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.8\nTenda Technology Co.\nTenda HG15 AX1500 Wi-Fi VoIP XPON ONT\n\n\n\n\n\n\n2 Vulnerabilities\n\n\n\n\nUse of Hard-coded Crede",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-134905",
+        "CVE-2026-146410"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "source": "CISA Advisories",
+      "date": "2026-12-17T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution.\nThe following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected:\nZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 8.8\nTozed Kangwei\nZLT X300 / X300A 5G CPE Router\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nImproper Neutralization of Special Elements used in an OS Command ('OS Command Injection')\n\n\n\n\nBackgrou",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-147761"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "source": "CISA Advisories",
+      "date": "2026-12-17T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.\nThe following versions of Tycon Systems TPDIN-SC48-20 are affected:\nTPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 ()\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 10\nTycon Systems\nTPDIN-SC48-20 V3 (switch board firmware)\n\n\n\n\n\n\n5 Vulnerabilities\n\n\n\n\nMissing Au",
+      "severity": "Medium",
+      "tags": [
+        "DDoS"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "impactScore": 1,
+      "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
     },
@@ -194,6 +339,23 @@
       "recentlyAddedToKev": []
     },
     {
+      "title": "Netis Systems MW5360",
+      "source": "CISA Advisories",
+      "date": "2026-12-17T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis Systems MW5360 are affected:\nMW5360 Router <=V1.0.1.7563 (CVE-2026-144285)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 10\nNetis Systems\nMW5360 Router\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nHidden Functionality\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Commercial Facilities, Informat",
+      "severity": "Medium",
+      "tags": [
+        "Critical Infrastructure"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "impactScore": 2,
+      "cveMatches": [
+        "CVE-2026-144285"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "Oxford Instruments Imaris Viewer",
       "source": "CISA Advisories",
       "date": "2026-12-17T12:00:00.000Z",
@@ -207,6 +369,23 @@
       "cveMatches": [
         "CVE-2026-1234",
         "CVE-2026-12345"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "LPD-MAX LPD-503",
+      "source": "CISA Advisories",
+      "date": "2026-12-17T12:00:00.000Z",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.\nThe following versions of LPD-MAX LPD-503 are affected:\nLPD-503 vers:all/* (CVE-2026-123793)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.8\nLPD-MAX\nLPD-503\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nExposed Dangerous Method or Function\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Critical Manufacturing, Chemical\nCountries/Areas Deployed: Worldwide\nCompany ",
+      "severity": "Medium",
+      "tags": [
+        "Critical Infrastructure"
+      ],
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "impactScore": 2,
+      "cveMatches": [
+        "CVE-2026-123793"
       ],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -282,36 +461,6 @@
       ],
       "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
       "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "source": "The Hacker News",
-      "date": "2026-12-17T08:01:26.000Z",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.\n\n\"The incident that",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "source": "The Hacker News",
-      "date": "2026-12-17T07:14:15.000Z",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-      "severity": "Critical",
-      "tags": [
-        "Actively Exploited"
-      ],
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "impactScore": 3,
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -728,152 +877,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Siemens debsbom",
-      "source": "CISA Advisories",
-      "date": "2026-12-15T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\ndebsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version.\nThe following versions of Siemens debsbom are affected:\ndebsbom vers:intdot/<0.11.0 (CVE-2026-137897)\nCVSS\nVendor\nEquipment",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-137897"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Advisories",
-      "date": "2026-12-15T12:00:00.000Z",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability\nCVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability \nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-0",
-      "severity": "Critical",
-      "tags": [
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "impactScore": 4,
-      "cveMatches": [
-        "CVE-2026-123903",
-        "CVE-2026-142119"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-123903",
-        "CVE-2026-142119"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2026-123903",
-        "CVE-2026-142119"
-      ]
-    },
-    {
-      "title": "Siemens COMOS",
-      "source": "CISA Advisories",
-      "date": "2026-12-15T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nCOMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version.\nThe following versions of Siemens COMOS are affected:\nCOMOS vers:intdot/<10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306, CVE-",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-2648",
-        "CVE-2026-4455",
-        "CVE-2026-6305",
-        "CVE-2026-6306"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Siemens WIBU CodeMeter Runtime",
-      "source": "CISA Advisories",
-      "date": "2026-12-15T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nWIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions.\nThe following versions of Siemens WIBU CodeMeter Runtime are affected:\nSIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-81572",
-        "CVE-2026-81573",
-        "CVE-2026-81574"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Schneider Electric PowerLogic Engineering Suite",
-      "source": "CISA Advisories",
-      "date": "2026-12-15T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-      "source": "CISA Advisories",
-      "date": "2026-12-15T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nSENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.\nThe following versions of Siemens SENTRON 7KT PAC1261 Data Manager are affected:",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software",
-        "DDoS"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-98432"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Siemens SIMATIC S7 PLCs Web Server",
-      "source": "CISA Advisories",
-      "date": "2026-12-15T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemen",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-      "source": "CISA Advisories",
-      "date": "2026-12-15T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nSchneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remedi",
-      "severity": "Medium",
-      "tags": [
-        "Remote Code Execution"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-127148"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
       "source": "SANS Internet Storm Center",
       "date": "2026-12-15T02:00:03.000Z",
@@ -1088,6 +1091,44 @@
   ],
   "clusters": [
     {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.\n\nThe project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "date": "2026-12-17T19:48:21.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Remote Code Execution"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 2,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 42
+    },
+    {
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "date": "2026-12-17T18:55:47.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 28
+    },
+    {
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.\n\nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
       "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
@@ -1104,7 +1145,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 39
+      "score": 36
     },
     {
       "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
@@ -1123,7 +1164,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 41
+      "score": 39
     },
     {
       "title": "Redis breach exposes customer backups and CI/CD secrets across GitHub repos",
@@ -1142,7 +1183,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 26
     },
     {
       "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
@@ -1161,7 +1202,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 26
     },
     {
       "title": "FortiWeb bug that makes anyone a firewall admin is under attack",
@@ -1185,7 +1226,7 @@
         "CVE-2026-142383"
       ],
       "articleCount": 1,
-      "score": 74
+      "score": 72
     },
     {
       "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
@@ -1204,7 +1245,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 38
+      "score": 36
     },
     {
       "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
@@ -1223,7 +1264,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 62
+      "score": 60
     },
     {
       "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
@@ -1242,7 +1283,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 25
     },
     {
       "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
@@ -1261,7 +1302,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 25
     },
     {
       "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
@@ -1280,7 +1321,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 25
     },
     {
       "title": "OFFIS DCMTK",
@@ -1303,7 +1344,28 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 51
+      "score": 49
+    },
+    {
+      "title": "Inductive Automation Ignition",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions.\nThe following versions of Inductive Automation Ignition are affected:\nIgnition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 6.5\nInductive Automation\nIgnition Gateway\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nIncorrect Authorization\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technolo",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "date": "2026-12-17T12:00:00.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Critical Infrastructure"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 2,
+      "cveMatches": [
+        "CVE-2026-146833"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 37
     },
     {
       "title": "Crebri Technologies ERP",
@@ -1324,7 +1386,28 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 39
+      "score": 37
+    },
+    {
+      "title": "Netis Systems MW5360",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis Systems MW5360 are affected:\nMW5360 Router <=V1.0.1.7563 (CVE-2026-144285)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 10\nNetis Systems\nMW5360 Router\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nHidden Functionality\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Commercial Facilities, Informat",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "date": "2026-12-17T12:00:00.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Critical Infrastructure"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 2,
+      "cveMatches": [
+        "CVE-2026-144285"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 37
     },
     {
       "title": "Oxford Instruments Imaris Viewer",
@@ -1346,7 +1429,146 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 39
+      "score": 37
+    },
+    {
+      "title": "LPD-MAX LPD-503",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.\nThe following versions of LPD-MAX LPD-503 are affected:\nLPD-503 vers:all/* (CVE-2026-123793)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.8\nLPD-MAX\nLPD-503\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nExposed Dangerous Method or Function\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Critical Manufacturing, Chemical\nCountries/Areas Deployed: Worldwide\nCompany ",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "date": "2026-12-17T12:00:00.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Critical Infrastructure"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 2,
+      "cveMatches": [
+        "CVE-2026-123793"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 37
+    },
+    {
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.\nThe following versions of Tycon Systems TPDIN-SC48-20 are affected:\nTPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 ()\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 10\nTycon Systems\nTPDIN-SC48-20 V3 (switch board firmware)\n\n\n\n\n\n\n5 Vulnerabilities\n\n\n\n\nMissing Au",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "date": "2026-12-17T12:00:00.000Z",
+      "severity": "Medium",
+      "tags": [
+        "DDoS"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 35
+    },
+    {
+      "title": "Lantronix Inc. EDS5000",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content.\nThe following versions of Lantronix Inc. EDS5000 are affected:\nEDS5000 Device Server Firmware <2.3.0.1R1 (CVE-2026-147700)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 7.4\nLantronix Inc.\nEDS5000 Device Server Firmware\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nImproper Link Resolution Before File Access ('Link Following'",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "date": "2026-12-17T12:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-147700"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 25
+    },
+    {
+      "title": "DPS Telecom NetGuardian832-G5",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to take full control of the device.\nThe following versions of DPS Telecom NetGuardian832-G5 are affected:\nNetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "date": "2026-12-17T12:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-134590",
+        "CVE-2026-134906",
+        "CVE-2026-134911",
+        "CVE-2026-140328",
+        "CVE-2026-140438",
+        "CVE-2026-140439",
+        "CVE-2026-141678",
+        "CVE-2026-144494",
+        "CVE-2026-144495",
+        "CVE-2026-146742",
+        "CVE-2026-146745",
+        "CVE-2026-146852",
+        "CVE-2026-147462",
+        "CVE-2026-147468",
+        "CVE-2026-147469"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 25
+    },
+    {
+      "title": "Tenda Technology Co. HG15",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service.\nThe following versions of Tenda Technology Co. HG15 are affected:\nTenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 9.8\nTenda Technology Co.\nTenda HG15 AX1500 Wi-Fi VoIP XPON ONT\n\n\n\n\n\n\n2 Vulnerabilities\n\n\n\n\nUse of Hard-coded Crede",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "date": "2026-12-17T12:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-134905",
+        "CVE-2026-146410"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 25
+    },
+    {
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution.\nThe following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected:\nZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 8.8\nTozed Kangwei\nZLT X300 / X300A 5G CPE Router\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nImproper Neutralization of Special Elements used in an OS Command ('OS Command Injection')\n\n\n\n\nBackgrou",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "date": "2026-12-17T12:00:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-147761"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 25
     },
     {
       "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
@@ -1365,7 +1587,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 24
     },
     {
       "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
@@ -1384,7 +1606,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 24
     },
     {
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
@@ -1403,7 +1625,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
@@ -1422,7 +1644,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
@@ -1441,45 +1663,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
-    },
-    {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.\n\n\"The incident that",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "date": "2026-12-17T08:01:26.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 25
-    },
-    {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "date": "2026-12-17T07:14:15.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Actively Exploited"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 58
+      "score": 23
     },
     {
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -1498,7 +1682,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 22
     },
     {
       "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
@@ -1517,7 +1701,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 22
+      "score": 21
     },
     {
       "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -1536,7 +1720,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 21
+      "score": 19
     },
     {
       "title": "Oracle patches a 9.8 severity authentication hole in Oracle Database Server",
@@ -1556,7 +1740,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 44
+      "score": 43
     },
     {
       "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
@@ -1575,7 +1759,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 19
     },
     {
       "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
@@ -1594,7 +1778,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 18
     },
     {
       "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
@@ -1613,7 +1797,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 17
     },
     {
       "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
@@ -1632,7 +1816,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 17
     },
     {
       "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
@@ -1651,7 +1835,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 17
     },
     {
       "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
@@ -1670,7 +1854,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 17
     },
     {
       "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
@@ -1692,21 +1876,17 @@
         "CVE-2022-26771",
         "CVE-2022-32793",
         "CVE-2023-45648",
-        "CVE-2024-3157",
-        "CVE-2026-123903",
-        "CVE-2026-142119"
+        "CVE-2024-3157"
       ],
       "knownExploitedCves": [
         "CVE-2022-0342",
         "CVE-2022-26771",
         "CVE-2022-32793",
         "CVE-2023-45648",
-        "CVE-2024-3157",
-        "CVE-2026-123903",
-        "CVE-2026-142119"
+        "CVE-2024-3157"
       ],
-      "articleCount": 2,
-      "score": 64
+      "articleCount": 1,
+      "score": 63
     },
     {
       "title": "AI swarms are here. What security teams should know.",
@@ -1725,7 +1905,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -1763,7 +1943,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 25
     },
     {
       "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
@@ -1782,7 +1962,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "AI-assisted attack poisons German engine software to hit hundreds of orgs",
@@ -1801,7 +1981,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
@@ -1820,7 +2000,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
@@ -1858,7 +2038,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
@@ -1877,7 +2057,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 26
     },
     {
       "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
@@ -1896,7 +2076,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 24
     },
     {
       "title": "Akira ransomware infrastructure crippled by global law enforcement",
@@ -1915,7 +2095,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 26
     },
     {
       "title": "Hackers turn NemesIIS exploit into ransomware attack in 57 seconds",
@@ -1967,155 +2147,6 @@
       ],
       "sources": [
         "SANS Internet Storm Center"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 13
-    },
-    {
-      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-      "summary": "View CSAF\nSummary\nSENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.\nThe following versions of Siemens SENTRON 7KT PAC1261 Data Manager are affected:",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-      "date": "2026-12-15T12:00:00.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software",
-        "DDoS"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-98432"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 26
-    },
-    {
-      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-      "summary": "View CSAF\nSummary\nSchneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remedi",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-      "date": "2026-12-15T12:00:00.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Remote Code Execution"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-127148"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 26
-    },
-    {
-      "title": "Siemens debsbom",
-      "summary": "View CSAF\nSummary\ndebsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version.\nThe following versions of Siemens debsbom are affected:\ndebsbom vers:intdot/<0.11.0 (CVE-2026-137897)\nCVSS\nVendor\nEquipment",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-      "date": "2026-12-15T12:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-137897"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 13
-    },
-    {
-      "title": "Siemens COMOS",
-      "summary": "View CSAF\nSummary\nCOMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version.\nThe following versions of Siemens COMOS are affected:\nCOMOS vers:intdot/<10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306, CVE-",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-      "date": "2026-12-15T12:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-2648",
-        "CVE-2026-4455",
-        "CVE-2026-6305",
-        "CVE-2026-6306"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 13
-    },
-    {
-      "title": "Siemens WIBU CodeMeter Runtime",
-      "summary": "View CSAF\nSummary\nWIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions.\nThe following versions of Siemens WIBU CodeMeter Runtime are affected:\nSIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-      "date": "2026-12-15T12:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-81572",
-        "CVE-2026-81573",
-        "CVE-2026-81574"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 13
-    },
-    {
-      "title": "Schneider Electric PowerLogic Engineering Suite",
-      "summary": "View CSAF\nSummary\nSchneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-      "date": "2026-12-15T12:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 13
-    },
-    {
-      "title": "Siemens SIMATIC S7 PLCs Web Server",
-      "summary": "View CSAF\nSummary\nSIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemen",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-      "date": "2026-12-15T12:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CISA Advisories"
       ],
       "sourceCount": 1,
       "impactScore": 0,
@@ -2198,7 +2229,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 11
+      "score": 10
     },
     {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -2397,7 +2428,7 @@
         "CVE-2026-142383"
       ],
       "articleCount": 1,
-      "score": 74
+      "score": 72
     },
     {
       "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
@@ -2419,21 +2450,17 @@
         "CVE-2022-26771",
         "CVE-2022-32793",
         "CVE-2023-45648",
-        "CVE-2024-3157",
-        "CVE-2026-123903",
-        "CVE-2026-142119"
+        "CVE-2024-3157"
       ],
       "knownExploitedCves": [
         "CVE-2022-0342",
         "CVE-2022-26771",
         "CVE-2022-32793",
         "CVE-2023-45648",
-        "CVE-2024-3157",
-        "CVE-2026-123903",
-        "CVE-2026-142119"
+        "CVE-2024-3157"
       ],
-      "articleCount": 2,
-      "score": 64
+      "articleCount": 1,
+      "score": 63
     },
     {
       "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
@@ -2452,7 +2479,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 62
+      "score": 60
     }
   ],
   "sourcesUsed": [
@@ -2465,5 +2492,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-17T16:55:10.673Z"
+  "lastUpdated": "2026-12-17T20:59:00.383Z"
 }
