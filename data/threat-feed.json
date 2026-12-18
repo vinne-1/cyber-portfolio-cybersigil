@@ -1,6 +1,109 @@
 {
   "articles": [
     {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "source": "The Hacker News",
+      "date": "2026-12-18T05:21:43.000Z",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.\n\n\"",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-138442"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "source": "The Hacker News",
+      "date": "2026-12-18T05:21:26.000Z",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.\n\n\"The management console REST API of SonicWall SMA 1000 Series appliances",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-152654"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "source": "The Hacker News",
+      "date": "2026-12-18T05:18:19.000Z",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "impactScore": 1,
+      "cveMatches": [
+        "CVE-2026-149556"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "source": "SANS Internet Storm Center",
+      "date": "2026-12-18T03:05:10.000Z",
+      "summary": "",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://isc.sans.edu/diary/rss/33640",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December",
+      "source": "CSO Online",
+      "date": "2026-12-18T01:43:25.000Z",
+      "summary": "Cisco on Wednesday issued an advisory about an ultra-severe authentication hole, with a CVSS score of 10.0, that allowed unauthenticated access via its VPN. Cisco also said that the bug was being actively exploited as of an unspecified date in November.\nThe good news is that Cisco had already created and shipped a patch that plugs this hole on September 26. The bad news is that Cisco didn’t tell users about the vulnerability until the December 16 advisory, when it assigned CVE-2026-131524 to the",
+      "severity": "Critical",
+      "tags": [
+        "Actively Exploited",
+        "Widely-Used Software"
+      ],
+      "url": "https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html",
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-131524"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-131524"
+      ],
+      "recentlyAddedToKev": [
+        "CVE-2026-131524"
+      ]
+    },
+    {
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "source": "SANS Internet Storm Center",
+      "date": "2026-12-18T01:04:20.000Z",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flooded with variations of the same message from senior leadership: \"Saw this in the news: are we vulnerable? What are we doing about it?\"",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
       "source": "Dark Reading",
       "date": "2026-12-17T22:35:32.000Z",
@@ -365,14 +468,21 @@
       "title": "Tycon Systems TPDIN-SC48-20",
       "source": "CISA Advisories",
       "date": "2026-12-17T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.\nThe following versions of Tycon Systems TPDIN-SC48-20 are affected:\nTPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 ()\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 10\nTycon Systems\nTPDIN-SC48-20 V3 (switch board firmware)\n\n\n\n\n\n\n5 Vulnerabilities\n\n\n\n\nMissing Au",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.\nThe following versions of Tycon Systems TPDIN-SC48-20 are affected:\nTPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937)\nCVSS\nVendor\nEquipment\n\n\n\n",
       "severity": "Medium",
       "tags": [
         "DDoS"
       ],
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
       "impactScore": 1,
-      "cveMatches": [],
+      "cveMatches": [
+        "CVE-2026-149932",
+        "CVE-2026-149933",
+        "CVE-2026-149934",
+        "CVE-2026-149935",
+        "CVE-2026-149936",
+        "CVE-2026-149937"
+      ],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
     },
@@ -472,51 +582,6 @@
         "General"
       ],
       "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "source": "The Hacker News",
-      "date": "2026-12-17T08:47:35.000Z",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\nUPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years.\n\n\"These releases are part of PHP's",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "source": "The Hacker News",
-      "date": "2026-12-17T08:36:28.000Z",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.\n\nThe appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\"\n\nThe flaw, tracked",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "source": "The Hacker News",
-      "date": "2026-12-17T08:30:11.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.\n\nThe activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -854,22 +919,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Hackers turn NemesIIS exploit into ransomware attack in 57 seconds",
-      "source": "CSO Online",
-      "date": "2026-12-15T19:08:50.000Z",
-      "summary": "Organizations have traditionally had some breathing room between detecting an intrusion and threat actors turning it into a full-blown attack. But that window just shrank to under a minute, as a newly documented NemesIIS attack saw hackers go from initial exploitation to ransomware execution in just 57 seconds.\nResearchers from ThreatDown observed threat actors exploiting the recently patched Microsoft IIS web server vulnerability to deploy Weaxor ransomware and begin encrypting files within a m",
-      "severity": "High",
-      "tags": [
-        "Ransomware",
-        "Widely-Used Software"
-      ],
-      "url": "https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html",
-      "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "Apple Patches December 2026, (Tue, Dec 15th)",
       "source": "SANS Internet Storm Center",
       "date": "2026-12-15T13:33:19.000Z",
@@ -909,36 +958,6 @@
         "General"
       ],
       "url": "https://isc.sans.edu/diary/rss/33622",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-      "source": "SANS Internet Storm Center",
-      "date": "2026-12-14T02:00:02.000Z",
-      "summary": "",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://isc.sans.edu/diary/rss/33620",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "source": "SANS Internet Storm Center",
-      "date": "2026-12-13T15:02:32.000Z",
-      "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://isc.sans.edu/diary/rss/33618",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -1084,6 +1103,131 @@
   ],
   "clusters": [
     {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.\n\n\"",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "date": "2026-12-18T05:21:43.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-138442"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 29
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.\n\n\"The management console REST API of SonicWall SMA 1000 Series appliances",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "date": "2026-12-18T05:21:26.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [
+        "CVE-2026-152654"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 29
+    },
+    {
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "date": "2026-12-18T05:18:19.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [
+        "CVE-2026-149556"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 40
+    },
+    {
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "summary": "",
+      "url": "https://isc.sans.edu/diary/rss/33640",
+      "date": "2026-12-18T03:05:10.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "SANS Internet Storm Center"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 3,
+      "score": 28
+    },
+    {
+      "title": "Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December",
+      "summary": "Cisco on Wednesday issued an advisory about an ultra-severe authentication hole, with a CVSS score of 10.0, that allowed unauthenticated access via its VPN. Cisco also said that the bug was being actively exploited as of an unspecified date in November.\nThe good news is that Cisco had already created and shipped a patch that plugs this hole on September 26. The bad news is that Cisco didn’t tell users about the vulnerability until the December 16 advisory, when it assigned CVE-2026-131524 to the",
+      "url": "https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html",
+      "date": "2026-12-18T01:43:25.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Actively Exploited",
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-131524"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-131524"
+      ],
+      "articleCount": 1,
+      "score": 73
+    },
+    {
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&#;x26;#;39;s) are flooded with variations of the same message from senior leadership: \"Saw this in the news: are we vulnerable? What are we doing about it?\"",
+      "url": "https://isc.sans.edu/diary/rss/33636",
+      "date": "2026-12-18T01:04:20.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "SANS Internet Storm Center"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 27
+    },
+    {
       "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
       "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
@@ -1100,7 +1244,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 39
+      "score": 36
     },
     {
       "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
@@ -1119,7 +1263,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 38
+      "score": 35
     },
     {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
@@ -1138,7 +1282,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 39
+      "score": 37
     },
     {
       "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
@@ -1157,7 +1301,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 24
     },
     {
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
@@ -1176,7 +1320,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 35
+      "score": 32
     },
     {
       "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
@@ -1195,7 +1339,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 34
     },
     {
       "title": "Redis breach exposes customer backups and CI/CD secrets across GitHub repos",
@@ -1214,7 +1358,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 22
     },
     {
       "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
@@ -1233,7 +1377,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 22
     },
     {
       "title": "FortiWeb bug that makes anyone a firewall admin is under attack",
@@ -1257,7 +1401,7 @@
         "CVE-2026-142383"
       ],
       "articleCount": 1,
-      "score": 70
+      "score": 68
     },
     {
       "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
@@ -1276,7 +1420,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 34
+      "score": 32
     },
     {
       "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
@@ -1295,7 +1439,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 58
+      "score": 55
     },
     {
       "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
@@ -1314,7 +1458,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 21
     },
     {
       "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
@@ -1333,7 +1477,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 21
     },
     {
       "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
@@ -1352,7 +1496,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 21
     },
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -1379,7 +1523,7 @@
         "CVE-2026-154269"
       ],
       "articleCount": 1,
-      "score": 67
+      "score": 65
     },
     {
       "title": "OFFIS DCMTK",
@@ -1402,7 +1546,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 47
+      "score": 45
     },
     {
       "title": "Inductive Automation Ignition",
@@ -1423,7 +1567,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 36
+      "score": 33
     },
     {
       "title": "Crebri Technologies ERP",
@@ -1444,7 +1588,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 36
+      "score": 33
     },
     {
       "title": "Netis Systems MW5360",
@@ -1465,7 +1609,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 36
+      "score": 33
     },
     {
       "title": "Oxford Instruments Imaris Viewer",
@@ -1487,7 +1631,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 36
+      "score": 33
     },
     {
       "title": "LPD-MAX LPD-503",
@@ -1508,11 +1652,11 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 36
+      "score": 33
     },
     {
       "title": "Tycon Systems TPDIN-SC48-20",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.\nThe following versions of Tycon Systems TPDIN-SC48-20 are affected:\nTPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 ()\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 10\nTycon Systems\nTPDIN-SC48-20 V3 (switch board firmware)\n\n\n\n\n\n\n5 Vulnerabilities\n\n\n\n\nMissing Au",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.\nThe following versions of Tycon Systems TPDIN-SC48-20 are affected:\nTPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937)\nCVSS\nVendor\nEquipment\n\n\n\n",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
       "date": "2026-12-17T12:00:00.000Z",
       "severity": "Medium",
@@ -1524,10 +1668,17 @@
       ],
       "sourceCount": 1,
       "impactScore": 1,
-      "cveMatches": [],
+      "cveMatches": [
+        "CVE-2026-149932",
+        "CVE-2026-149933",
+        "CVE-2026-149934",
+        "CVE-2026-149935",
+        "CVE-2026-149936",
+        "CVE-2026-149937"
+      ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 33
+      "score": 31
     },
     {
       "title": "Lantronix Inc. EDS5000",
@@ -1548,7 +1699,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 21
     },
     {
       "title": "DPS Telecom NetGuardian832-G5",
@@ -1583,7 +1734,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 21
     },
     {
       "title": "Tenda Technology Co. HG15",
@@ -1605,7 +1756,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 21
     },
     {
       "title": "Tozed Kangwei ZLT X300 5G CPE Router",
@@ -1626,7 +1777,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 21
     },
     {
       "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
@@ -1645,7 +1796,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 21
     },
     {
       "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
@@ -1664,64 +1815,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
-    },
-    {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.\n\nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.\n\nUPDATE: PHP patches 15 security flaws, including 5 critical RCEs — two of which have gone unfixed for over 20 years.\n\n\"These releases are part of PHP's",
-      "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "date": "2026-12-17T08:47:35.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 22
-    },
-    {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.\n\nThe appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\"\n\nThe flaw, tracked",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "date": "2026-12-17T08:36:28.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 22
-    },
-    {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them.\n\nThe activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "date": "2026-12-17T08:30:11.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 22
+      "score": 21
     },
     {
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -1740,26 +1834,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 21
-    },
-    {
-      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-      "summary": "",
-      "url": "https://isc.sans.edu/diary/rss/33634",
-      "date": "2026-12-17T02:55:12.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "SANS Internet Storm Center"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 2,
-      "score": 20
+      "score": 19
     },
     {
       "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -1778,7 +1853,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 17
     },
     {
       "title": "Oracle patches a 9.8 severity authentication hole in Oracle Database Server",
@@ -1798,7 +1873,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 42
+      "score": 41
     },
     {
       "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
@@ -1817,7 +1892,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 16
     },
     {
       "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
@@ -1836,7 +1911,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
@@ -1855,7 +1930,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 15
     },
     {
       "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
@@ -1874,7 +1949,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 15
     },
     {
       "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
@@ -1893,7 +1968,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
@@ -1912,7 +1987,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "AI swarms are here. What security teams should know.",
@@ -1931,7 +2006,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -1950,7 +2025,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 48
+      "score": 47
     },
     {
       "title": "Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds",
@@ -1988,7 +2063,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "AI-assisted attack poisons German engine software to hit hundreds of orgs",
@@ -2007,7 +2082,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)",
@@ -2026,7 +2101,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
@@ -2045,7 +2120,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 25
     },
     {
       "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
@@ -2064,7 +2139,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
@@ -2083,7 +2158,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 25
     },
     {
       "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
@@ -2102,7 +2177,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 23
     },
     {
       "title": "Akira ransomware infrastructure crippled by global law enforcement",
@@ -2121,27 +2196,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
-    },
-    {
-      "title": "Hackers turn NemesIIS exploit into ransomware attack in 57 seconds",
-      "summary": "Organizations have traditionally had some breathing room between detecting an intrusion and threat actors turning it into a full-blown attack. But that window just shrank to under a minute, as a newly documented NemesIIS attack saw hackers go from initial exploitation to ransomware execution in just 57 seconds.\nResearchers from ThreatDown observed threat actors exploiting the recently patched Microsoft IIS web server vulnerability to deploy Weaxor ransomware and begin encrypting files within a m",
-      "url": "https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html",
-      "date": "2026-12-15T19:08:50.000Z",
-      "severity": "High",
-      "tags": [
-        "Ransomware",
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 38
+      "score": 25
     },
     {
       "title": "Apple Patches December 2026, (Tue, Dec 15th)",
@@ -2160,7 +2215,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
@@ -2178,8 +2233,8 @@
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
-      "articleCount": 2,
-      "score": 12
+      "articleCount": 1,
+      "score": 11
     },
     {
       "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
@@ -2199,25 +2254,6 @@
       "knownExploitedCves": [],
       "articleCount": 1,
       "score": 11
-    },
-    {
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
-      "url": "https://isc.sans.edu/diary/rss/33618",
-      "date": "2026-12-13T15:02:32.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "SANS Internet Storm Center"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 10
     },
     {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
@@ -2395,6 +2431,30 @@
   ],
   "top3": [
     {
+      "title": "Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December",
+      "summary": "Cisco on Wednesday issued an advisory about an ultra-severe authentication hole, with a CVSS score of 10.0, that allowed unauthenticated access via its VPN. Cisco also said that the bug was being actively exploited as of an unspecified date in November.\nThe good news is that Cisco had already created and shipped a patch that plugs this hole on September 26. The bad news is that Cisco didn’t tell users about the vulnerability until the December 16 advisory, when it assigned CVE-2026-131524 to the",
+      "url": "https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html",
+      "date": "2026-12-18T01:43:25.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Actively Exploited",
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-131524"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-131524"
+      ],
+      "articleCount": 1,
+      "score": 73
+    },
+    {
       "title": "FortiWeb bug that makes anyone a firewall admin is under attack",
       "summary": "Unpatched Fortinet FortiWeb web application firewalls (WAFs) are under active attack, a week after the vendor supplied fixes for a critical path traversal flaw. Attackers have used the bug to create rogue admin accounts, steal sensitive configuration files and, in at least one observed attack, gain access to applications sitting behind the firewall.\nThe vulnerability, tracked as CVE-2026-142383, carries a critical CVSS score of 9.8. Fortinet disclosed the flaw and released patches on December 9,",
       "url": "https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html",
@@ -2416,7 +2476,7 @@
         "CVE-2026-142383"
       ],
       "articleCount": 1,
-      "score": 70
+      "score": 68
     },
     {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -2443,26 +2503,7 @@
         "CVE-2026-154269"
       ],
       "articleCount": 1,
-      "score": 67
-    },
-    {
-      "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
-      "summary": "Google on Wednesday launched Gemini Titanium, a frontier AI model for cybersecurity that the company said helped researchers uncover more than 100 zero-day vulnerabilities within 48 hours.\nFive security researchers and research groups tested the model ahead of its release, Google said in a blog post, adding that the findings are undergoing responsible disclosure. It did not identify the affected products or provide individual vulnerability identifiers.\nTitanium is designed to identify complex so",
-      "url": "https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html",
-      "date": "2026-12-17T13:49:19.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Zero-Day"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 58
+      "score": 65
     }
   ],
   "sourcesUsed": [
@@ -2475,5 +2516,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-18T00:23:40.334Z"
+  "lastUpdated": "2026-12-18T05:54:07.735Z"
 }
