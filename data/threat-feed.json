@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "source": "Dark Reading",
+      "date": "2026-12-17T22:35:32.000Z",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "severity": "Medium",
+      "tags": [
+        "Data Breach"
+      ],
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "source": "Dark Reading",
+      "date": "2026-12-17T21:30:07.000Z",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "source": "The Hacker News",
       "date": "2026-12-17T19:48:21.000Z",
@@ -288,6 +318,33 @@
       "recentlyAddedToKev": []
     },
     {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA Advisories",
+      "date": "2026-12-17T12:00:00.000Z",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability \nCVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability \nCVE-2026-154269 Drupal Core Missing Authorization Vulnerability  \nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the fe",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "impactScore": 3,
+      "cveMatches": [
+        "CVE-2026-133146",
+        "CVE-2026-151754",
+        "CVE-2026-154269"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-133146",
+        "CVE-2026-151754",
+        "CVE-2026-154269"
+      ],
+      "recentlyAddedToKev": [
+        "CVE-2026-133146",
+        "CVE-2026-151754",
+        "CVE-2026-154269"
+      ]
+    },
+    {
       "title": "Tozed Kangwei ZLT X300 5G CPE Router",
       "source": "CISA Advisories",
       "date": "2026-12-17T12:00:00.000Z",
@@ -359,7 +416,7 @@
       "title": "Oxford Instruments Imaris Viewer",
       "source": "CISA Advisories",
       "date": "2026-12-17T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.\nThe following versions of Oxford Instruments Imaris Viewer are affected:\nImaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 7.8\nOxford Instruments\nImaris Viewer\n\n\n\n\n\n\n2 Vulnerabilities\n\n\n\n\nAccess of Uninitialized Pointer, Out-of-bounds Read\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Healthcare and Public Health\nCount",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.\nThe following versions of Oxford Instruments Imaris Viewer are affected:\nImaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 7.8\nOxford Instruments\nImaris Viewer\n\n\n\n\n\n\n2 Vulnerabilities\n\n\n\n\nAccess of Uninitialized Pointer, Out-of-bounds Read\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Healthcare and Public Health\nCo",
       "severity": "Medium",
       "tags": [
         "Critical Infrastructure"
@@ -367,8 +424,8 @@
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "impactScore": 2,
       "cveMatches": [
-        "CVE-2026-1234",
-        "CVE-2026-12345"
+        "CVE-2026-155310",
+        "CVE-2026-155311"
       ],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -615,40 +672,6 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
-    },
-    {
-      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Advisories",
-      "date": "2026-12-16T12:00:00.000Z",
-      "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability\nCVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability \nCVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability  \nCVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability  \nCVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability \nCVE-",
-      "severity": "Critical",
-      "tags": [
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-      "impactScore": 4,
-      "cveMatches": [
-        "CVE-2022-0342",
-        "CVE-2022-26771",
-        "CVE-2022-32793",
-        "CVE-2023-45648",
-        "CVE-2024-3157"
-      ],
-      "knownExploitedCves": [
-        "CVE-2022-0342",
-        "CVE-2022-26771",
-        "CVE-2022-32793",
-        "CVE-2023-45648",
-        "CVE-2024-3157"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2022-0342",
-        "CVE-2022-26771",
-        "CVE-2022-32793",
-        "CVE-2023-45648",
-        "CVE-2024-3157"
-      ]
     },
     {
       "title": "AI swarms are here. What security teams should know.",
@@ -847,21 +870,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-      "source": "Dark Reading",
-      "date": "2026-12-15T17:46:26.000Z",
-      "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "Apple Patches December 2026, (Tue, Dec 15th)",
       "source": "SANS Internet Storm Center",
       "date": "2026-12-15T13:33:19.000Z",
@@ -887,21 +895,6 @@
       ],
       "url": "https://isc.sans.edu/diary/rss/33624",
       "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-      "source": "Dark Reading",
-      "date": "2026-12-14T22:32:08.000Z",
-      "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-      "impactScore": 1,
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -1091,6 +1084,44 @@
   ],
   "clusters": [
     {
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "date": "2026-12-17T22:35:32.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Data Breach"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 39
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "date": "2026-12-17T21:30:07.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 38
+    },
+    {
       "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
       "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.\n\nThe project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
       "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
@@ -1107,7 +1138,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 42
+      "score": 39
     },
     {
       "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
@@ -1126,7 +1157,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 26
     },
     {
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
@@ -1145,7 +1176,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 36
+      "score": 35
     },
     {
       "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
@@ -1164,7 +1195,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 39
+      "score": 37
     },
     {
       "title": "Redis breach exposes customer backups and CI/CD secrets across GitHub repos",
@@ -1183,7 +1214,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 24
     },
     {
       "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
@@ -1202,7 +1233,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 24
     },
     {
       "title": "FortiWeb bug that makes anyone a firewall admin is under attack",
@@ -1226,7 +1257,7 @@
         "CVE-2026-142383"
       ],
       "articleCount": 1,
-      "score": 72
+      "score": 70
     },
     {
       "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
@@ -1245,7 +1276,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 36
+      "score": 34
     },
     {
       "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
@@ -1264,7 +1295,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 60
+      "score": 58
     },
     {
       "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
@@ -1283,7 +1314,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
@@ -1302,7 +1333,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
@@ -1321,7 +1352,34 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability \nCVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability \nCVE-2026-154269 Drupal Core Missing Authorization Vulnerability  \nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the fe",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-17T12:00:00.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 3,
+      "cveMatches": [
+        "CVE-2026-133146",
+        "CVE-2026-151754",
+        "CVE-2026-154269"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-133146",
+        "CVE-2026-151754",
+        "CVE-2026-154269"
+      ],
+      "articleCount": 1,
+      "score": 67
     },
     {
       "title": "OFFIS DCMTK",
@@ -1344,7 +1402,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 49
+      "score": 47
     },
     {
       "title": "Inductive Automation Ignition",
@@ -1365,7 +1423,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 36
     },
     {
       "title": "Crebri Technologies ERP",
@@ -1386,7 +1444,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 36
     },
     {
       "title": "Netis Systems MW5360",
@@ -1407,11 +1465,11 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 36
     },
     {
       "title": "Oxford Instruments Imaris Viewer",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.\nThe following versions of Oxford Instruments Imaris Viewer are affected:\nImaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 7.8\nOxford Instruments\nImaris Viewer\n\n\n\n\n\n\n2 Vulnerabilities\n\n\n\n\nAccess of Uninitialized Pointer, Out-of-bounds Read\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Healthcare and Public Health\nCount",
+      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.\nThe following versions of Oxford Instruments Imaris Viewer are affected:\nImaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 7.8\nOxford Instruments\nImaris Viewer\n\n\n\n\n\n\n2 Vulnerabilities\n\n\n\n\nAccess of Uninitialized Pointer, Out-of-bounds Read\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Healthcare and Public Health\nCo",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "date": "2026-12-17T12:00:00.000Z",
       "severity": "Medium",
@@ -1424,12 +1482,12 @@
       "sourceCount": 1,
       "impactScore": 2,
       "cveMatches": [
-        "CVE-2026-1234",
-        "CVE-2026-12345"
+        "CVE-2026-155310",
+        "CVE-2026-155311"
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 36
     },
     {
       "title": "LPD-MAX LPD-503",
@@ -1450,7 +1508,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 36
     },
     {
       "title": "Tycon Systems TPDIN-SC48-20",
@@ -1469,7 +1527,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 35
+      "score": 33
     },
     {
       "title": "Lantronix Inc. EDS5000",
@@ -1490,7 +1548,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "DPS Telecom NetGuardian832-G5",
@@ -1525,7 +1583,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "Tenda Technology Co. HG15",
@@ -1547,7 +1605,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "Tozed Kangwei ZLT X300 5G CPE Router",
@@ -1568,7 +1626,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
@@ -1587,7 +1645,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 23
     },
     {
       "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
@@ -1606,7 +1664,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 23
     },
     {
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
@@ -1625,7 +1683,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 22
     },
     {
       "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
@@ -1644,7 +1702,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 22
     },
     {
       "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
@@ -1663,7 +1721,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 22
     },
     {
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -1682,7 +1740,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 21
     },
     {
       "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
@@ -1701,7 +1759,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 21
+      "score": 20
     },
     {
       "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
@@ -1720,7 +1778,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 18
     },
     {
       "title": "Oracle patches a 9.8 severity authentication hole in Oracle Database Server",
@@ -1740,7 +1798,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 43
+      "score": 42
     },
     {
       "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
@@ -1759,7 +1817,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 18
     },
     {
       "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
@@ -1778,7 +1836,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 17
     },
     {
       "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
@@ -1835,7 +1893,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Bex attackers abuse GitHub Actions logs to steal cloud secrets",
@@ -1854,39 +1912,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
-    },
-    {
-      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability\nCVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability \nCVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability  \nCVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability  \nCVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability \nCVE-",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-16T12:00:00.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 4,
-      "cveMatches": [
-        "CVE-2022-0342",
-        "CVE-2022-26771",
-        "CVE-2022-32793",
-        "CVE-2023-45648",
-        "CVE-2024-3157"
-      ],
-      "knownExploitedCves": [
-        "CVE-2022-0342",
-        "CVE-2022-26771",
-        "CVE-2022-32793",
-        "CVE-2023-45648",
-        "CVE-2024-3157"
-      ],
-      "articleCount": 1,
-      "score": 63
+      "score": 16
     },
     {
       "title": "AI swarms are here. What security teams should know.",
@@ -1905,7 +1931,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -1924,7 +1950,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 49
+      "score": 48
     },
     {
       "title": "Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds",
@@ -1943,7 +1969,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 24
     },
     {
       "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
@@ -2019,7 +2045,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 26
     },
     {
       "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
@@ -2118,25 +2144,6 @@
       "score": 38
     },
     {
-      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-      "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-      "date": "2026-12-15T17:46:26.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 24
-    },
-    {
       "title": "Apple Patches December 2026, (Tue, Dec 15th)",
       "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
       "url": "https://isc.sans.edu/diary/rss/33626",
@@ -2173,25 +2180,6 @@
       "knownExploitedCves": [],
       "articleCount": 2,
       "score": 12
-    },
-    {
-      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-      "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-      "date": "2026-12-14T22:32:08.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 22
     },
     {
       "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
@@ -2428,39 +2416,34 @@
         "CVE-2026-142383"
       ],
       "articleCount": 1,
-      "score": 72
+      "score": 70
     },
     {
-      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability\nCVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability \nCVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability  \nCVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability  \nCVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability \nCVE-",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-16T12:00:00.000Z",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability \nCVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability \nCVE-2026-154269 Drupal Core Missing Authorization Vulnerability  \nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the fe",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-17T12:00:00.000Z",
       "severity": "Critical",
       "tags": [
-        "Widely-Used Software",
         "Confirmed in CISA KEV Catalog"
       ],
       "sources": [
         "CISA Advisories"
       ],
       "sourceCount": 1,
-      "impactScore": 4,
+      "impactScore": 3,
       "cveMatches": [
-        "CVE-2022-0342",
-        "CVE-2022-26771",
-        "CVE-2022-32793",
-        "CVE-2023-45648",
-        "CVE-2024-3157"
+        "CVE-2026-133146",
+        "CVE-2026-151754",
+        "CVE-2026-154269"
       ],
       "knownExploitedCves": [
-        "CVE-2022-0342",
-        "CVE-2022-26771",
-        "CVE-2022-32793",
-        "CVE-2023-45648",
-        "CVE-2024-3157"
+        "CVE-2026-133146",
+        "CVE-2026-151754",
+        "CVE-2026-154269"
       ],
       "articleCount": 1,
-      "score": 63
+      "score": 67
     },
     {
       "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
@@ -2479,7 +2462,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 60
+      "score": 58
     }
   ],
   "sourcesUsed": [
@@ -2492,5 +2475,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-17T20:59:00.383Z"
+  "lastUpdated": "2026-12-18T00:23:40.334Z"
 }
