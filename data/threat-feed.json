@@ -1,6 +1,232 @@
 {
   "articles": [
     {
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "source": "Dark Reading",
+      "date": "2026-12-21T15:27:39.000Z",
+      "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "source": "The Hacker News",
+      "date": "2026-12-21T15:10:41.000Z",
+      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "America's Cybersecurity Wake-Up Call",
+      "source": "Dark Reading",
+      "date": "2026-12-21T14:00:24.000Z",
+      "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "source": "The Hacker News",
+      "date": "2026-12-21T12:29:54.000Z",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial.\n\nA coding agent that installs one of the skills is",
+      "severity": "High",
+      "tags": [
+        "Supply Chain",
+        "Widely-Used Software"
+      ],
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "impactScore": 3,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "source": "The Hacker News",
+      "date": "2026-12-21T12:21:36.000Z",
+      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.\n\nThe clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Security testing tripped Azure during mid-December Microsoft outages",
+      "source": "CSO Online",
+      "date": "2026-12-21T12:16:05.000Z",
+      "summary": "One of Microsoft’s own security scanning activities triggered a latent defect in the Host Agent, a component responsible for managing the health of servers supporting Azure Storage.\nThe resulting failures made some Azure Storage resources unavailable across multiple public cloud regions between 17:20 UTC on December 13 and 11:55 UTC on December 14 when Microsoft confirmed that all customer impact had been mitigated.\n“By 04:30 UTC on 14 December, more than 99.9% of affected data access was restor",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://www.csoonline.com/article/4263809/security-testing-tripped-azure-during-mid-december-microsoft-outages.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
+      "source": "SANS Internet Storm Center",
+      "date": "2026-12-21T12:07:47.000Z",
+      "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://isc.sans.edu/diary/rss/33644",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Nadella warns AI could impose a ‘permanent tax’ on cyber defense",
+      "source": "CSO Online",
+      "date": "2026-12-21T11:50:49.000Z",
+      "summary": "Microsoft CEO Satya Nadella has warned that each new frontier AI model could force businesses to spend more on cyber defense just to stay as secure as they were, and has called for a multi-model defense system priced at the cost of compute.\nNadella set out the argument in a post on his personal blog titled, “The asymmetry of fire and new physics of cyber.”\n“Left unchecked, every advance in AI capability raises what everyone else has to spend on defense, imposing a permanent tax on the world,” Na",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://www.csoonline.com/article/4263798/nadella-warns-ai-could-impose-a-permanent-tax-on-cyber-defense.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "source": "Dark Reading",
+      "date": "2026-12-21T11:30:35.000Z",
+      "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "source": "The Hacker News",
+      "date": "2026-12-21T11:30:25.000Z",
+      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.\n\nThe threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "source": "The Hacker News",
+      "date": "2026-12-21T11:30:00.000Z",
+      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Fake AI tool installers outrank official sites on Bing, putting developers at risk",
+      "source": "CSO Online",
+      "date": "2026-12-21T11:25:33.000Z",
+      "summary": "Attackers have pushed fraudulent websites above software vendors’ official pages in Microsoft’s Bing search results to trick users of AI and developer tools into running malicious commands, according to Push Security.\nThe attackers created fake installation pages for at least 12 software tools, including OpenAI’s Codex CLI and Anthropic’s Claude Code, Push Security said in a blog post. Researchers traced the earliest pages to April 1.\nOn December 10, a website controlled by the attackers topped ",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://www.csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "source": "Dark Reading",
+      "date": "2026-12-21T11:14:11.000Z",
+      "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "source": "Dark Reading",
+      "date": "2026-12-21T11:05:15.000Z",
+      "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "From privilege creep to cyber breach",
+      "source": "CSO Online",
+      "date": "2026-12-21T09:03:18.000Z",
+      "summary": "When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder. Granted, additional authentication and restrictions can limit the scope for exposure, but permissions are a significant factor in determining what the attacker can reach.\nIt’s ironic that even for legitimate users, some of their access rights may no longer be needed or deemed secure. As a result, the impact of a breach depends, at least in part, on decisions made ",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.csoonline.com/article/4263163/from-privilege-creep-to-cyber-breach.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "The hardest cybersecurity roles to fill — and how to shore up hiring gaps",
       "source": "CSO Online",
       "date": "2026-12-21T08:26:46.000Z",
@@ -299,51 +525,6 @@
       ]
     },
     {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "source": "The Hacker News",
-      "date": "2026-12-18T11:37:38.000Z",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026.\n\n\"The July and December infrastructure point to the",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "source": "The Hacker News",
-      "date": "2026-12-18T11:25:19.000Z",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "source": "The Hacker News",
-      "date": "2026-12-18T11:13:35.000Z",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.\n\nThe fixes are in versions 9.2.17 and 10.2.2, released on",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "Attackers will know more about your software’s flaws than you do in 2027",
       "source": "CSO Online",
       "date": "2026-12-18T09:00:00.000Z",
@@ -353,42 +534,6 @@
         "General"
       ],
       "url": "https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "source": "The Hacker News",
-      "date": "2026-12-18T08:56:08.000Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-133146"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-133146"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2026-133146"
-      ]
-    },
-    {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "source": "The Hacker News",
-      "date": "2026-12-18T06:04:58.000Z",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -477,21 +622,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-      "source": "Dark Reading",
-      "date": "2026-12-17T21:30:07.000Z",
-      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "Redis breach exposes customer backups and CI/CD secrets across GitHub repos",
       "source": "CSO Online",
       "date": "2026-12-17T14:42:10.000Z",
@@ -527,36 +657,6 @@
       "recentlyAddedToKev": [
         "CVE-2026-142383"
       ]
-    },
-    {
-      "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
-      "source": "CSO Online",
-      "date": "2026-12-17T13:49:19.000Z",
-      "summary": "Google on Wednesday launched Gemini Titanium, a frontier AI model for cybersecurity that the company said helped researchers uncover more than 100 zero-day vulnerabilities within 48 hours.\nFive security researchers and research groups tested the model ahead of its release, Google said in a blog post, adding that the findings are undergoing responsible disclosure. It did not identify the affected products or provide individual vulnerability identifiers.\nTitanium is designed to identify complex so",
-      "severity": "Critical",
-      "tags": [
-        "Zero-Day"
-      ],
-      "url": "https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html",
-      "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
-      "source": "CSO Online",
-      "date": "2026-12-17T12:47:37.000Z",
-      "summary": "AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to safely fix the software controlling the physical world hasn’t kept pace.\nFrom the doorbell cameras protecting our homes and the routers connecting our families to the infrastructure delivering electricity, clean water and heat, modern life depends on firmware. For the first time, AI is enabling firmware exploitability research at a global scale – not simply identifying potential v",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.csoonline.com/article/4262487/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
     },
     {
       "title": "Inductive Automation Ignition",
@@ -793,21 +893,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      "source": "Dark Reading",
-      "date": "2026-12-17T06:00:00.000Z",
-      "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
       "source": "SANS Internet Storm Center",
       "date": "2026-12-17T02:55:12.000Z",
@@ -817,82 +902,6 @@
         "General"
       ],
       "url": "https://isc.sans.edu/diary/rss/33634",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-      "source": "Dark Reading",
-      "date": "2026-12-16T22:23:17.000Z",
-      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Oracle patches a 9.8 severity authentication hole in Oracle Database Server",
-      "source": "CSO Online",
-      "date": "2026-12-16T20:43:18.000Z",
-      "summary": "Oracle on Tuesday patched a 9.8 severity authentication hole that would allow an attacker to perform remote code execution (RCE) without using any credentials, which has apparently existed within the default configuration of Oracle Database since 2002.\nOracle said the flaw, dubbed Oracle24Shell, was reported to them on October 28 by a security researcher from Xint, via Trend Micro’s Zero Day Initiative.\nXint said that the vulnerability occurs in the authentication handling in Oracle XML DB (XDB)",
-      "severity": "High",
-      "tags": [
-        "Remote Code Execution",
-        "Widely-Used Software"
-      ],
-      "url": "https://www.csoonline.com/article/4262029/oracle-patches-a-9-8-severity-authentication-hole-in-oracle-database-server.html",
-      "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "source": "Dark Reading",
-      "date": "2026-12-16T20:38:20.000Z",
-      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
-      "source": "CSO Online",
-      "date": "2026-12-16T17:32:44.000Z",
-      "summary": "OpenAI has described an exploitation technique in which an attacking AI model examines a target system while an exploit is running and changes its approach based on information returned from the target.\nThe company calls the method dynamic weird machine programming.\n“Some vulnerabilities that security teams considered too difficult to exploit may now be reliably exploitable with AI,” OpenAI said in a blog post by Dave Aitel, a member of its technical staff, describing the approach.\nAitel said th",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-      "source": "Dark Reading",
-      "date": "2026-12-16T15:48:55.000Z",
-      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -968,21 +977,6 @@
         "General"
       ],
       "url": "https://isc.sans.edu/diary/rss/33626",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "source": "SANS Internet Storm Center",
-      "date": "2026-12-15T02:00:03.000Z",
-      "summary": "",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://isc.sans.edu/diary/rss/33624",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -1128,6 +1122,292 @@
   ],
   "clusters": [
     {
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
+      "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "date": "2026-12-21T15:27:39.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 28
+    },
+    {
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "date": "2026-12-21T15:10:41.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 38
+    },
+    {
+      "title": "America's Cybersecurity Wake-Up Call",
+      "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
+      "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+      "date": "2026-12-21T14:00:24.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 27
+    },
+    {
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial.\n\nA coding agent that installs one of the skills is",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "date": "2026-12-21T12:29:54.000Z",
+      "severity": "High",
+      "tags": [
+        "Supply Chain",
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 3,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 51
+    },
+    {
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.\n\nThe clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "date": "2026-12-21T12:21:36.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 26
+    },
+    {
+      "title": "Security testing tripped Azure during mid-December Microsoft outages",
+      "summary": "One of Microsoft’s own security scanning activities triggered a latent defect in the Host Agent, a component responsible for managing the health of servers supporting Azure Storage.\nThe resulting failures made some Azure Storage resources unavailable across multiple public cloud regions between 17:20 UTC on December 13 and 11:55 UTC on December 14 when Microsoft confirmed that all customer impact had been mitigated.\n“By 04:30 UTC on 14 December, more than 99.9% of affected data access was restor",
+      "url": "https://www.csoonline.com/article/4263809/security-testing-tripped-azure-during-mid-december-microsoft-outages.html",
+      "date": "2026-12-21T12:16:05.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 36
+    },
+    {
+      "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
+      "summary": "[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]",
+      "url": "https://isc.sans.edu/diary/rss/33644",
+      "date": "2026-12-21T12:07:47.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "SANS Internet Storm Center"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 26
+    },
+    {
+      "title": "Nadella warns AI could impose a ‘permanent tax’ on cyber defense",
+      "summary": "Microsoft CEO Satya Nadella has warned that each new frontier AI model could force businesses to spend more on cyber defense just to stay as secure as they were, and has called for a multi-model defense system priced at the cost of compute.\nNadella set out the argument in a post on his personal blog titled, “The asymmetry of fire and new physics of cyber.”\n“Left unchecked, every advance in AI capability raises what everyone else has to spend on defense, imposing a permanent tax on the world,” Na",
+      "url": "https://www.csoonline.com/article/4263798/nadella-warns-ai-could-impose-a-permanent-tax-on-cyber-defense.html",
+      "date": "2026-12-21T11:50:49.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 36
+    },
+    {
+      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
+      "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "date": "2026-12-21T11:30:35.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 26
+    },
+    {
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.\n\nThe threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "date": "2026-12-21T11:30:25.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 36
+    },
+    {
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "date": "2026-12-21T11:30:00.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 26
+    },
+    {
+      "title": "Fake AI tool installers outrank official sites on Bing, putting developers at risk",
+      "summary": "Attackers have pushed fraudulent websites above software vendors’ official pages in Microsoft’s Bing search results to trick users of AI and developer tools into running malicious commands, according to Push Security.\nThe attackers created fake installation pages for at least 12 software tools, including OpenAI’s Codex CLI and Anthropic’s Claude Code, Push Security said in a blog post. Researchers traced the earliest pages to April 1.\nOn December 10, a website controlled by the attackers topped ",
+      "url": "https://www.csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html",
+      "date": "2026-12-21T11:25:33.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 36
+    },
+    {
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "date": "2026-12-21T11:14:11.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 26
+    },
+    {
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "date": "2026-12-21T11:05:15.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 26
+    },
+    {
+      "title": "From privilege creep to cyber breach",
+      "summary": "When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder. Granted, additional authentication and restrictions can limit the scope for exposure, but permissions are a significant factor in determining what the attacker can reach.\nIt’s ironic that even for legitimate users, some of their access rights may no longer be needed or deemed secure. As a result, the impact of a breach depends, at least in part, on decisions made ",
+      "url": "https://www.csoonline.com/article/4263163/from-privilege-creep-to-cyber-breach.html",
+      "date": "2026-12-21T09:03:18.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 25
+    },
+    {
       "title": "The hardest cybersecurity roles to fill — and how to shore up hiring gaps",
       "summary": "If you want to know how hard it is out there to fill some cybersecurity roles, just ask LastPass CISO Mario Platt. It took his organization more than two months of scouring the globe and conducting interviews to fill a single senior cloud security engineer position.\n“The competition for experienced cloud security talent is so intense that organizations may need to look beyond traditional recruiting channels and expand their search globally,” says Platt, who has led the cybersecurity function at ",
       "url": "https://www.csoonline.com/article/4262226/the-hardest-cybersecurity-roles-to-fill-and-how-to-shore-up-hiring-gaps.html",
@@ -1144,7 +1424,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 30
+      "score": 24
     },
     {
       "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
@@ -1163,7 +1443,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
+      "score": 24
     },
     {
       "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
@@ -1182,7 +1462,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 21
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -1201,7 +1481,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 23
     },
     {
       "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
@@ -1220,7 +1500,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
@@ -1239,7 +1519,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Barracuda email gateways are under attack again; this time, attackers can erase the logs",
@@ -1258,7 +1538,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
@@ -1277,7 +1557,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 24
     },
     {
       "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
@@ -1317,7 +1597,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 22
     },
     {
       "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
@@ -1336,7 +1616,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 22
     },
     {
       "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -1379,7 +1659,7 @@
         "CVE-2026-146888"
       ],
       "articleCount": 1,
-      "score": 61
+      "score": 60
     },
     {
       "title": "PHP patches 15 more flaws, but not every server is in the line of fire",
@@ -1399,7 +1679,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 51
+      "score": 50
     },
     {
       "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
@@ -1418,7 +1698,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
@@ -1437,7 +1717,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
@@ -1456,7 +1736,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -1493,64 +1773,7 @@
         "CVE-2026-154269"
       ],
       "articleCount": 2,
-      "score": 56
-    },
-    {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026.\n\n\"The July and December infrastructure point to the",
-      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-      "date": "2026-12-18T11:37:38.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 22
-    },
-    {
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
-      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-      "date": "2026-12-18T11:25:19.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 12
-    },
-    {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.\n\nThe fixes are in versions 9.2.17 and 10.2.2, released on",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "date": "2026-12-18T11:13:35.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 22
+      "score": 55
     },
     {
       "title": "Attackers will know more about your software’s flaws than you do in 2027",
@@ -1563,48 +1786,6 @@
       ],
       "sources": [
         "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 12
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "date": "2026-12-18T08:56:08.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-133146"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-133146"
-      ],
-      "articleCount": 1,
-      "score": 56
-    },
-    {
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "date": "2026-12-18T06:04:58.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
       ],
       "sourceCount": 1,
       "impactScore": 0,
@@ -1714,25 +1895,6 @@
       "score": 21
     },
     {
-      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-      "date": "2026-12-17T21:30:07.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 21
-    },
-    {
       "title": "Redis breach exposes customer backups and CI/CD secrets across GitHub repos",
       "summary": "Redis has disclosed a breach of its development systems in which an attacker took backup data from 26 customer databases and ran secret-stealing workflows in its GitHub repositories.\nThe intrusion began in a service the company uses to manage software test results.\n“To date, we have no confirmed tampering of Redis packages or container images in the distribution logs and Docker Hub activity we reviewed,” Redis said in a blog post describing the incident.\nAccording to the post, the attacker retri",
       "url": "https://www.csoonline.com/article/4262596/redis-breach-exposes-customer-backups-and-ci-cd-secrets-across-github-repos.html",
@@ -1774,44 +1936,6 @@
       ],
       "articleCount": 1,
       "score": 57
-    },
-    {
-      "title": "Google launches Gemini Titanium, putting enterprise patching under more pressure",
-      "summary": "Google on Wednesday launched Gemini Titanium, a frontier AI model for cybersecurity that the company said helped researchers uncover more than 100 zero-day vulnerabilities within 48 hours.\nFive security researchers and research groups tested the model ahead of its release, Google said in a blog post, adding that the findings are undergoing responsible disclosure. It did not identify the affected products or provide individual vulnerability identifiers.\nTitanium is designed to identify complex so",
-      "url": "https://www.csoonline.com/article/4262532/google-launches-gemini-titanium-putting-enterprise-patching-under-more-pressure.html",
-      "date": "2026-12-17T13:49:19.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Zero-Day"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 45
-    },
-    {
-      "title": "AI’s Overlooked Security Threat: Exploitable Software in Devices We Depend On",
-      "summary": "AI is dramatically accelerating the discovery and exploitation of software vulnerabilities. But the time it takes to safely fix the software controlling the physical world hasn’t kept pace.\nFrom the doorbell cameras protecting our homes and the routers connecting our families to the infrastructure delivering electricity, clean water and heat, modern life depends on firmware. For the first time, AI is enabling firmware exploitability research at a global scale – not simply identifying potential v",
-      "url": "https://www.csoonline.com/article/4262487/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on.html",
-      "date": "2026-12-17T12:47:37.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 11
     },
     {
       "title": "OFFIS DCMTK",
@@ -1965,7 +2089,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 11
+      "score": 10
     },
     {
       "title": "DPS Telecom NetGuardian832-G5",
@@ -2000,7 +2124,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 11
+      "score": 10
     },
     {
       "title": "Tenda Technology Co. HG15",
@@ -2022,7 +2146,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 11
+      "score": 10
     },
     {
       "title": "Tozed Kangwei ZLT X300 5G CPE Router",
@@ -2043,7 +2167,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 11
+      "score": 10
     },
     {
       "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
@@ -2056,121 +2180,6 @@
       ],
       "sources": [
         "SANS Internet Storm Center"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 11
-    },
-    {
-      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-      "date": "2026-12-17T06:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 11
-    },
-    {
-      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-      "date": "2026-12-16T22:23:17.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 10
-    },
-    {
-      "title": "Oracle patches a 9.8 severity authentication hole in Oracle Database Server",
-      "summary": "Oracle on Tuesday patched a 9.8 severity authentication hole that would allow an attacker to perform remote code execution (RCE) without using any credentials, which has apparently existed within the default configuration of Oracle Database since 2002.\nOracle said the flaw, dubbed Oracle24Shell, was reported to them on October 28 by a security researcher from Xint, via Trend Micro’s Zero Day Initiative.\nXint said that the vulnerability occurs in the authentication handling in Oracle XML DB (XDB)",
-      "url": "https://www.csoonline.com/article/4262029/oracle-patches-a-9-8-severity-authentication-hole-in-oracle-database-server.html",
-      "date": "2026-12-16T20:43:18.000Z",
-      "severity": "High",
-      "tags": [
-        "Remote Code Execution",
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 35
-    },
-    {
-      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-      "date": "2026-12-16T20:38:20.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 10
-    },
-    {
-      "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
-      "summary": "OpenAI has described an exploitation technique in which an attacking AI model examines a target system while an exploit is running and changes its approach based on information returned from the target.\nThe company calls the method dynamic weird machine programming.\n“Some vulnerabilities that security teams considered too difficult to exploit may now be reliably exploitable with AI,” OpenAI said in a blog post by Dave Aitel, a member of its technical staff, describing the approach.\nAitel said th",
-      "url": "https://www.csoonline.com/article/4261919/openai-demonstrates-ai-technique-that-adapts-exploits-during-execution.html",
-      "date": "2026-12-16T17:32:44.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 10
-    },
-    {
-      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-      "date": "2026-12-16T15:48:55.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
       ],
       "sourceCount": 1,
       "impactScore": 0,
@@ -2241,25 +2250,6 @@
       "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.",
       "url": "https://isc.sans.edu/diary/rss/33626",
       "date": "2026-12-15T13:33:19.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "SANS Internet Storm Center"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 10
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-      "summary": "",
-      "url": "https://isc.sans.edu/diary/rss/33624",
-      "date": "2026-12-15T02:00:03.000Z",
       "severity": "Low",
       "tags": [
         "General"
@@ -2450,61 +2440,62 @@
   ],
   "top3": [
     {
-      "title": "The hardest cybersecurity roles to fill — and how to shore up hiring gaps",
-      "summary": "If you want to know how hard it is out there to fill some cybersecurity roles, just ask LastPass CISO Mario Platt. It took his organization more than two months of scouring the globe and conducting interviews to fill a single senior cloud security engineer position.\n“The competition for experienced cloud security talent is so intense that organizations may need to look beyond traditional recruiting channels and expand their search globally,” says Platt, who has led the cybersecurity function at ",
-      "url": "https://www.csoonline.com/article/4262226/the-hardest-cybersecurity-roles-to-fill-and-how-to-shore-up-hiring-gaps.html",
-      "date": "2026-12-21T08:26:46.000Z",
-      "severity": "Low",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial.\n\nA coding agent that installs one of the skills is",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "date": "2026-12-21T12:29:54.000Z",
+      "severity": "High",
       "tags": [
-        "General"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 30
-    },
-    {
-      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.\n\n\"TraderTraitor actors operated a fictitious company, 'CITA",
-      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-      "date": "2026-12-21T07:27:23.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
+        "Supply Chain",
+        "Widely-Used Software"
       ],
       "sources": [
         "The Hacker News"
       ],
       "sourceCount": 1,
-      "impactScore": 0,
+      "impactScore": 3,
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
+      "score": 51
     },
     {
-      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-      "summary": "",
-      "url": "https://isc.sans.edu/diary/rss/33642",
-      "date": "2026-12-21T02:05:17.000Z",
-      "severity": "Low",
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "date": "2026-12-21T15:10:41.000Z",
+      "severity": "Medium",
       "tags": [
-        "General"
+        "Widely-Used Software"
       ],
       "sources": [
-        "SANS Internet Storm Center"
+        "The Hacker News"
       ],
       "sourceCount": 1,
-      "impactScore": 0,
+      "impactScore": 1,
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 38
+    },
+    {
+      "title": "Security testing tripped Azure during mid-December Microsoft outages",
+      "summary": "One of Microsoft’s own security scanning activities triggered a latent defect in the Host Agent, a component responsible for managing the health of servers supporting Azure Storage.\nThe resulting failures made some Azure Storage resources unavailable across multiple public cloud regions between 17:20 UTC on December 13 and 11:55 UTC on December 14 when Microsoft confirmed that all customer impact had been mitigated.\n“By 04:30 UTC on 14 December, more than 99.9% of affected data access was restor",
+      "url": "https://www.csoonline.com/article/4263809/security-testing-tripped-azure-during-mid-december-microsoft-outages.html",
+      "date": "2026-12-21T12:16:05.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 36
     }
   ],
   "sourcesUsed": [
@@ -2517,5 +2508,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-21T08:33:30.301Z"
+  "lastUpdated": "2026-12-21T18:12:06.085Z"
 }
