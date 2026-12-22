@@ -1,6 +1,81 @@
 {
   "articles": [
     {
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "source": "Dark Reading",
+      "date": "2026-12-22T19:22:06.000Z",
+      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+      "severity": "Medium",
+      "tags": [
+        "Remote Code Execution"
+      ],
+      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "impactScore": 2,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "source": "The Hacker News",
+      "date": "2026-12-22T17:42:41.000Z",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.\n\nThe attacker got in late last week and moved through internal systems for 32 hours before being cut off.\n\nThe attacker also read or",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "source": "The Hacker News",
+      "date": "2026-12-22T17:31:20.000Z",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nThe discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Shai-Hulud-like worm targeting AI agents via GitHub",
+      "source": "CSO Online",
+      "date": "2026-12-22T17:01:17.000Z",
+      "summary": "Security researchers have discovered a Shai-Hulud-like worm that is targeting AI agents.\nMore than 400 repositories across about 50 hijacked GitHub accounts now carry the AI Hulud kit, up from the 385 first reported by researchers from AIR Security. All but three of the planted repositories still carried the loader, so the campaign is live and still spreading.\nThe attack relies on stolen GitHub tokens, which are abused to plant agent configuration files for Claude Code, Gemini, and Cursor in rep",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "source": "The Hacker News",
+      "date": "2026-12-22T14:53:38.000Z",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. \n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.\n\nThe",
+      "severity": "Medium",
+      "tags": [
+        "Supply Chain"
+      ],
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "impactScore": 2,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "Malicious GitHub pull requests expose secrets without a single code merge",
       "source": "CSO Online",
       "date": "2026-12-22T12:13:17.000Z",
@@ -29,6 +104,31 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA Advisories",
+      "date": "2026-12-22T12:00:00.000Z",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability\nCVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk e",
+      "severity": "Critical",
+      "tags": [
+        "Widely-Used Software",
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ],
+      "recentlyAddedToKev": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ]
     },
     {
       "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
@@ -98,15 +198,20 @@
       "severity": "Critical",
       "tags": [
         "Zero-Day",
-        "Widely-Used Software"
+        "Widely-Used Software",
+        "Confirmed in CISA KEV Catalog"
       ],
       "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "impactScore": 4,
+      "impactScore": 7,
       "cveMatches": [
         "CVE-2026-145459"
       ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
+      "knownExploitedCves": [
+        "CVE-2026-145459"
+      ],
+      "recentlyAddedToKev": [
+        "CVE-2026-145459"
+      ]
     },
     {
       "title": " Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
@@ -143,18 +248,22 @@
       "source": "CSO Online",
       "date": "2026-12-22T02:04:53.000Z",
       "summary": "ServiceNow’s sandbox has broken again, and this time attackers pounced before the company could remediate.\nThe company has disclosed CVE-2026-138442, a critical sandbox escape that it said had “limited exploitation” before a fix was deployed. Affected customers were notified directly.\nAlong with this, it disclosed a high-severity cross-site scripting (XSS) flaw, CVE-2026-129922, but did not identify any malicious exploitation.\nAttackers do not need to log in to exploit either vulnerability.\nCust",
-      "severity": "Low",
+      "severity": "Critical",
       "tags": [
-        "General"
+        "Confirmed in CISA KEV Catalog"
       ],
       "url": "https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html",
-      "impactScore": 0,
+      "impactScore": 3,
       "cveMatches": [
         "CVE-2026-138442",
         "CVE-2026-129922"
       ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
+      "knownExploitedCves": [
+        "CVE-2026-138442"
+      ],
+      "recentlyAddedToKev": [
+        "CVE-2026-138442"
+      ]
     },
     {
       "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
@@ -187,10 +296,10 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
       "source": "Dark Reading",
       "date": "2026-12-21T23:18:38.000Z",
-      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
       "severity": "Low",
       "tags": [
         "General"
@@ -277,36 +386,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "source": "The Hacker News",
-      "date": "2026-12-21T18:09:44.000Z",
-      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.\n\nThe attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "source": "The Hacker News",
-      "date": "2026-12-21T17:56:57.000Z",
-      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.\n\nThe activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "How SelectQuote Turned Compliance Into Better Access Control",
       "source": "Dark Reading",
       "date": "2026-12-21T15:27:39.000Z",
@@ -317,21 +396,6 @@
       ],
       "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
       "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "source": "The Hacker News",
-      "date": "2026-12-21T15:10:41.000Z",
-      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "impactScore": 1,
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -595,21 +659,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-      "source": "Dark Reading",
-      "date": "2026-12-18T15:00:00.000Z",
-      "summary": "If your team can't report time to ownership, you need to build that metric.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "source": "CISA Advisories",
       "date": "2026-12-18T12:00:00.000Z",
@@ -641,21 +690,6 @@
         "CVE-2026-146879",
         "CVE-2026-146888"
       ]
-    },
-    {
-      "title": "Attackers will know more about your software’s flaws than you do in 2027",
-      "source": "CSO Online",
-      "date": "2026-12-18T09:00:00.000Z",
-      "summary": "AI has made it cheap and easy to find the flaws buried in an organization’s software. And after twenty years of layering code changes, open-source dependencies and new tools on top, many businesses understand very little about where these flaws actually lie. In 2027, that blind spot will become attackers’ biggest advantage.\nNeglected open-source projects and apps built outside security’s view will become common access points to sensitive systems and data. Patches will be reverse-engineered into ",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
     },
     {
       "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
@@ -868,23 +902,6 @@
       "cveMatches": [
         "CVE-2026-125131",
         "CVE-2026-44031"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Netis Systems MW5360",
-      "source": "CISA Advisories",
-      "date": "2026-12-17T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis Systems MW5360 are affected:\nMW5360 Router <=V1.0.1.7563 (CVE-2026-144285)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 10\nNetis Systems\nMW5360 Router\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nHidden Functionality\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Commercial Facilities, Informat",
-      "severity": "Medium",
-      "tags": [
-        "Critical Infrastructure"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-144285"
       ],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -1106,6 +1123,101 @@
   ],
   "clusters": [
     {
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "date": "2026-12-22T19:22:06.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Remote Code Execution"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 2,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 41
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.\n\nThe attacker got in late last week and moved through internal systems for 32 hours before being cut off.\n\nThe attacker also read or",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "date": "2026-12-22T17:42:41.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 28
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nThe discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "date": "2026-12-22T17:31:20.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 38
+    },
+    {
+      "title": "Shai-Hulud-like worm targeting AI agents via GitHub",
+      "summary": "Security researchers have discovered a Shai-Hulud-like worm that is targeting AI agents.\nMore than 400 repositories across about 50 hijacked GitHub accounts now carry the AI Hulud kit, up from the 385 first reported by researchers from AIR Security. All but three of the planted repositories still carried the loader, so the campaign is live and still spreading.\nThe attack relies on stolen GitHub tokens, which are abused to plant agent configuration files for Claude Code, Gemini, and Cursor in rep",
+      "url": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
+      "date": "2026-12-22T17:01:17.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 27
+    },
+    {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. \n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline.\n\nThe",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "date": "2026-12-22T14:53:38.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Supply Chain"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 2,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 39
+    },
+    {
       "title": "Malicious GitHub pull requests expose secrets without a single code merge",
       "summary": "Opening a pull request is a necessary first step towards contributing code to an open-source project. But security researchers are warning of an attack that abuses this process to run malicious code inside a project’s automated build environment, potentially exposing credentials and other sensitive information without getting a single line of code merged.\nSafeDep researchers found that an attacker used a single GitHub account to submit malicious pull requests to nine open-source projects, includ",
       "url": "https://www.csoonline.com/article/4264380/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge.html",
@@ -1122,7 +1234,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 25
     },
     {
       "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
@@ -1141,7 +1253,33 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 25
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability\nCVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk e",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-22T12:00:00.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Widely-Used Software",
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ],
+      "articleCount": 1,
+      "score": 71
     },
     {
       "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
@@ -1160,7 +1298,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 25
     },
     {
       "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
@@ -1179,7 +1317,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 23
     },
     {
       "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
@@ -1198,7 +1336,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
@@ -1217,7 +1355,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 22
     },
     {
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -1227,19 +1365,22 @@
       "severity": "Critical",
       "tags": [
         "Zero-Day",
-        "Widely-Used Software"
+        "Widely-Used Software",
+        "Confirmed in CISA KEV Catalog"
       ],
       "sources": [
         "The Hacker News"
       ],
       "sourceCount": 1,
-      "impactScore": 4,
+      "impactScore": 7,
       "cveMatches": [
         "CVE-2026-145459"
       ],
-      "knownExploitedCves": [],
+      "knownExploitedCves": [
+        "CVE-2026-145459"
+      ],
       "articleCount": 1,
-      "score": 59
+      "score": 74
     },
     {
       "title": " Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
@@ -1258,7 +1399,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 33
+      "score": 31
     },
     {
       "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
@@ -1277,29 +1418,31 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 21
     },
     {
       "title": "Another ServiceNow sandbox escape raises questions about platform security",
       "summary": "ServiceNow’s sandbox has broken again, and this time attackers pounced before the company could remediate.\nThe company has disclosed CVE-2026-138442, a critical sandbox escape that it said had “limited exploitation” before a fix was deployed. Affected customers were notified directly.\nAlong with this, it disclosed a high-severity cross-site scripting (XSS) flaw, CVE-2026-129922, but did not identify any malicious exploitation.\nAttackers do not need to log in to exploit either vulnerability.\nCust",
       "url": "https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html",
       "date": "2026-12-22T02:04:53.000Z",
-      "severity": "Low",
+      "severity": "Critical",
       "tags": [
-        "General"
+        "Confirmed in CISA KEV Catalog"
       ],
       "sources": [
         "CSO Online"
       ],
       "sourceCount": 1,
-      "impactScore": 0,
+      "impactScore": 3,
       "cveMatches": [
         "CVE-2026-138442",
         "CVE-2026-129922"
       ],
-      "knownExploitedCves": [],
+      "knownExploitedCves": [
+        "CVE-2026-138442"
+      ],
       "articleCount": 1,
-      "score": 23
+      "score": 64
     },
     {
       "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
@@ -1318,7 +1461,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 23
+      "score": 20
     },
     {
       "title": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
@@ -1337,11 +1480,11 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 56
+      "score": 54
     },
     {
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
-      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
       "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
       "date": "2026-12-21T23:18:38.000Z",
       "severity": "Low",
@@ -1356,7 +1499,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 20
     },
     {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -1375,7 +1518,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 21
+      "score": 19
     },
     {
       "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
@@ -1394,7 +1537,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 21
+      "score": 19
     },
     {
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
@@ -1413,7 +1556,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 18
     },
     {
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
@@ -1432,7 +1575,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 30
+      "score": 28
     },
     {
       "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
@@ -1451,45 +1594,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
-    },
-    {
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.\n\nThe attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "date": "2026-12-21T18:09:44.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 30
-    },
-    {
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint.\n\nThe activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "date": "2026-12-21T17:56:57.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 20
+      "score": 18
     },
     {
       "title": "How SelectQuote Turned Compliance Into Better Access Control",
@@ -1508,26 +1613,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
-    },
-    {
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "date": "2026-12-21T15:10:41.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 29
+      "score": 17
     },
     {
       "title": "America's Cybersecurity Wake-Up Call",
@@ -1546,7 +1632,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 17
     },
     {
       "title": "Security testing tripped Azure during mid-December Microsoft outages",
@@ -1565,7 +1651,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 27
     },
     {
       "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
@@ -1584,7 +1670,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 17
     },
     {
       "title": "Nadella warns AI could impose a ‘permanent tax’ on cyber defense",
@@ -1603,7 +1689,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 27
     },
     {
       "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
@@ -1622,7 +1708,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 16
     },
     {
       "title": "Fake AI tool installers outrank official sites on Bing, putting developers at risk",
@@ -1641,7 +1727,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 27
     },
     {
       "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
@@ -1660,7 +1746,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 16
     },
     {
       "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
@@ -1679,7 +1765,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 16
     },
     {
       "title": "From privilege creep to cyber breach",
@@ -1698,7 +1784,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "The hardest cybersecurity roles to fill — and how to shore up hiring gaps",
@@ -1717,7 +1803,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Barracuda email gateways are under attack again; this time, attackers can erase the logs",
@@ -1837,25 +1923,6 @@
       "score": 49
     },
     {
-      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-      "summary": "If your team can't report time to ownership, you need to build that metric.",
-      "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-      "date": "2026-12-18T15:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 11
-    },
-    {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
       "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability\nCVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability\nCVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability\nCVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability\nCVE-2026-146888 Mitel MiCollab OS Command Injection Vulnerabi",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
@@ -1891,25 +1958,6 @@
       ],
       "articleCount": 2,
       "score": 54
-    },
-    {
-      "title": "Attackers will know more about your software’s flaws than you do in 2027",
-      "summary": "AI has made it cheap and easy to find the flaws buried in an organization’s software. And after twenty years of layering code changes, open-source dependencies and new tools on top, many businesses understand very little about where these flaws actually lie. In 2027, that blind spot will become attackers’ biggest advantage.\nNeglected open-source projects and apps built outside security’s view will become common access points to sensitive systems and data. Patches will be reverse-engineered into ",
-      "url": "https://www.csoonline.com/article/4262605/attackers-will-know-more-about-your-softwares-flaws-than-you-do-in-2027.html",
-      "date": "2026-12-18T09:00:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 10
     },
     {
       "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
@@ -2009,27 +2057,6 @@
       "impactScore": 2,
       "cveMatches": [
         "CVE-2026-147536"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 23
-    },
-    {
-      "title": "Netis Systems MW5360",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.\nThe following versions of Netis Systems MW5360 are affected:\nMW5360 Router <=V1.0.1.7563 (CVE-2026-144285)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 10\nNetis Systems\nMW5360 Router\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nHidden Functionality\n\n\n\n\nBackground\nCritical Infrastructure Sectors: Commercial Facilities, Informat",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-      "date": "2026-12-17T12:00:00.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Critical Infrastructure"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 2,
-      "cveMatches": [
-        "CVE-2026-144285"
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
@@ -2402,57 +2429,72 @@
       "severity": "Critical",
       "tags": [
         "Zero-Day",
-        "Widely-Used Software"
+        "Widely-Used Software",
+        "Confirmed in CISA KEV Catalog"
       ],
       "sources": [
         "The Hacker News"
       ],
       "sourceCount": 1,
-      "impactScore": 4,
+      "impactScore": 7,
       "cveMatches": [
         "CVE-2026-145459"
       ],
-      "knownExploitedCves": [],
+      "knownExploitedCves": [
+        "CVE-2026-145459"
+      ],
       "articleCount": 1,
-      "score": 59
+      "score": 74
     },
     {
-      "title": "OpenAI releases powerful GPT-6.2 Cyber as AI safety concerns mount",
-      "summary": "OpenAI released GPT‑6.2 Cyber, “our strongest model for finding exploits, patching associated bugs, and red-teaming the robustness of its own patches,” the company said.\nThe AI giant is also expanding access to three of its most capable general-purpose models with “fewer refusals for cybersecurity tasks like discovering, validating, and patching zero-day vulnerabilities.”\nSecurity defense limitations due to cyber safety guardrails have come under wider scrutiny after AI hosting platform Hugging ",
-      "url": "https://www.csoonline.com/article/4264156/openai-releases-powerful-gpt-6-2-cyber-as-ai-safety-concerns-mount.html",
-      "date": "2026-12-22T00:33:35.000Z",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability\nCVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability\nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk e",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-22T12:00:00.000Z",
       "severity": "Critical",
       "tags": [
-        "Zero-Day"
+        "Widely-Used Software",
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ],
+      "articleCount": 1,
+      "score": 71
+    },
+    {
+      "title": "Another ServiceNow sandbox escape raises questions about platform security",
+      "summary": "ServiceNow’s sandbox has broken again, and this time attackers pounced before the company could remediate.\nThe company has disclosed CVE-2026-138442, a critical sandbox escape that it said had “limited exploitation” before a fix was deployed. Affected customers were notified directly.\nAlong with this, it disclosed a high-severity cross-site scripting (XSS) flaw, CVE-2026-129922, but did not identify any malicious exploitation.\nAttackers do not need to log in to exploit either vulnerability.\nCust",
+      "url": "https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html",
+      "date": "2026-12-22T02:04:53.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
       ],
       "sources": [
         "CSO Online"
       ],
       "sourceCount": 1,
       "impactScore": 3,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 56
-    },
-    {
-      "title": " Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.\n\nThe campaign is being tracked by the tech giant under the moniker Storm-3429.\n\n\"The activity involved unauthorized access and use of application credentials used to access",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "date": "2026-12-22T02:28:11.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
+      "cveMatches": [
+        "CVE-2026-138442",
+        "CVE-2026-129922"
       ],
-      "sources": [
-        "The Hacker News"
+      "knownExploitedCves": [
+        "CVE-2026-138442"
       ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 33
+      "score": 64
     }
   ],
   "sourcesUsed": [
@@ -2465,5 +2507,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-22T15:17:10.929Z"
+  "lastUpdated": "2026-12-22T20:54:16.924Z"
 }
