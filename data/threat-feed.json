@@ -16,6 +16,37 @@
       "recentlyAddedToKev": []
     },
     {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "source": "The Hacker News",
+      "date": "2026-12-24T16:02:30.000Z",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\n\nThe software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+      "severity": "Critical",
+      "tags": [
+        "Zero-Day",
+        "Actively Exploited"
+      ],
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "impactScore": 6,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks",
+      "source": "CSO Online",
+      "date": "2026-12-24T15:23:47.000Z",
+      "summary": "ARTEX, the AI-powered framework linked to attacks on organizations globally, may be less dangerous than its fearsome reputation suggests, according to recent research.\nARTEX is an open-source pentesting framework that works with whichever LLM the operator selects. Its developer pulled its public repositories in October following its use in attacks on South Korean financial institutions, but forks continue to circulate.\nTest against delivery\nSecurity research lab Incalmo took a look at the pentes",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
       "source": "Dark Reading",
       "date": "2026-12-24T14:30:00.000Z",
@@ -174,7 +205,7 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
       "source": "Dark Reading",
       "date": "2026-12-23T22:51:14.000Z",
       "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
@@ -213,6 +244,21 @@
         "General"
       ],
       "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "source": "Dark Reading",
+      "date": "2026-12-23T18:49:38.000Z",
+      "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -336,21 +382,6 @@
       ],
       "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
       "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "source": "The Hacker News",
-      "date": "2026-12-23T12:56:04.000Z",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -551,21 +582,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Shai-Hulud-like worm targeting AI agents via GitHub",
-      "source": "CSO Online",
-      "date": "2026-12-22T17:01:17.000Z",
-      "summary": "Security researchers have discovered a Shai-Hulud-like worm that is targeting AI agents.\nMore than 400 repositories across about 50 hijacked GitHub accounts now carry the AI Hulud kit, up from the 385 first reported by researchers from AIR Security. All but three of the planted repositories still carried the loader, so the campaign is live and still spreading.\nThe attack relies on stolen GitHub tokens, which are abused to plant agent configuration files for Claude Code, Gemini, and Cursor in rep",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "source": "CISA Advisories",
       "date": "2026-12-22T12:00:00.000Z",
@@ -660,21 +676,6 @@
         "General"
       ],
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "source": "Dark Reading",
-      "date": "2026-12-21T19:31:58.000Z",
-      "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -1147,6 +1148,45 @@
       "score": 30
     },
     {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\n\nThe software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "date": "2026-12-24T16:02:30.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Zero-Day",
+        "Actively Exploited"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 6,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 68
+    },
+    {
+      "title": "Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks",
+      "summary": "ARTEX, the AI-powered framework linked to attacks on organizations globally, may be less dangerous than its fearsome reputation suggests, according to recent research.\nARTEX is an open-source pentesting framework that works with whichever LLM the operator selects. Its developer pulled its public repositories in October following its use in attacks on South Korean financial institutions, but forks continue to circulate.\nTest against delivery\nSecurity research lab Incalmo took a look at the pentes",
+      "url": "https://www.csoonline.com/article/4265172/attackers-sacrificing-stealth-for-speed-by-using-noisy-artex-in-ai-powered-attacks.html",
+      "date": "2026-12-24T15:23:47.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 27
+    },
+    {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
       "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
       "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
@@ -1163,7 +1203,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
+      "score": 26
     },
     {
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -1182,7 +1222,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
+      "score": 26
     },
     {
       "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
@@ -1201,7 +1241,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
+      "score": 26
     },
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -1220,7 +1260,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
+      "score": 26
     },
     {
       "title": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
@@ -1239,7 +1279,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 24
     },
     {
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -1258,7 +1298,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 24
     },
     {
       "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
@@ -1279,7 +1319,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 24
     },
     {
       "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
@@ -1298,7 +1338,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 35
+      "score": 33
     },
     {
       "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
@@ -1321,7 +1361,7 @@
         "CVE-2026-156441"
       ],
       "articleCount": 1,
-      "score": 68
+      "score": 66
     },
     {
       "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
@@ -1340,10 +1380,10 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 20
     },
     {
-      "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
       "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
       "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
       "date": "2026-12-23T22:51:14.000Z",
@@ -1359,7 +1399,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 21
+      "score": 19
     },
     {
       "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
@@ -1378,7 +1418,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 19
     },
     {
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -1397,7 +1437,26 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 18
+    },
+    {
+      "title": "Healthcare Gets New AI-Focused Playbooks",
+      "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+      "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "date": "2026-12-23T18:49:38.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "Dark Reading"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 18
     },
     {
       "title": "How to fight AI with AI",
@@ -1416,7 +1475,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 18
     },
     {
       "title": "Village Roadshow fortifies entertainment empire with AI-powered cybersecurity",
@@ -1435,7 +1494,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 18
     },
     {
       "title": "Transform your traditional SOC into a proactive agentic security force",
@@ -1454,7 +1513,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 18
     },
     {
       "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
@@ -1473,7 +1532,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 18
     },
     {
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -1492,7 +1551,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 18
     },
     {
       "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
@@ -1513,7 +1572,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 18
     },
     {
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -1532,7 +1591,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 17
     },
     {
       "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
@@ -1551,26 +1610,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
-    },
-    {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "date": "2026-12-23T12:56:04.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 18
+      "score": 28
     },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -1604,7 +1644,7 @@
         "CVE-2026-145459"
       ],
       "articleCount": 2,
-      "score": 64
+      "score": 63
     },
     {
       "title": "W3C’s HTML checker checked hackers into its internal network",
@@ -1623,7 +1663,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 16
     },
     {
       "title": "PyMilvus release hijacked to target cloud and AI developer credentials",
@@ -1642,7 +1682,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 16
     },
     {
       "title": "Demon Cookies AiTM campaign exploits calendar invites to keep Microsoft 365 phishing links alive",
@@ -1661,7 +1701,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 26
     },
     {
       "title": "AI is compounding security debt and orgs will pay for it in breaches",
@@ -1680,7 +1720,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
@@ -1699,7 +1739,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Your AI coding agent’s next skill could be a malware delivery system",
@@ -1718,7 +1758,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 25
     },
     {
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
@@ -1737,7 +1777,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 3,
-      "score": 16
+      "score": 15
     },
     {
       "title": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
@@ -1756,7 +1796,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 25
     },
     {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
@@ -1775,7 +1815,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Identity Security 2027: Four Predictions and Recommendations",
@@ -1794,7 +1834,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
@@ -1813,26 +1853,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
-    },
-    {
-      "title": "Shai-Hulud-like worm targeting AI agents via GitHub",
-      "summary": "Security researchers have discovered a Shai-Hulud-like worm that is targeting AI agents.\nMore than 400 repositories across about 50 hijacked GitHub accounts now carry the AI Hulud kit, up from the 385 first reported by researchers from AIR Security. All but three of the planted repositories still carried the loader, so the campaign is live and still spreading.\nThe attack relies on stolen GitHub tokens, which are abused to plant agent configuration files for Claude Code, Gemini, and Cursor in rep",
-      "url": "https://www.csoonline.com/article/4264509/shai-hulud-like-worm-targeting-ai-agents-via-github.html",
-      "date": "2026-12-22T17:01:17.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 14
+      "score": 26
     },
     {
       "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
@@ -1851,7 +1872,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
@@ -1896,25 +1917,6 @@
       "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "date": "2026-12-21T21:48:37.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "Dark Reading"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 12
-    },
-    {
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
-      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "date": "2026-12-21T19:31:58.000Z",
       "severity": "Low",
       "tags": [
         "General"
@@ -2408,6 +2410,26 @@
   ],
   "top3": [
     {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\n\nThe software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "date": "2026-12-24T16:02:30.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Zero-Day",
+        "Actively Exploited"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 6,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 68
+    },
+    {
       "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
@@ -2428,7 +2450,7 @@
         "CVE-2026-156441"
       ],
       "articleCount": 1,
-      "score": 68
+      "score": 66
     },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -2462,26 +2484,7 @@
         "CVE-2026-145459"
       ],
       "articleCount": 2,
-      "score": 64
-    },
-    {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "date": "2026-12-24T06:32:03.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 35
+      "score": 63
     }
   ],
   "sourcesUsed": [
@@ -2494,5 +2497,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-24T15:06:04.882Z"
+  "lastUpdated": "2026-12-24T20:43:11.903Z"
 }
