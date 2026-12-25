@@ -16,6 +16,53 @@
       "recentlyAddedToKev": []
     },
     {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "source": "The Hacker News",
+      "date": "2026-12-25T06:53:34.000Z",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "impactScore": 1,
+      "cveMatches": [
+        "CVE-2026-114015"
+      ],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "source": "The Hacker News",
+      "date": "2026-12-25T06:09:38.000Z",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "source": "The Hacker News",
+      "date": "2026-12-25T05:46:28.000Z",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs",
       "source": "CSO Online",
       "date": "2026-12-24T21:11:15.000Z",
@@ -350,53 +397,6 @@
       ],
       "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
       "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "source": "The Hacker News",
-      "date": "2026-12-23T16:09:00.000Z",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.\n\nOps Manager is",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-155101"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "source": "The Hacker News",
-      "date": "2026-12-23T15:43:25.000Z",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.\n\nThe flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "source": "The Hacker News",
-      "date": "2026-12-23T15:29:06.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.\n\nThe five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "impactScore": 1,
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
@@ -1148,6 +1148,65 @@
       "score": 30
     },
     {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "date": "2026-12-25T06:53:34.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 1,
+      "cveMatches": [
+        "CVE-2026-114015"
+      ],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 39
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "date": "2026-12-25T06:09:38.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 29
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.\n\nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "date": "2026-12-25T05:46:28.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 29
+    },
+    {
       "title": "MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs",
       "summary": "One look-alike letter in a username is all it could take for an attacker to hijack MongoDB Ops Manager.\nThe database company has disclosed a flaw that could allow an attacker without a login to register a username that differs from a legitimate user’s by a single Unicode character, receive a reset token, and change the target’s password, even that of the Global Owner, the most privileged account on the console.\nA successful exploit could grant threat actors full administrative control to read an",
       "url": "https://www.csoonline.com/article/4265188/mongodbs-christmas-gift-two-critical-account-takeover-flaws-amidst-a-herd-of-cves.html",
@@ -1164,7 +1223,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 24
     },
     {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -1184,7 +1243,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 65
+      "score": 62
     },
     {
       "title": "Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks",
@@ -1203,7 +1262,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 21
     },
     {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -1222,7 +1281,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 21
     },
     {
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -1241,7 +1300,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 21
     },
     {
       "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
@@ -1260,7 +1319,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 21
     },
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -1279,7 +1338,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 21
     },
     {
       "title": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
@@ -1298,7 +1357,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 20
     },
     {
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -1317,7 +1376,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 19
     },
     {
       "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
@@ -1338,7 +1397,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 19
     },
     {
       "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
@@ -1357,7 +1416,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 31
+      "score": 29
     },
     {
       "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
@@ -1380,7 +1439,7 @@
         "CVE-2026-156441"
       ],
       "articleCount": 1,
-      "score": 64
+      "score": 62
     },
     {
       "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
@@ -1399,7 +1458,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 17
     },
     {
       "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
@@ -1418,7 +1477,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 16
     },
     {
       "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
@@ -1437,7 +1496,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
@@ -1456,7 +1515,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Healthcare Gets New AI-Focused Playbooks",
@@ -1475,7 +1534,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "How to fight AI with AI",
@@ -1494,7 +1553,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Village Roadshow fortifies entertainment empire with AI-powered cybersecurity",
@@ -1513,7 +1572,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Transform your traditional SOC into a proactive agentic security force",
@@ -1532,7 +1591,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 15
     },
     {
       "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
@@ -1551,7 +1610,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 15
     },
     {
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -1570,66 +1629,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.\n\nOps Manager is",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "date": "2026-12-23T16:09:00.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [
-        "CVE-2026-155101"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 16
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.\n\nThe flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "date": "2026-12-23T15:43:25.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 16
-    },
-    {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.\n\nThe five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "date": "2026-12-23T15:29:06.000Z",
-      "severity": "Medium",
-      "tags": [
-        "Widely-Used Software"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 27
+      "score": 15
     },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -1663,7 +1663,7 @@
         "CVE-2026-145459"
       ],
       "articleCount": 2,
-      "score": 62
+      "score": 61
     },
     {
       "title": "W3C’s HTML checker checked hackers into its internal network",
@@ -1682,7 +1682,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 14
     },
     {
       "title": "PyMilvus release hijacked to target cloud and AI developer credentials",
@@ -1701,7 +1701,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Demon Cookies AiTM campaign exploits calendar invites to keep Microsoft 365 phishing links alive",
@@ -1720,7 +1720,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 24
     },
     {
       "title": "AI is compounding security debt and orgs will pay for it in breaches",
@@ -1739,7 +1739,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
@@ -1758,7 +1758,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Your AI coding agent’s next skill could be a malware delivery system",
@@ -1777,7 +1777,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 23
     },
     {
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
@@ -1796,7 +1796,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 3,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
@@ -1853,7 +1853,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 25
     },
     {
       "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
@@ -1891,7 +1891,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
@@ -2427,7 +2427,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 65
+      "score": 62
     },
     {
       "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
@@ -2450,13 +2450,13 @@
         "CVE-2026-156441"
       ],
       "articleCount": 1,
-      "score": 64
+      "score": 62
     },
     {
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.\n\nAn attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
-      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-      "date": "2026-12-24T06:32:03.000Z",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.\n\nApple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.\n\nResearch by the",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "date": "2026-12-25T06:53:34.000Z",
       "severity": "Medium",
       "tags": [
         "Widely-Used Software"
@@ -2466,10 +2466,12 @@
       ],
       "sourceCount": 1,
       "impactScore": 1,
-      "cveMatches": [],
+      "cveMatches": [
+        "CVE-2026-114015"
+      ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 31
+      "score": 39
     }
   ],
   "sourcesUsed": [
@@ -2482,5 +2484,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-25T01:07:57.247Z"
+  "lastUpdated": "2026-12-25T07:45:09.148Z"
 }
