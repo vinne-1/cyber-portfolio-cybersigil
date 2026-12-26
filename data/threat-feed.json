@@ -16,6 +16,21 @@
       "recentlyAddedToKev": []
     },
     {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "source": "The Hacker News",
+      "date": "2026-12-25T22:10:54.000Z",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "source": "The Hacker News",
       "date": "2026-12-25T18:28:52.000Z",
@@ -268,21 +283,6 @@
         "General"
       ],
       "url": "https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "source": "The Hacker News",
-      "date": "2026-12-24T09:24:19.000Z",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
       "impactScore": 0,
       "cveMatches": [],
       "knownExploitedCves": [],
@@ -1140,6 +1140,25 @@
       "score": 30
     },
     {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.\n\nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "date": "2026-12-25T22:10:54.000Z",
+      "severity": "Low",
+      "tags": [
+        "General"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 0,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 28
+    },
+    {
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.\n\n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
       "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
@@ -1156,7 +1175,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 26
     },
     {
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
@@ -1175,7 +1194,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 25
     },
     {
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
@@ -1194,7 +1213,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 39
+      "score": 37
     },
     {
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
@@ -1213,7 +1232,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 22
     },
     {
       "title": " Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -1232,7 +1251,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 22
     },
     {
       "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
@@ -1251,7 +1270,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 22
     },
     {
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
@@ -1272,7 +1291,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 33
+      "score": 31
     },
     {
       "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
@@ -1291,7 +1310,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 20
     },
     {
       "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
@@ -1310,7 +1329,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 20
     },
     {
       "title": "MongoDB’s Christmas gift: Two Critical account takeover flaws amidst a herd of CVEs",
@@ -1329,7 +1348,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 18
     },
     {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -1349,7 +1368,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 58
+      "score": 57
     },
     {
       "title": "Attackers ‘sacrificing stealth for speed’ by using noisy ARTEX in AI-powered attacks",
@@ -1368,7 +1387,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -1387,7 +1406,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -1406,7 +1425,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
@@ -1425,7 +1444,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
@@ -1444,7 +1463,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
@@ -1463,26 +1482,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "date": "2026-12-24T09:24:19.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
@@ -1539,7 +1539,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Healthcare Gets New AI-Focused Playbooks",
@@ -1558,7 +1558,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "How to fight AI with AI",
@@ -1577,7 +1577,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Village Roadshow fortifies entertainment empire with AI-powered cybersecurity",
@@ -1596,7 +1596,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Transform your traditional SOC into a proactive agentic security force",
@@ -1687,7 +1687,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "PyMilvus release hijacked to target cloud and AI developer credentials",
@@ -1706,7 +1706,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "Demon Cookies AiTM campaign exploits calendar invites to keep Microsoft 365 phishing links alive",
@@ -1725,7 +1725,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 22
     },
     {
       "title": "AI is compounding security debt and orgs will pay for it in breaches",
@@ -1820,7 +1820,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "Identity Security 2027: Four Predictions and Recommendations",
@@ -1839,7 +1839,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
@@ -2432,7 +2432,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 58
+      "score": 57
     },
     {
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
@@ -2451,7 +2451,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 39
+      "score": 37
     },
     {
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
@@ -2472,7 +2472,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 33
+      "score": 31
     }
   ],
   "sourcesUsed": [
@@ -2485,5 +2485,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-25T20:51:03.711Z"
+  "lastUpdated": "2026-12-26T00:58:39.709Z"
 }
