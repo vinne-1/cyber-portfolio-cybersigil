@@ -188,6 +188,36 @@
       "recentlyAddedToKev": []
     },
     {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "source": "CISA Advisories",
+      "date": "2026-12-29T12:00:00.000Z",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability\nCVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability\nCVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability\nCVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability\nThese ty",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "impactScore": 3,
+      "cveMatches": [
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211"
+      ],
+      "knownExploitedCves": [
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211"
+      ],
+      "recentlyAddedToKev": [
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211"
+      ]
+    },
+    {
       "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
       "source": "SANS Internet Storm Center",
       "date": "2026-12-29T11:22:43.000Z",
@@ -974,28 +1004,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Tycon Systems TPDIN-SC48-20",
-      "source": "CISA Advisories",
-      "date": "2026-12-17T12:00:00.000Z",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.\nThe following versions of Tycon Systems TPDIN-SC48-20 are affected:\nTPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937)\nCVSS\nVendor\nEquipment\n\n\n\n",
-      "severity": "Medium",
-      "tags": [
-        "DDoS"
-      ],
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-      "impactScore": 1,
-      "cveMatches": [
-        "CVE-2026-149932",
-        "CVE-2026-149933",
-        "CVE-2026-149934",
-        "CVE-2026-149935",
-        "CVE-2026-149936",
-        "CVE-2026-149937"
-      ],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "source": "Krebs on Security",
       "date": "2026-12-16T03:00:29.000Z",
@@ -1170,7 +1178,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
+      "score": 26
     },
     {
       "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
@@ -1189,7 +1197,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 39
+      "score": 36
     },
     {
       "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
@@ -1208,7 +1216,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
+      "score": 26
     },
     {
       "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
@@ -1227,7 +1235,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 25
     },
     {
       "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
@@ -1251,7 +1259,7 @@
         "CVE-2026-90436"
       ],
       "articleCount": 1,
-      "score": 74
+      "score": 71
     },
     {
       "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
@@ -1270,7 +1278,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 25
     },
     {
       "title": "Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention",
@@ -1289,7 +1297,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 25
     },
     {
       "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
@@ -1310,7 +1318,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 37
+      "score": 34
     },
     {
       "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
@@ -1329,7 +1337,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 39
+      "score": 36
     },
     {
       "title": "A Defensive Framework to Mitigate Agentic Attacks",
@@ -1348,7 +1356,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 24
     },
     {
       "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
@@ -1367,7 +1375,42 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 24
+    },
+    {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability\nCVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability\nCVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability\nCVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability\nThese ty",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-29T12:00:00.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 3,
+      "cveMatches": [
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211",
+        "CVE-2026-139968",
+        "CVE-2026-152654",
+        "CVE-2026-155261"
+      ],
+      "knownExploitedCves": [
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211",
+        "CVE-2026-139968",
+        "CVE-2026-152654",
+        "CVE-2026-155261"
+      ],
+      "articleCount": 2,
+      "score": 68
     },
     {
       "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
@@ -1386,7 +1429,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 23
     },
     {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
@@ -1407,7 +1450,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 22
     },
     {
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
@@ -1426,7 +1469,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 57
+      "score": 54
     },
     {
       "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
@@ -1445,7 +1488,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 33
+      "score": 31
     },
     {
       "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
@@ -1464,7 +1507,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 33
+      "score": 31
     },
     {
       "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
@@ -1483,7 +1526,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 35
+      "score": 33
     },
     {
       "title": "A Tour of Hacktivism in the United States",
@@ -1502,7 +1545,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
+      "score": 17
     },
     {
       "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
@@ -1521,7 +1564,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 27
     },
     {
       "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
@@ -1540,34 +1583,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 18
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability\nCVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability\nCVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability\nThese types of vulnerabilities are a frequent attack vector for",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-28T12:00:00.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-139968",
-        "CVE-2026-152654",
-        "CVE-2026-155261"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-139968",
-        "CVE-2026-152654",
-        "CVE-2026-155261"
-      ],
-      "articleCount": 1,
-      "score": 61
+      "score": 16
     },
     {
       "title": "Security teams need AI tools — but don’t trust them yet",
@@ -1586,7 +1602,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
@@ -1605,7 +1621,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
@@ -2139,32 +2155,6 @@
       "score": 22
     },
     {
-      "title": "Tycon Systems TPDIN-SC48-20",
-      "summary": "View CSAF\nSummary\nSuccessful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.\nThe following versions of Tycon Systems TPDIN-SC48-20 are affected:\nTPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937)\nCVSS\nVendor\nEquipment\n\n\n\n",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-      "date": "2026-12-17T12:00:00.000Z",
-      "severity": "Medium",
-      "tags": [
-        "DDoS"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 1,
-      "cveMatches": [
-        "CVE-2026-149932",
-        "CVE-2026-149933",
-        "CVE-2026-149934",
-        "CVE-2026-149935",
-        "CVE-2026-149936",
-        "CVE-2026-149937"
-      ],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 20
-    },
-    {
       "title": "Lantronix Inc. EDS5000",
       "summary": "View CSAF\nSummary\nSuccessful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content.\nThe following versions of Lantronix Inc. EDS5000 are affected:\nEDS5000 Device Server Firmware <2.3.0.1R1 (CVE-2026-147700)\nCVSS\nVendor\nEquipment\n\n\n\n\nv3 7.4\nLantronix Inc.\nEDS5000 Device Server Firmware\n\n\n\n\n\n\n1 Vulnerability\n\n\n\n\nImproper Link Resolution Before File Access ('Link Following'",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
@@ -2460,13 +2450,13 @@
         "CVE-2026-90436"
       ],
       "articleCount": 1,
-      "score": 74
+      "score": 71
     },
     {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability\nCVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability\nCVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability\nThese types of vulnerabilities are a frequent attack vector for",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-28T12:00:00.000Z",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability\nCVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability\nCVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability\nCVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability\nThese ty",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-29T12:00:00.000Z",
       "severity": "Critical",
       "tags": [
         "Confirmed in CISA KEV Catalog"
@@ -2477,17 +2467,25 @@
       "sourceCount": 1,
       "impactScore": 3,
       "cveMatches": [
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211",
         "CVE-2026-139968",
         "CVE-2026-152654",
         "CVE-2026-155261"
       ],
       "knownExploitedCves": [
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211",
         "CVE-2026-139968",
         "CVE-2026-152654",
         "CVE-2026-155261"
       ],
-      "articleCount": 1,
-      "score": 61
+      "articleCount": 2,
+      "score": 68
     },
     {
       "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
@@ -2506,7 +2504,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 57
+      "score": 54
     }
   ],
   "sourcesUsed": [
@@ -2519,5 +2517,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-29T17:46:23.636Z"
+  "lastUpdated": "2026-12-29T23:14:06.976Z"
 }
