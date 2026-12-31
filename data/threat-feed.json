@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "title": "Apache Software Foundation data breach exposed backups and credentials",
+      "source": "CSO Online",
+      "date": "2026-12-31T20:43:55.000Z",
+      "summary": "The Apache Software Foundation (ASF) revealed last week that a connector included in its enterprise identity management project, Syncope, allowed an attacker to access its internal systems, backups, and credentials.\nThe security notification explained that the breach was made possible because a component included in Syncope by default allows an administrator to execute commands on the server, and the demo granted its user administrator credentials for use during testing.\nNow tracked as CVE-2026-",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software",
+        "Data Breach"
+      ],
+      "url": "https://www.csoonline.com/article/4265857/apache-software-foundation-data-breach-exposed-backups-and-credentials.html",
+      "impactScore": 2,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "source": "The Hacker News",
+      "date": "2026-12-31T15:17:26.000Z",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.\n\nIn",
+      "severity": "Critical",
+      "tags": [
+        "Zero-Day"
+      ],
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "impactScore": 3,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "recentlyAddedToKev": []
+    },
+    {
       "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
       "source": "Dark Reading",
       "date": "2026-12-31T14:30:54.000Z",
@@ -44,6 +75,27 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "source": "CISA Advisories",
+      "date": "2026-12-31T12:00:00.000Z",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability\nThis type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "impactScore": 3,
+      "cveMatches": [
+        "CVE-2026-160777"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-160777"
+      ],
+      "recentlyAddedToKev": [
+        "CVE-2026-160777"
+      ]
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -319,27 +371,6 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "recentlyAddedToKev": []
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "source": "The Hacker News",
-      "date": "2026-12-30T05:18:45.000Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\n\n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
-      "severity": "Critical",
-      "tags": [
-        "Actively Exploited"
-      ],
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2020-15175"
-      ],
-      "knownExploitedCves": [
-        "CVE-2020-15175"
-      ],
-      "recentlyAddedToKev": [
-        "CVE-2020-15175"
-      ]
     },
     {
       "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
@@ -749,21 +780,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "Transform your traditional SOC into a proactive agentic security force",
-      "source": "CSO Online",
-      "date": "2026-12-23T18:05:22.000Z",
-      "summary": "Every morning, the analysts in your security operations center (SOC) arrive, ready to handle the cyber thieves. It’s valiant work, critical to your organization’s success. So why does it increasingly feel like riding horseback onto the battlefield holding old-fashioned rifles while the enemy fires laser-guided missiles? \nWith the advent of AI, cyberattacks are happening faster than ever and happening all over, all at once. Threats take just minutes and can move across your entire attack surface ",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "url": "https://www.csoonline.com/article/4265006/transform-your-traditional-soc-into-a-proactive-agentic-security-force.html",
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "source": "CISA Advisories",
       "date": "2026-12-23T12:00:00.000Z",
@@ -1027,29 +1043,6 @@
       "recentlyAddedToKev": []
     },
     {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "source": "CISA Advisories",
-      "date": "2026-12-17T12:00:00.000Z",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability \nCVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability \nCVE-2026-154269 Drupal Core Missing Authorization Vulnerability  \nThese types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the fe",
-      "severity": "Critical",
-      "tags": [
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2026-133146",
-        "CVE-2026-151754",
-        "CVE-2026-154269"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-133146",
-        "CVE-2026-151754",
-        "CVE-2026-154269"
-      ],
-      "recentlyAddedToKev": []
-    },
-    {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "source": "Krebs on Security",
       "date": "2026-12-16T03:00:29.000Z",
@@ -1174,6 +1167,45 @@
   ],
   "clusters": [
     {
+      "title": "Apache Software Foundation data breach exposed backups and credentials",
+      "summary": "The Apache Software Foundation (ASF) revealed last week that a connector included in its enterprise identity management project, Syncope, allowed an attacker to access its internal systems, backups, and credentials.\nThe security notification explained that the breach was made possible because a component included in Syncope by default allows an administrator to execute commands on the server, and the demo granted its user administrator credentials for use during testing.\nNow tracked as CVE-2026-",
+      "url": "https://www.csoonline.com/article/4265857/apache-software-foundation-data-breach-exposed-backups-and-credentials.html",
+      "date": "2026-12-31T20:43:55.000Z",
+      "severity": "Medium",
+      "tags": [
+        "Widely-Used Software",
+        "Data Breach"
+      ],
+      "sources": [
+        "CSO Online"
+      ],
+      "sourceCount": 1,
+      "impactScore": 2,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 42
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.\n\nIn",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "date": "2026-12-31T15:17:26.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Zero-Day"
+      ],
+      "sources": [
+        "The Hacker News"
+      ],
+      "sourceCount": 1,
+      "impactScore": 3,
+      "cveMatches": [],
+      "knownExploitedCves": [],
+      "articleCount": 1,
+      "score": 60
+    },
+    {
       "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
       "summary": "",
       "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
@@ -1190,7 +1222,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 30
+      "score": 26
     },
     {
       "title": "The Good News: Cybersecurity's Bright Spots in 2026",
@@ -1209,7 +1241,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 29
+      "score": 26
     },
     {
       "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
@@ -1228,7 +1260,49 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 25
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability\nThis type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "date": "2026-12-31T12:00:00.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog",
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-160777",
+        "CVE-2026-13403",
+        "CVE-2026-94182",
+        "CVE-2026-107101",
+        "CVE-2026-107105",
+        "CVE-2026-149566",
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-160777",
+        "CVE-2026-13403",
+        "CVE-2026-94182",
+        "CVE-2026-107101",
+        "CVE-2026-107105",
+        "CVE-2026-149566",
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211"
+      ],
+      "articleCount": 3,
+      "score": 71
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -1247,7 +1321,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 24
     },
     {
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -1266,7 +1340,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 23
     },
     {
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
@@ -1290,7 +1364,7 @@
         "CVE-2026-107101"
       ],
       "articleCount": 1,
-      "score": 72
+      "score": 69
     },
     {
       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
@@ -1309,7 +1383,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 36
+      "score": 33
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -1328,7 +1402,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 20
     },
     {
       "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
@@ -1347,7 +1421,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 20
     },
     {
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
@@ -1366,7 +1440,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 20
     },
     {
       "title": "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways",
@@ -1388,7 +1462,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 26
+      "score": 24
     },
     {
       "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
@@ -1407,7 +1481,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
+      "score": 17
     },
     {
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -1431,7 +1505,7 @@
         "CVE-2026-19490"
       ],
       "articleCount": 1,
-      "score": 65
+      "score": 63
     },
     {
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
@@ -1450,53 +1524,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 19
-    },
-    {
-      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability\nCVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability\nCVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability\nCVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability\nCVE-2026-149566 Broadcom VMware vC",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-30T12:00:00.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 4,
-      "cveMatches": [
-        "CVE-2026-13403",
-        "CVE-2026-94182",
-        "CVE-2026-107101",
-        "CVE-2026-107105",
-        "CVE-2026-149566",
-        "CVE-2020-15175",
-        "CVE-2026-52728",
-        "CVE-2026-149358",
-        "CVE-2026-161211",
-        "CVE-2026-139968",
-        "CVE-2026-152654",
-        "CVE-2026-155261"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-13403",
-        "CVE-2026-94182",
-        "CVE-2026-107101",
-        "CVE-2026-107105",
-        "CVE-2026-149566",
-        "CVE-2020-15175",
-        "CVE-2026-52728",
-        "CVE-2026-149358",
-        "CVE-2026-161211",
-        "CVE-2026-139968",
-        "CVE-2026-152654",
-        "CVE-2026-155261"
-      ],
-      "articleCount": 3,
-      "score": 64
+      "score": 17
     },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -1515,7 +1543,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 28
+      "score": 27
     },
     {
       "title": "2026: The year AI stacked the deck against cyber defenders",
@@ -1534,7 +1562,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
@@ -1553,30 +1581,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\n\n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "date": "2026-12-30T05:18:45.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Actively Exploited"
-      ],
-      "sources": [
-        "The Hacker News"
-      ],
-      "sourceCount": 1,
-      "impactScore": 3,
-      "cveMatches": [
-        "CVE-2020-15175"
-      ],
-      "knownExploitedCves": [
-        "CVE-2020-15175"
-      ],
-      "articleCount": 1,
-      "score": 60
+      "score": 16
     },
     {
       "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
@@ -1595,7 +1600,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -1614,7 +1619,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
@@ -1633,7 +1638,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
@@ -1657,7 +1662,7 @@
         "CVE-2026-90436"
       ],
       "articleCount": 1,
-      "score": 60
+      "score": 59
     },
     {
       "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
@@ -1676,7 +1681,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention",
@@ -1695,7 +1700,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
@@ -1733,7 +1738,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
     },
     {
       "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
@@ -1752,7 +1757,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 22
+      "score": 21
     },
     {
       "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
@@ -1771,7 +1776,34 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 12
+      "score": 11
+    },
+    {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability\nCVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability\nCVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability\nThese types of vulnerabilities are a frequent attack vector for",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-28T12:00:00.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 3,
+      "cveMatches": [
+        "CVE-2026-139968",
+        "CVE-2026-152654",
+        "CVE-2026-155261"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-139968",
+        "CVE-2026-152654",
+        "CVE-2026-155261"
+      ],
+      "articleCount": 1,
+      "score": 55
     },
     {
       "title": "Security teams need AI tools — but don’t trust them yet",
@@ -2021,25 +2053,6 @@
       "score": 10
     },
     {
-      "title": "Transform your traditional SOC into a proactive agentic security force",
-      "summary": "Every morning, the analysts in your security operations center (SOC) arrive, ready to handle the cyber thieves. It’s valiant work, critical to your organization’s success. So why does it increasingly feel like riding horseback onto the battlefield holding old-fashioned rifles while the enemy fires laser-guided missiles? \nWith the advent of AI, cyberattacks are happening faster than ever and happening all over, all at once. Threats take just minutes and can move across your entire attack surface ",
-      "url": "https://www.csoonline.com/article/4265006/transform-your-traditional-soc-into-a-proactive-agentic-security-force.html",
-      "date": "2026-12-23T18:05:22.000Z",
-      "severity": "Low",
-      "tags": [
-        "General"
-      ],
-      "sources": [
-        "CSO Online"
-      ],
-      "sourceCount": 1,
-      "impactScore": 0,
-      "cveMatches": [],
-      "knownExploitedCves": [],
-      "articleCount": 1,
-      "score": 10
-    },
-    {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. \nCVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability \nCVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability \nCVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability \nCVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerabil",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -2168,22 +2181,16 @@
         "CVE-2026-146859",
         "CVE-2026-146868",
         "CVE-2026-146879",
-        "CVE-2026-146888",
-        "CVE-2026-133146",
-        "CVE-2026-151754",
-        "CVE-2026-154269"
+        "CVE-2026-146888"
       ],
       "knownExploitedCves": [
         "CVE-2026-146857",
         "CVE-2026-146859",
         "CVE-2026-146868",
         "CVE-2026-146879",
-        "CVE-2026-146888",
-        "CVE-2026-133146",
-        "CVE-2026-151754",
-        "CVE-2026-154269"
+        "CVE-2026-146888"
       ],
-      "articleCount": 2,
+      "articleCount": 1,
       "score": 54
     },
     {
@@ -2463,6 +2470,48 @@
   ],
   "top3": [
     {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability\nThis type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.\nBinding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "date": "2026-12-31T12:00:00.000Z",
+      "severity": "Critical",
+      "tags": [
+        "Confirmed in CISA KEV Catalog",
+        "Widely-Used Software"
+      ],
+      "sources": [
+        "CISA Advisories"
+      ],
+      "sourceCount": 1,
+      "impactScore": 4,
+      "cveMatches": [
+        "CVE-2026-160777",
+        "CVE-2026-13403",
+        "CVE-2026-94182",
+        "CVE-2026-107101",
+        "CVE-2026-107105",
+        "CVE-2026-149566",
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211"
+      ],
+      "knownExploitedCves": [
+        "CVE-2026-160777",
+        "CVE-2026-13403",
+        "CVE-2026-94182",
+        "CVE-2026-107101",
+        "CVE-2026-107105",
+        "CVE-2026-149566",
+        "CVE-2020-15175",
+        "CVE-2026-52728",
+        "CVE-2026-149358",
+        "CVE-2026-161211"
+      ],
+      "articleCount": 3,
+      "score": 71
+    },
+    {
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe Trellix HX Console flaws added to the KEV catalog are listed below -\n\n\n  CVE-2026-107101 (CVSS score: 9.2) - An",
       "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
@@ -2484,7 +2533,7 @@
         "CVE-2026-107101"
       ],
       "articleCount": 1,
-      "score": 72
+      "score": 69
     },
     {
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -2508,53 +2557,7 @@
         "CVE-2026-19490"
       ],
       "articleCount": 1,
-      "score": 65
-    },
-    {
-      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.\nCVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability\nCVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability\nCVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability\nCVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability\nCVE-2026-149566 Broadcom VMware vC",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-      "date": "2026-12-30T12:00:00.000Z",
-      "severity": "Critical",
-      "tags": [
-        "Widely-Used Software",
-        "Confirmed in CISA KEV Catalog"
-      ],
-      "sources": [
-        "CISA Advisories"
-      ],
-      "sourceCount": 1,
-      "impactScore": 4,
-      "cveMatches": [
-        "CVE-2026-13403",
-        "CVE-2026-94182",
-        "CVE-2026-107101",
-        "CVE-2026-107105",
-        "CVE-2026-149566",
-        "CVE-2020-15175",
-        "CVE-2026-52728",
-        "CVE-2026-149358",
-        "CVE-2026-161211",
-        "CVE-2026-139968",
-        "CVE-2026-152654",
-        "CVE-2026-155261"
-      ],
-      "knownExploitedCves": [
-        "CVE-2026-13403",
-        "CVE-2026-94182",
-        "CVE-2026-107101",
-        "CVE-2026-107105",
-        "CVE-2026-149566",
-        "CVE-2020-15175",
-        "CVE-2026-52728",
-        "CVE-2026-149358",
-        "CVE-2026-161211",
-        "CVE-2026-139968",
-        "CVE-2026-152654",
-        "CVE-2026-155261"
-      ],
-      "articleCount": 3,
-      "score": 64
+      "score": 63
     }
   ],
   "sourcesUsed": [
@@ -2567,5 +2570,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-31T14:43:47.105Z"
+  "lastUpdated": "2026-12-31T21:14:35.109Z"
 }
