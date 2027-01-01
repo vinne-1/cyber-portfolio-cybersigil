@@ -934,13 +934,7 @@
         "CVE-2026-146879",
         "CVE-2026-146888"
       ],
-      "recentlyAddedToKev": [
-        "CVE-2026-146857",
-        "CVE-2026-146859",
-        "CVE-2026-146868",
-        "CVE-2026-146879",
-        "CVE-2026-146888"
-      ]
+      "recentlyAddedToKev": []
     },
     {
       "title": "Inductive Automation Ignition",
@@ -1184,7 +1178,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 42
+      "score": 39
     },
     {
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
@@ -1203,7 +1197,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 60
+      "score": 58
     },
     {
       "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
@@ -1222,7 +1216,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 23
     },
     {
       "title": "The Good News: Cybersecurity's Bright Spots in 2026",
@@ -1241,7 +1235,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 26
+      "score": 23
     },
     {
       "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
@@ -1260,7 +1254,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 25
+      "score": 23
     },
     {
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -1302,7 +1296,7 @@
         "CVE-2026-161211"
       ],
       "articleCount": 3,
-      "score": 71
+      "score": 69
     },
     {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
@@ -1321,7 +1315,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 24
+      "score": 22
     },
     {
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -1340,7 +1334,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 23
+      "score": 21
     },
     {
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
@@ -1364,7 +1358,7 @@
         "CVE-2026-107101"
       ],
       "articleCount": 1,
-      "score": 69
+      "score": 67
     },
     {
       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
@@ -1383,7 +1377,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 33
+      "score": 31
     },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
@@ -1402,7 +1396,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 19
     },
     {
       "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
@@ -1421,7 +1415,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 19
     },
     {
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
@@ -1440,7 +1434,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 20
+      "score": 19
     },
     {
       "title": "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways",
@@ -1462,7 +1456,7 @@
       ],
       "knownExploitedCves": [],
       "articleCount": 2,
-      "score": 24
+      "score": 22
     },
     {
       "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
@@ -1481,7 +1475,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -1505,7 +1499,7 @@
         "CVE-2026-19490"
       ],
       "articleCount": 1,
-      "score": 63
+      "score": 62
     },
     {
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
@@ -1524,7 +1518,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 17
+      "score": 16
     },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -1543,7 +1537,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 27
+      "score": 26
     },
     {
       "title": "2026: The year AI stacked the deck against cyber defenders",
@@ -1562,7 +1556,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
@@ -1581,7 +1575,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 16
+      "score": 15
     },
     {
       "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
@@ -1600,7 +1594,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 15
+      "score": 14
     },
     {
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -1619,7 +1613,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 14
+      "score": 13
     },
     {
       "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
@@ -1719,7 +1713,7 @@
       "cveMatches": [],
       "knownExploitedCves": [],
       "articleCount": 1,
-      "score": 13
+      "score": 12
     },
     {
       "title": "A Tour of Hacktivism in the United States",
@@ -2509,7 +2503,7 @@
         "CVE-2026-161211"
       ],
       "articleCount": 3,
-      "score": 71
+      "score": 69
     },
     {
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
@@ -2533,7 +2527,7 @@
         "CVE-2026-107101"
       ],
       "articleCount": 1,
-      "score": 69
+      "score": 67
     },
     {
       "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -2557,7 +2551,7 @@
         "CVE-2026-19490"
       ],
       "articleCount": 1,
-      "score": 63
+      "score": 62
     }
   ],
   "sourcesUsed": [
@@ -2570,5 +2564,5 @@
   ],
   "sourceErrors": [],
   "rankingMethodology": "Automated heuristic ranking over public RSS coverage: severity signal (keyword-based, boosted only by a real match against CISA's Known Exploited Vulnerabilities catalog), how many independent outlets covered the same deduplicated story, and recency. Not an official or authoritative threat ranking.",
-  "lastUpdated": "2026-12-31T21:14:35.109Z"
+  "lastUpdated": "2027-01-01T01:56:40.634Z"
 }
